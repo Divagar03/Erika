@@ -185,9 +185,11 @@ def fetch_wikimedia_images(
                         continue
 
                     meta = info.get("extmetadata", {})
+                    import html as _html
                     artist_raw = meta.get("Artist", {}).get("value", "Wikimedia Contributor")
-                    artist = re.sub(r"<[^>]+>", "", artist_raw).strip() or "Wikimedia Commons"
-                    license_raw = meta.get("LicenseShortName", {}).get("value", "CC-BY-SA")
+                    artist_unescaped = _html.unescape(re.sub(r"<[^>]+>", "", artist_raw))
+                    artist = re.sub(r"\s+", " ", artist_unescaped.replace("<", "").replace(">", "")).strip()[:100] or "Wikimedia Commons"
+                    license_raw = _html.unescape(re.sub(r"<[^>]+>", "", meta.get("LicenseShortName", {}).get("value", "CC-BY-SA"))).strip()[:50] or "CC-BY-SA"
 
                     obj_raw = meta.get("ObjectName", {}).get("value", "")
                     obj_clean = re.sub(r"<[^>]+>", "", obj_raw).strip()

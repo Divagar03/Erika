@@ -5,6 +5,7 @@ timestamped description chapters, Creative Commons attribution, and pinned comme
 
 from __future__ import annotations
 
+import html
 import json
 import os
 import re
@@ -13,12 +14,75 @@ from typing import Any
 import requests
 
 
+_CONTROL_CHARS_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
+
+
 def _sanitize_text(text: str) -> str:
-    """Strip angle brackets and LLM artifacts to prevent YouTube 400 rejection."""
+    """Strip characters/patterns that cause YouTube 400 'invalid metadata' rejections.
+
+    YouTube Data API rejects descriptions/titles containing:
+    - Raw <> angle brackets (or unescaped &lt;/&gt; HTML entities)
+    - Non-printable ASCII control characters
+    - LLM special tokens like <|...|>
+    """
     if not text:
         return ""
+    # Remove LLM special tokens first
     text = re.sub(r"<\|.*?\|>", "", text)
-    return text.replace("<", "").replace(">", "").strip()
+    # Decode HTML entities (e.g. &amp;, &lt;) before stripping angle brackets
+    text = html.unescape(text)
+    # Strip angle brackets (strictly forbidden by YouTube metadata validator)
+    text = text.replace("<", "").replace(">", "")
+    # Strip invalid ASCII control characters
+    text = _CONTROL_CHARS_RE.sub("", text)
+    return text.strip()
+
+
+def _clean_single_line(text: str, max_len: int = 80) -> str:
+    """Normalize metadata fields (author, license, chapter title) to a single clean line."""
+    cleaned = _sanitize_text(text)
+    cleaned = re.sub(r"\s+", " ", cleaned).strip()
+    if max_len > 3 and len(cleaned) > max_len:
+        cleaned = cleaned[: max_len - 3].rstrip() + "..."
+    return cleaned
+
+
+def _enforce_youtube_desc_limit(text: str, max_chars: int = 4900) -> str:
+    """Guarantee description fits well under YouTube's 5,000-char (and 5,000-byte) limit."""
+    text = _sanitize_text(text)
+    if len(text) > max_chars:
+        text = text[:max_chars].rstrip()
+    while len(text.encode("utf-8")) > max_chars and text:
+        text = text[:-1].rstrip()
+    return text
+
+
+def _clean_source_for_description(source: str) -> str:
+    """Convert a raw URL/path attribution source into a concise, human-readable label.
+
+    Raw Wikimedia thumbnail URLs are 200-350+ chars long with utm_ tracking params;
+    12 attributions of raw URLs + verbose artist metadata can push descriptions past
+    YouTube's 5,000-char limit and trigger HTTP 400 'invalid video description'.
+    """
+    if not source:
+        return "Wikimedia Commons"
+    # Already a plain label (no protocol)
+    if not source.startswith("http"):
+        # e.g. 'in_house_fleet' → 'Zenith Motors In-House'
+        if "in_house" in source:
+            return "Zenith Motors (In-House)"
+        return source
+    # Wikimedia / Wikipedia
+    if "wikimedia.org" in source or "wikipedia.org" in source:
+        return "Wikimedia Commons"
+    # Pexels / Pixabay / other known sources
+    if "pexels.com" in source:
+        return "Pexels"
+    if "pixabay.com" in source:
+        return "Pixabay"
+    # Generic: strip protocol and query string, show domain
+    domain = re.sub(r"^https?://", "", source).split("/")[0].split("?")[0]
+    return domain
 
 
 def _format_timestamp(seconds: float) -> str:
@@ -64,35 +128,76 @@ def build_description_with_chapters(
     chapter_timings: list[dict[str, Any]],
     attributions: list[dict[str, str]]
 ) -> str:
-    """Build full YouTube description with timestamp chapters and CC attributions."""
-    lines = [
+    """Build full YouTube description with timestamp chapters and CC attributions, strictly <= 4,900 chars."""
+    header_lines = [
         f"An in-depth documentary exploring the engineering, telemetry, and hidden history of the {brand} {model}.",
         "",
         "CHAPTER TIMESTAMPS:",
     ]
     for ch in chapter_timings:
         ts_str = _format_timestamp(ch["start_seconds"])
-        lines.append(f"{ts_str} - {ch['title']}")
+        ch_title = _clean_single_line(str(ch.get("title", "")), max_len=95)
+        if ch_title:
+            header_lines.append(f"{ts_str} - {ch_title}")
 
-    lines.extend([
+    attr_header = [
         "",
         "---",
         "AUTOMOTIVE ARCHIVES & ATTRIBUTIONS:",
         "Visuals and documentation referenced under Creative Commons and public domain:",
-    ])
+    ]
+    attr_lines: list[str] = []
+    seen_attr = set()
     for att in attributions[:12]:
-        author = att.get("author", "Contributor")
-        license_type = att.get("license", "CC-BY-SA")
-        source = att.get("source", "Wikimedia Commons")
-        lines.append(f"• {author} ({license_type}) via {source}")
+        author = _clean_single_line(str(att.get("author", "Contributor")), max_len=80) or "Contributor"
+        license_type = _clean_single_line(str(att.get("license", "CC-BY-SA")), max_len=40) or "CC-BY-SA"
+        raw_source = str(att.get("source", "Wikimedia Commons"))
+        source_label = _clean_single_line(_clean_source_for_description(raw_source), max_len=60)
+        key = (author, license_type, source_label)
+        if key in seen_attr:
+            continue
+        seen_attr.add(key)
+        attr_lines.append(f"• {author} ({license_type}) via {source_label}")
 
-    lines.extend([
+    brand_tag = re.sub(r"[^a-zA-Z0-9]", "", brand) or "Supercars"
+    model_tag = re.sub(r"[^a-zA-Z0-9]", "", model) or "Automotive"
+    footer_lines = [
         "",
         "DISCLOSURE: This documentary utilizes factual historical archives and AI-assisted production tools (synthetic narration and telemetric graphics) in compliance with YouTube Community Guidelines.",
         "",
-        f"#{brand.replace(' ', '')} #{model.replace(' ', '')} #Supercars #Documentary #EngineeringExplained #ZenithMotors"
-    ])
-    return _sanitize_text("\n".join(lines))
+        f"#{brand_tag} #{model_tag} #Supercars #Documentary #EngineeringExplained #ZenithMotors",
+    ]
+
+    # Trim attribution lines first if ever needed so total length stays strictly under YouTube's 5,000-char limit
+    while True:
+        candidate = "\n".join(header_lines + attr_header + attr_lines + footer_lines)
+        sanitized = _sanitize_text(candidate)
+        if len(sanitized) <= 4900 and len(sanitized.encode("utf-8")) <= 4900:
+            return sanitized
+        if attr_lines:
+            attr_lines.pop()
+        else:
+            return _enforce_youtube_desc_limit(sanitized, max_chars=4900)
+
+
+def _clean_tags(raw_tags: list[str], max_total_chars: int = 400) -> list[str]:
+    """Sanitize and enforce YouTube's 500-char combined tag limit (accounting for multi-word quotes)."""
+    cleaned: list[str] = []
+    seen = set()
+    total = 0
+    for tag in raw_tags:
+        t = _clean_single_line(tag, max_len=60).replace(",", "")
+        if not t or t.lower() in seen:
+            continue
+        # Multi-word tags count as quoted ("tag") toward YouTube's 500-char budget
+        quoted_overhead = 2 if " " in t else 0
+        added = len(t) + quoted_overhead + (1 if cleaned else 0)
+        if total + added > max_total_chars:
+            break
+        cleaned.append(t)
+        seen.add(t.lower())
+        total += added
+    return cleaned
 
 
 def upload_longform_video(
@@ -108,26 +213,27 @@ def upload_longform_video(
     is_dry_run: bool = False
 ) -> tuple[str | None, str]:
     """Publish long-form documentary episode to YouTube with chapters, thumbnail, and captions."""
+    # Title under 70 chars, curiosity-driven
+    raw_title = f"{brand} {model}: The Engineering Masterclass That Defied Physics"
+    if len(raw_title) > 70:
+        raw_title = f"{brand} {model}: The Untold Engineering Story"
+    title = _clean_single_line(raw_title, max_len=70)
+
+    description = build_description_with_chapters(brand, model, "", chapter_timings, attributions)
+    tags = _clean_tags([brand, model, "Supercar", "Hypercar", "Engineering", "Documentary", "TopGear", "Review"])
+
     if is_dry_run:
-        print(f"  [Uploader] [DRY RUN] Would upload {video_path.name} to YouTube with thumbnail and chapters.")
+        print(f"  [Uploader] [DRY RUN] Would upload {video_path.name} ('{title}', desc={len(description)} chars, tags={len(tags)}).")
         return "DRY_RUN_YT_ID_12345", ""
 
     token, err = get_youtube_access_token(env)
     if not token:
         return None, f"Auth failed: {err}"
 
-    # Title under 70 chars, curiosity-driven
-    raw_title = f"{brand} {model}: The Engineering Masterclass That Defied Physics"
-    if len(raw_title) > 70:
-        raw_title = f"{brand} {model}: The Untold Engineering Story"
-    title = _sanitize_text(raw_title)[:70]
-
-    description = build_description_with_chapters(brand, model, "", chapter_timings, attributions)
-
     snippet = {
         "title": title,
         "description": description,
-        "tags": [brand, model, "Supercar", "Hypercar", "Engineering", "Documentary", "TopGear", "Review"],
+        "tags": tags,
         "categoryId": "2",  # Autos & Vehicles
     }
     status = {
@@ -136,7 +242,7 @@ def upload_longform_video(
     }
 
     file_size = video_path.stat().st_size
-    print(f"  [Uploader] Uploading '{title}' ({file_size // (1024 * 1024)} MB)...")
+    print(f"  [Uploader] Uploading '{title}' ({file_size // (1024 * 1024)} MB, desc={len(description)} chars)...")
 
     # Step 1: Resumable upload initialization
     init_headers = {
@@ -152,7 +258,7 @@ def upload_longform_video(
         timeout=30,
     )
     if init_res.status_code not in (200, 201):
-        return None, f"init_upload_failed_{init_res.status_code}_{init_res.text[:150]}"
+        return None, f"init_upload_failed_{init_res.status_code}_{init_res.text[:500]}"
 
     upload_url = init_res.headers.get("Location")
     if not upload_url:
