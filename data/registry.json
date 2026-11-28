@@ -2278,6 +2278,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "morgan_aero_8",
+      "brand": "Morgan",
+      "model": "Aero 8",
+      "format": "speed_ramp",
+      "caption_hash": "d2de9ef6fa3988eb",
+      "media_id": "17918642196557491",
+      "yt_id": null,
+      "media_file": "reel_20261128_181633.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-11-28T18:18:37.039905+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

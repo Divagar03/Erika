@@ -7707,5 +7707,151 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Hispano_Suiza_K6_Cabriolet_(1932).jpg"
       }
     ]
+  },
+  "morgan_aero_8": {
+    "display_name": "Morgan Aero 8",
+    "brand": "Morgan",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Morgan Aero 8 (Cream).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/Morgan_Aero_8_%28Cream%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Morgan_Aero_8_%28Cream%29.jpg/1280px-Morgan_Aero_8_%28Cream%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "artist": "Gavin Collins",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Morgan_Aero_8_(Cream).jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Morgan Aero 8.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY-SA 3.0",
+        "artist": "Nrbelex",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Morgan_Aero_8.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2002 Morgan Aero 8.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/2002_Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/2002_Morgan_Aero_8.jpg/1280px-2002_Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2002_Morgan_Aero_8.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Light blue Morgan Aero 8 parked in Minato, Tokyo.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Light_blue_Morgan_Aero_8_parked_in_Minato%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Light_blue_Morgan_Aero_8_parked_in_Minato%2C_Tokyo.jpg/1280px-Light_blue_Morgan_Aero_8_parked_in_Minato%2C_Tokyo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "artist": "Syced",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Light_blue_Morgan_Aero_8_parked_in_Minato,_Tokyo.jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2006 SAG - Morgan aero 8 -03.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/2006_SAG_-_Morgan_aero_8_-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/2006_SAG_-_Morgan_aero_8_-03.jpg/1280px-2006_SAG_-_Morgan_aero_8_-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "artist": "Semnoz",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2006_SAG_-_Morgan_aero_8_-03.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2011 Morgan Aero 8 Supersports.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2011_Morgan_Aero_8_Supersports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/2011_Morgan_Aero_8_Supersports.jpg/1280px-2011_Morgan_Aero_8_Supersports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2011_Morgan_Aero_8_Supersports.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2003 Morgan Aero 8.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/2003_Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2003_Morgan_Aero_8.jpg/1280px-2003_Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2003_Morgan_Aero_8.jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2017 Morgan Aero 8.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/2017_Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2017_Morgan_Aero_8.jpg/1280px-2017_Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2017_Morgan_Aero_8.jpg"
+      },
+      {
+        "file": "shot_9.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2018 Morgan Aero 8.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2c/2018_Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2018_Morgan_Aero_8.jpg/1280px-2018_Morgan_Aero_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2018_Morgan_Aero_8.jpg"
+      },
+      {
+        "file": "shot_10.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Morgan Aero 8 at RAI.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Morgan_Aero_8_at_RAI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Morgan_Aero_8_at_RAI.JPG/1280px-Morgan_Aero_8_at_RAI.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 3.0",
+        "artist": "Iamthestig",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Morgan_Aero_8_at_RAI.JPG"
+      },
+      {
+        "file": "shot_11.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2018 Morgan Aero 8 Last of Line.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/2018_Morgan_Aero_8_Last_of_Line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/2018_Morgan_Aero_8_Last_of_Line.jpg/1280px-2018_Morgan_Aero_8_Last_of_Line.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2018_Morgan_Aero_8_Last_of_Line.jpg"
+      },
+      {
+        "file": "shot_12.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Morgan aero eight.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Morgan_aero_eight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Morgan_aero_eight.jpg/1280px-Morgan_aero_eight.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "exfordy (Flickr User)",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Morgan_aero_eight.jpg"
+      },
+      {
+        "file": "shot_13.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2007 Morgan Aero 8 Chassis - SA9AERO80004J0457.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/2007_Morgan_Aero_8_Chassis_-_SA9AERO80004J0457.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/2007_Morgan_Aero_8_Chassis_-_SA9AERO80004J0457.jpg/1280px-2007_Morgan_Aero_8_Chassis_-_SA9AERO80004J0457.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2007_Morgan_Aero_8_Chassis_-_SA9AERO80004J0457.jpg"
+      },
+      {
+        "file": "shot_14.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Morgan Aero 8 convertible (14911992686).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Morgan_Aero_8_convertible_%2814911992686%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Morgan_Aero_8_convertible_%2814911992686%29.jpg/1280px-Morgan_Aero_8_convertible_%2814911992686%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "free photos &amp; art",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Morgan_Aero_8_convertible_(14911992686).jpg"
+      }
+    ]
   }
 }

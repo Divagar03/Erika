@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 33,
-  "last_brand": "Hispano-Suiza",
+  "brand_pointer": 34,
+  "last_brand": "Morgan",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -14806,8 +14806,8 @@
         "Plus 4",
         "Morgan Roadster"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Aero 8",
       "models": {
         "Plus 4": {
           "used_colours": [],
@@ -14828,8 +14828,10 @@
           "category": "Classic"
         },
         "Aero 8": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -18373,6 +18375,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18000749559061908"
+    },
+    {
+      "timestamp": "2026-11-28T18:18:37.045475Z",
+      "brand": "Morgan",
+      "model": "Aero 8",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17918642196557491"
     }
   ]
 }
