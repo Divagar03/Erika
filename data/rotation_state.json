@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 36,
-  "last_brand": "Abarth",
+  "brand_pointer": 37,
+  "last_brand": "Reliant",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -17587,8 +17587,8 @@
         "Reliant Sabre",
         "Regal"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Scimitar GTE",
       "models": {
         "Robin": {
           "used_colours": [],
@@ -17603,8 +17603,10 @@
           "category": "Microcar"
         },
         "Scimitar GTE": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "yellow"
+          ],
+          "last_colour": "yellow",
           "unavailable_until_next_cycle": false,
           "category": "Microcar"
         },
@@ -18395,6 +18397,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18121377613812684"
+    },
+    {
+      "timestamp": "2026-11-29T13:39:44.149979Z",
+      "brand": "Reliant",
+      "model": "Scimitar GTE",
+      "colour": "yellow",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18130945525960363"
     }
   ]
 }

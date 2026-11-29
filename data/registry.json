@@ -2318,6 +2318,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "reliant_scimitar_gte",
+      "brand": "Reliant",
+      "model": "Scimitar GTE",
+      "format": "night_city",
+      "caption_hash": "962e219b375c4396",
+      "media_id": "18130945525960363",
+      "yt_id": "ychPDwi9iEs",
+      "media_file": "reel_20261129_133804.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-11-29T13:39:44.145587+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
