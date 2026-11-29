@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 37,
-  "last_brand": "Reliant",
+  "brand_pointer": 38,
+  "last_brand": "Devel",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -3624,12 +3624,14 @@
       "model_queue": [
         "Sixteen"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Sixteen",
       "models": {
         "Sixteen": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "yellow"
+          ],
+          "last_colour": "yellow",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         }
@@ -18406,6 +18408,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18130945525960363"
+    },
+    {
+      "timestamp": "2026-11-29T20:39:31.349445Z",
+      "brand": "Devel",
+      "model": "Sixteen",
+      "colour": "yellow",
+      "num_clips": 3,
+      "clip_hashes": [],
+      "post_id": "17902434261393177"
     }
   ]
 }

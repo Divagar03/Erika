@@ -8145,5 +8145,41 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Reliant_Scimitar_GTE_(SE5A)_side.jpg"
       }
     ]
+  },
+  "devel_sixteen": {
+    "display_name": "Devel Sixteen",
+    "brand": "Devel",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Devel Sixteen V-8 Prototype (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Devel_Sixteen_V-8_Prototype_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Devel_Sixteen_V-8_Prototype_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY 2.0",
+        "artist": "Chad Kainz",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Devel_Sixteen_V-8_Prototype_(cropped).jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Devel Sixteen.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Devel_Sixteen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Devel_Sixteen.jpg/1280px-Devel_Sixteen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "CR7Legend7",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Devel_Sixteen.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Devel Sixteen V-8 Prototype.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Devel_Sixteen_V-8_Prototype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Devel_Sixteen_V-8_Prototype.jpg/1280px-Devel_Sixteen_V-8_Prototype.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "Chad Kainz",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Devel_Sixteen_V-8_Prototype.jpg"
+      }
+    ]
   }
 }
