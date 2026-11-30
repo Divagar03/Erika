@@ -1,8 +1,8 @@
 {
   "date": "2026-11-30",
   "source_date": "2026-11-29",
-  "target_count": 3,
-  "published_today": 3,
+  "target_count": 4,
+  "published_today": 4,
   "queue": [
     {
       "id": "reel_20261129_071244",
@@ -35,6 +35,17 @@
       "status": "published",
       "yt_id": "ookY5j7sBqw",
       "published_at": "2026-11-30T13:29:09.628678+00:00",
+      "error": null
+    },
+    {
+      "id": "reel_20261128_181633",
+      "media_file": "reel_20261128_181633.mp4",
+      "title": "Morgan Aero 8 • Supercar Reel #Shorts",
+      "caption": "That blue blur just rewrote the rules. 💨\n\nThe Morgan Aero 8 hits hard, sounds louder, and leaves the ordinary in its wake. Hand-built heritage meets aero attitude in every frame.\n\nRate this spec 1–10 👇\n\n#morgan #morganaero8 #classiccars #vintagecars #carhistory #automotive #carreels",
+      "set_name": "set=morgan_aero_8, format=speed_ramp, media_id=17918642196557491, yt_err=daily_quota_limit_reached",
+      "status": "published",
+      "yt_id": "rri6dgoVHZM",
+      "published_at": "2026-11-30T18:17:13.144688+00:00",
       "error": null
     }
   ]
