@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 39,
-  "last_brand": "Noble",
+  "brand_pointer": 40,
+  "last_brand": "Mini",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -8686,8 +8686,8 @@
         "Mini 1000",
         "Mini Clubman"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Mini Moke",
       "models": {
         "Cooper S": {
           "used_colours": [],
@@ -8726,8 +8726,10 @@
           "category": "Classic"
         },
         "Mini Moke": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -18428,6 +18430,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18120987572120539"
+    },
+    {
+      "timestamp": "2026-11-30T13:29:09.636167Z",
+      "brand": "Mini",
+      "model": "Mini Moke",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18113722163265420"
     }
   ]
 }
