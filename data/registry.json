@@ -2358,6 +2358,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "noble_m400",
+      "brand": "Noble",
+      "model": "M400",
+      "format": "night_city",
+      "caption_hash": "b684b4a62ea45d2e",
+      "media_id": "18120987572120539",
+      "yt_id": "W-CUrsKYuF0",
+      "media_file": "reel_20261130_083231.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-11-30T08:34:20.751842+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
