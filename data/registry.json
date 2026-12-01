@@ -2438,6 +2438,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "polestar_polestar_3",
+      "brand": "Polestar",
+      "model": "Polestar 3",
+      "format": "speed_ramp",
+      "caption_hash": "bb1a3026bdaeb9a8",
+      "media_id": "17916395160560570",
+      "yt_id": "3MzDxDDcoa8",
+      "media_file": "reel_20261201_061738.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-01T06:19:44.994949+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

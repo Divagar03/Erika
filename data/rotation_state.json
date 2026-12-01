@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 42,
-  "last_brand": "Artega",
+  "brand_pointer": 43,
+  "last_brand": "Polestar",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -9342,8 +9342,8 @@
         "Precept Concept",
         "Polestar 2"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Polestar 3",
       "models": {
         "Polestar 1": {
           "used_colours": [],
@@ -9358,8 +9358,10 @@
           "category": "EV"
         },
         "Polestar 3": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "EV"
         },
@@ -18461,6 +18463,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18663188626024472"
+    },
+    {
+      "timestamp": "2026-12-01T06:19:45.000847Z",
+      "brand": "Polestar",
+      "model": "Polestar 3",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17916395160560570"
     }
   ]
 }

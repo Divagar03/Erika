@@ -8755,5 +8755,151 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_en_el_Sal%C3%B3n_de_Frankfurt_2011_-_004.jpg"
       }
     ]
+  },
+  "polestar_polestar_3": {
+    "display_name": "Polestar Polestar 3",
+    "brand": "Polestar",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 014.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Polestar_3_014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Polestar_3_014.jpg/1280px-Polestar_3_014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_014.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 013.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Polestar_3_013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Polestar_3_013.jpg/1280px-Polestar_3_013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_013.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 012.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Polestar_3_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Polestar_3_012.jpg/1280px-Polestar_3_012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_012.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2024 Polestar 3 3.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/2024_Polestar_3_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/2024_Polestar_3_3.jpg/1280px-2024_Polestar_3_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2024_Polestar_3_3.jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 015.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Polestar_3_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Polestar_3_015.jpg/1280px-Polestar_3_015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_015.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 002.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Polestar_3_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Polestar_3_002.jpg/1280px-Polestar_3_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_002.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 001.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/Polestar_3_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Polestar_3_001.jpg/1280px-Polestar_3_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_001.jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 003.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Polestar_3_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Polestar_3_003.jpg/1280px-Polestar_3_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_003.jpg"
+      },
+      {
+        "file": "shot_9.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 004.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Polestar_3_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Polestar_3_004.jpg/1280px-Polestar_3_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_004.jpg"
+      },
+      {
+        "file": "shot_10.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 005.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/05/Polestar_3_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Polestar_3_005.jpg/1280px-Polestar_3_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_005.jpg"
+      },
+      {
+        "file": "shot_11.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 006.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/Polestar_3_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Polestar_3_006.jpg/1280px-Polestar_3_006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_006.jpg"
+      },
+      {
+        "file": "shot_12.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 007.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Polestar_3_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Polestar_3_007.jpg/1280px-Polestar_3_007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_007.jpg"
+      },
+      {
+        "file": "shot_13.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 009.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Polestar_3_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Polestar_3_009.jpg/1280px-Polestar_3_009.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_009.jpg"
+      },
+      {
+        "file": "shot_14.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Polestar 3 008.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Polestar_3_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Polestar_3_008.jpg/1280px-Polestar_3_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JustAnotherCarDesigner",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_008.jpg"
+      }
+    ]
   }
 }
