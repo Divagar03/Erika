@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 43,
-  "last_brand": "Polestar",
+  "brand_pointer": 44,
+  "last_brand": "Perodua",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -16991,8 +16991,8 @@
         "Alza",
         "Bezza"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Aruz",
       "models": {
         "Myvi": {
           "used_colours": [],
@@ -17015,12 +17015,14 @@
         "Ativa": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Malaysian"
         },
         "Aruz": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "yellow"
+          ],
+          "last_colour": "yellow",
           "unavailable_until_next_cycle": false,
           "category": "Malaysian"
         },
@@ -18472,6 +18474,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17916395160560570"
+    },
+    {
+      "timestamp": "2026-12-01T15:15:19.957883Z",
+      "brand": "Perodua",
+      "model": "Aruz",
+      "colour": "yellow",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "18383556256243376"
     }
   ]
 }

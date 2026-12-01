@@ -2458,6 +2458,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "perodua_aruz",
+      "brand": "Perodua",
+      "model": "Aruz",
+      "format": "speed_ramp",
+      "caption_hash": "736bda860bb20087",
+      "media_id": "18383556256243376",
+      "yt_id": "WqghoKyglRs",
+      "media_file": "reel_20261201_151334.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-01T15:15:19.951036+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

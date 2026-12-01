@@ -8901,5 +8901,101 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Polestar_3_008.jpg"
       }
     ]
+  },
+  "perodua_aruz": {
+    "display_name": "Perodua Aruz",
+    "brand": "Perodua",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Perodua Aruz AV in Penang, Malaysia (1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Perodua_Aruz_AV_in_Penang%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Perodua_Aruz_AV_in_Penang%2C_Malaysia_%281%29.jpg/1280px-Perodua_Aruz_AV_in_Penang%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bindydad123",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Perodua_Aruz_AV_in_Penang,_Malaysia_(1).jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Perodua Axia, Perodua Myvi and Perodua Aruz (1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Perodua_Axia%2C_Perodua_Myvi_and_Perodua_Aruz_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Perodua_Axia%2C_Perodua_Myvi_and_Perodua_Aruz_%281%29.jpg/1280px-Perodua_Axia%2C_Perodua_Myvi_and_Perodua_Aruz_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bindydad123",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Perodua_Axia,_Perodua_Myvi_and_Perodua_Aruz_(1).jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Perodua Aruz (F850) 1.5 AV.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Perodua_Aruz_%28F850%29_1.5_AV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Perodua_Aruz_%28F850%29_1.5_AV.jpg/1280px-Perodua_Aruz_%28F850%29_1.5_AV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "Hdbdp4",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Perodua_Aruz_(F850)_1.5_AV.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2019 Perodua Aruz 1.5 AV (69).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/2019_Perodua_Aruz_1.5_AV_%2869%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2019_Perodua_Aruz_1.5_AV_%2869%29.jpg/1280px-2019_Perodua_Aruz_1.5_AV_%2869%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bindydad123",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2019_Perodua_Aruz_1.5_AV_(69).jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Perodua Aruz 1.5 AV Test Drive Car in Malaysia (1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Perodua_Aruz_1.5_AV_Test_Drive_Car_in_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Perodua_Aruz_1.5_AV_Test_Drive_Car_in_Malaysia_%281%29.jpg/1280px-Perodua_Aruz_1.5_AV_Test_Drive_Car_in_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bindydad123",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Perodua_Aruz_1.5_AV_Test_Drive_Car_in_Malaysia_(1).jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2019 Perodua Aruz 1.5 AV (81).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/2019_Perodua_Aruz_1.5_AV_%2881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/2019_Perodua_Aruz_1.5_AV_%2881%29.jpg/1280px-2019_Perodua_Aruz_1.5_AV_%2881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bindydad123",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2019_Perodua_Aruz_1.5_AV_(81).jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2019 Perodua Aruz 1.5 X (59).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/2019_Perodua_Aruz_1.5_X_%2859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2019_Perodua_Aruz_1.5_X_%2859%29.jpg/1280px-2019_Perodua_Aruz_1.5_X_%2859%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bindydad123",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2019_Perodua_Aruz_1.5_X_(59).jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2019 Perodua Aruz 1.5 X (86).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/2019_Perodua_Aruz_1.5_X_%2886%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2019_Perodua_Aruz_1.5_X_%2886%29.jpg/1280px-2019_Perodua_Aruz_1.5_X_%2886%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bindydad123",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2019_Perodua_Aruz_1.5_X_(86).jpg"
+      },
+      {
+        "file": "shot_9.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2019 Perodua Aruz in Penang, Malaysia (1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/78/2019_Perodua_Aruz_in_Penang%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2019_Perodua_Aruz_in_Penang%2C_Malaysia_%281%29.jpg/1280px-2019_Perodua_Aruz_in_Penang%2C_Malaysia_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Bindydad123",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2019_Perodua_Aruz_in_Penang,_Malaysia_(1).jpg"
+      }
+    ]
   }
 }
