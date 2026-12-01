@@ -8609,5 +8609,151 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Delahaye_Type_135_MS_Ghia-Turin_coupe_(1949).jpg"
       }
     ]
+  },
+  "artega_gt": {
+    "display_name": "Artega GT",
+    "brand": "Artega",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Delbrück-Artega GT.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Delbr%C3%BCck-Artega_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Delbr%C3%BCck-Artega_GT.jpg/1280px-Delbr%C3%BCck-Artega_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "artist": "Athde",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Delbr%C3%BCck-Artega_GT.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT (8159691261).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Artega_GT_%288159691261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Artega_GT_%288159691261%29.jpg/1280px-Artega_GT_%288159691261%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "nakhon100",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_(8159691261).jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Artega_GT.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Artega_GT.JPG/1280px-Artega_GT.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 3.0",
+        "artist": "Thomas doerfer",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT.JPG"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT (5429550318).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Artega_GT_%285429550318%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Artega_GT_%285429550318%29.jpg/1280px-Artega_GT_%285429550318%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "nakhon100",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_(5429550318).jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT Heck.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Artega_GT_Heck.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Artega_GT_Heck.JPG/1280px-Artega_GT_Heck.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 3.0",
+        "artist": "Thomas doerfer",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_Heck.JPG"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT front.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Artega_GT_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Artega_GT_front.jpg/1280px-Artega_GT_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0 de",
+        "artist": "LSDSL",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_front.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT en el Salón de Frankfurt 2011 - 001.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Artega_GT_en_el_Sal%C3%B3n_de_Frankfurt_2011_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Artega_GT_en_el_Sal%C3%B3n_de_Frankfurt_2011_-_001.jpg/1280px-Artega_GT_en_el_Sal%C3%B3n_de_Frankfurt_2011_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0",
+        "artist": "David Villarreal Fernández",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_en_el_Sal%C3%B3n_de_Frankfurt_2011_-_001.jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT (5429550320).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Artega_GT_%285429550320%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Artega_GT_%285429550320%29.jpg/1280px-Artega_GT_%285429550320%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "nakhon100",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_(5429550320).jpg"
+      },
+      {
+        "file": "shot_9.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Artega_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Artega_GT.jpg/1280px-Artega_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 3.0",
+        "artist": "Zölle",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT.jpg"
+      },
+      {
+        "file": "shot_10.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT rear.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Artega_GT_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Artega_GT_rear.jpg/1280px-Artega_GT_rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0 de",
+        "artist": "LSDSL",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_rear.jpg"
+      },
+      {
+        "file": "shot_11.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT 1Y7A6094.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Artega_GT_1Y7A6094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Artega_GT_1Y7A6094.jpg/1280px-Artega_GT_1Y7A6094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander Migl",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_1Y7A6094.jpg"
+      },
+      {
+        "file": "shot_12.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT roof.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Artega_GT_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Artega_GT_roof.jpg/1280px-Artega_GT_roof.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0 de",
+        "artist": "LSDSL",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_roof.jpg"
+      },
+      {
+        "file": "shot_13.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT (5429550312).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Artega_GT_%285429550312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Artega_GT_%285429550312%29.jpg/1280px-Artega_GT_%285429550312%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "nakhon100",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_(5429550312).jpg"
+      },
+      {
+        "file": "shot_14.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Artega GT en el Salón de Frankfurt 2011 - 004.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/Artega_GT_en_el_Sal%C3%B3n_de_Frankfurt_2011_-_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Artega_GT_en_el_Sal%C3%B3n_de_Frankfurt_2011_-_004.jpg/1280px-Artega_GT_en_el_Sal%C3%B3n_de_Frankfurt_2011_-_004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0",
+        "artist": "David Villarreal Fernández",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Artega_GT_en_el_Sal%C3%B3n_de_Frankfurt_2011_-_004.jpg"
+      }
+    ]
   }
 }

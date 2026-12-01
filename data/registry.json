@@ -2418,6 +2418,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "artega_gt",
+      "brand": "Artega",
+      "model": "GT",
+      "format": "night_city",
+      "caption_hash": "7c7ae6684f50fae3",
+      "media_id": "18663188626024472",
+      "yt_id": "tmrnvkID5II",
+      "media_file": "reel_20261201_021821.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-01T02:19:40.701010+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

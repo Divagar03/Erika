@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 41,
-  "last_brand": "Delahaye",
+  "brand_pointer": 42,
+  "last_brand": "Artega",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -15760,12 +15760,14 @@
         "Scalo",
         "Artega GT"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "GT",
       "models": {
         "GT": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Sports"
         },
@@ -15778,7 +15780,7 @@
         "SE": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         },
         "Artega GT": {
@@ -15796,7 +15798,7 @@
         "Artega Scalo Superelletra": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         }
       }
@@ -18450,6 +18452,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17867844195694927"
+    },
+    {
+      "timestamp": "2026-12-01T02:19:40.708844Z",
+      "brand": "Artega",
+      "model": "GT",
+      "colour": "red",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18663188626024472"
     }
   ]
 }
