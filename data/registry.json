@@ -2478,6 +2478,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "hudson_hornet",
+      "brand": "Hudson",
+      "model": "Hornet",
+      "format": "engine_sound_showcase",
+      "caption_hash": "858cde2f11342185",
+      "media_id": "18037102019883929",
+      "yt_id": null,
+      "media_file": "reel_20261201_181602.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-01T18:18:31.193071+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

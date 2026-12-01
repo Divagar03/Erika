@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 44,
-  "last_brand": "Perodua",
+  "brand_pointer": 45,
+  "last_brand": "Hudson",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -13611,12 +13611,14 @@
         "Hudson Italia",
         "Jet"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Hornet",
       "models": {
         "Hornet": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -18483,6 +18485,15 @@
       "num_clips": 4,
       "clip_hashes": [],
       "post_id": "18383556256243376"
+    },
+    {
+      "timestamp": "2026-12-01T18:18:31.199431Z",
+      "brand": "Hudson",
+      "model": "Hornet",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18037102019883929"
     }
   ]
 }
