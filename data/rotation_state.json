@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 48,
-  "last_brand": "Donkervoort",
+  "brand_pointer": 49,
+  "last_brand": "Fiat",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -9051,8 +9051,8 @@
         "Coupe 20V Turbo",
         "Dino Spider"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Panda 4x4",
       "models": {
         "500 Abarth": {
           "used_colours": [],
@@ -9073,8 +9073,10 @@
           "category": "Classic/Hatch"
         },
         "Panda 4x4": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Classic/Hatch"
         },
@@ -18527,6 +18529,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18503491612107812"
+    },
+    {
+      "timestamp": "2026-12-02T18:19:33.295273Z",
+      "brand": "Fiat",
+      "model": "Panda 4x4",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18226096156340481"
     }
   ]
 }

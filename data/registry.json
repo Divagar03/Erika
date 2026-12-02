@@ -2558,6 +2558,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "fiat_panda_4x4",
+      "brand": "Fiat",
+      "model": "Panda 4x4",
+      "format": "phonk_bass_drop",
+      "caption_hash": "797db3e0327f7eb5",
+      "media_id": "18226096156340481",
+      "yt_id": null,
+      "media_file": "reel_20261202_181810.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-02T18:19:33.289494+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
