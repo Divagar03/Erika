@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 45,
-  "last_brand": "Hudson",
+  "brand_pointer": 46,
+  "last_brand": "Opel",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -9154,8 +9154,8 @@
         "Calibra",
         "Monaro VXR"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Lotus Carlton",
       "models": {
         "Calibra": {
           "used_colours": [],
@@ -9206,8 +9206,10 @@
           "category": "European Performance"
         },
         "Lotus Carlton": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "European Performance"
         }
@@ -18494,6 +18496,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18037102019883929"
+    },
+    {
+      "timestamp": "2026-12-02T02:47:26.096445Z",
+      "brand": "Opel",
+      "model": "Lotus Carlton",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17990680730888861"
     }
   ]
 }

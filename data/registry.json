@@ -2498,6 +2498,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "opel_lotus_carlton",
+      "brand": "Opel",
+      "model": "Lotus Carlton",
+      "format": "night_city",
+      "caption_hash": "370f65b2142c11e0",
+      "media_id": "17990680730888861",
+      "yt_id": "XGDlVBCk5Oo",
+      "media_file": "reel_20261202_024600.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-02T02:47:26.092303+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
