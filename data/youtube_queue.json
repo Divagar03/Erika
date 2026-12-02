@@ -2,7 +2,7 @@
   "date": "2026-12-02",
   "source_date": "2026-12-01",
   "target_count": 4,
-  "published_today": 3,
+  "published_today": 4,
   "queue": [
     {
       "id": "reel_20261201_021821",
@@ -43,9 +43,9 @@
       "title": "Hudson Hornet • Supercar Reel #Shorts",
       "caption": "That blue Hornet doesn’t purr—it announces itself. 🔥  \nHear the straight-six roar roll into a full-throttle exhaust symphony. Classic Hudson heritage, wrapped in a shape built to own the road.  \nRate this spec 1–10 👇\n\n#hudson #hudsonhornet #classiccars #vintagecars #carhistory #automotive #carreels",
       "set_name": "hudson_hornet",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "bgZ_qwDa3ws",
+      "published_at": "2026-12-02T17:03:31.674550+00:00",
       "error": null
     }
   ]
