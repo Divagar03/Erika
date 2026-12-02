@@ -2518,6 +2518,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "radical_rxc",
+      "brand": "Radical",
+      "model": "RXC",
+      "format": "phonk_bass_drop",
+      "caption_hash": "3fb1557b7188302a",
+      "media_id": "18090775388511943",
+      "yt_id": "2b0qYSYYgdo",
+      "media_file": "reel_20261202_061554.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-02T06:17:12.665423+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

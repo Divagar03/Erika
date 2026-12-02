@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 46,
-  "last_brand": "Opel",
+  "brand_pointer": 47,
+  "last_brand": "Radical",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -15204,13 +15204,13 @@
         "Radical RXC Turbo",
         "Radical SR1"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 4,
+      "last_model": "RXC",
       "models": {
         "SR3": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         },
         "SR8": {
@@ -15220,15 +15220,17 @@
           "category": "Sports"
         },
         "RXC": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Sports"
         },
         "Radical SR3 SL": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         },
         "Radical RXC Turbo": {
@@ -15252,7 +15254,7 @@
         "Radical Prosport": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         }
       }
@@ -18505,6 +18507,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17990680730888861"
+    },
+    {
+      "timestamp": "2026-12-02T06:17:12.671957Z",
+      "brand": "Radical",
+      "model": "RXC",
+      "colour": "blue",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "18090775388511943"
     }
   ]
 }
