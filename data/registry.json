@@ -2618,6 +2618,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "holden_hsv_senator",
+      "brand": "Holden",
+      "model": "HSV Senator",
+      "format": "night_city",
+      "caption_hash": "3ab0a0afee1bd728",
+      "media_id": "18015940838985778",
+      "yt_id": "zOpBNjbEsdg",
+      "media_file": "reel_20261203_143637.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-03T14:38:04.162781+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
