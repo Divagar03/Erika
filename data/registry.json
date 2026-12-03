@@ -2598,6 +2598,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "hummer_h3",
+      "brand": "Hummer",
+      "model": "H3",
+      "format": "rolling_shots",
+      "caption_hash": "0dd4808925df9b61",
+      "media_id": "18105028193562433",
+      "yt_id": "bwI0am4eMsc",
+      "media_file": "reel_20261203_061605.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-03T06:18:10.392733+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

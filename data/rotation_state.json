@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 50,
-  "last_brand": "Chevrolet",
+  "brand_pointer": 51,
+  "last_brand": "Hummer",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -12922,8 +12922,8 @@
         "H2",
         "H1"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "H3",
       "models": {
         "H1": {
           "used_colours": [],
@@ -12938,8 +12938,10 @@
           "category": "SUV"
         },
         "H3": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "SUV"
         },
@@ -12958,7 +12960,7 @@
         "Hummer H1 Alpha": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "SUV"
         },
         "Hummer EV Edition 1": {
@@ -12970,7 +12972,7 @@
         "Hummer EV SUV": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "SUV"
         },
         "Hummer EVX": {
@@ -18549,6 +18551,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17981144397174060"
+    },
+    {
+      "timestamp": "2026-12-03T06:18:10.400580Z",
+      "brand": "Hummer",
+      "model": "H3",
+      "colour": "orange",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18105028193562433"
     }
   ]
 }
