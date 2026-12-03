@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 49,
-  "last_brand": "Fiat",
+  "brand_pointer": 50,
+  "last_brand": "Chevrolet",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -4013,8 +4013,8 @@
         "Corvette C6 ZR1",
         "Corvette C8 E-Ray"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Colorado ZR2",
       "models": {
         "Corvette C1": {
           "used_colours": [],
@@ -4287,8 +4287,10 @@
           "category": "Muscle/Performance"
         },
         "Colorado ZR2": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Muscle/Performance"
         },
@@ -18538,6 +18540,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18226096156340481"
+    },
+    {
+      "timestamp": "2026-12-03T03:30:21.051682Z",
+      "brand": "Chevrolet",
+      "model": "Colorado ZR2",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17981144397174060"
     }
   ]
 }

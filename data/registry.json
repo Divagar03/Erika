@@ -2578,6 +2578,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "chevrolet_colorado_zr2",
+      "brand": "Chevrolet",
+      "model": "Colorado ZR2",
+      "format": "rolling_shots",
+      "caption_hash": "5ea8b6f3280575db",
+      "media_id": "17981144397174060",
+      "yt_id": "vt6VaAQNGX8",
+      "media_file": "reel_20261203_032839.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-03T03:30:21.045359+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
