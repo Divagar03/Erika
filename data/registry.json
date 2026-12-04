@@ -2638,6 +2638,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "tucker_tucker_1948_sedan",
+      "brand": "Tucker",
+      "model": "Tucker 1948 Sedan",
+      "format": "engine_sound_showcase",
+      "caption_hash": "e3433cd67ba72fab",
+      "media_id": "17889030102511357",
+      "yt_id": "pH_ke5ti58k",
+      "media_file": "reel_20261204_075942.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-04T08:01:14.926803+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
