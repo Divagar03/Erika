@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 53,
-  "last_brand": "Tucker",
+  "brand_pointer": 54,
+  "last_brand": "VinFast",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -16830,8 +16830,8 @@
         "VF 9",
         "VF 8"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "VF e34",
       "models": {
         "VF 3": {
           "used_colours": [],
@@ -16870,8 +16870,10 @@
           "category": "EV"
         },
         "VF e34": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "silver"
+          ],
+          "last_colour": "silver",
           "unavailable_until_next_cycle": false,
           "category": "EV"
         },
@@ -18582,6 +18584,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17889030102511357"
+    },
+    {
+      "timestamp": "2026-12-04T20:58:10.554630Z",
+      "brand": "VinFast",
+      "model": "VF e34",
+      "colour": "silver",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18136308379688127"
     }
   ]
 }

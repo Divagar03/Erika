@@ -2,7 +2,7 @@
   "date": "2026-12-04",
   "source_date": "2026-12-03",
   "target_count": 3,
-  "published_today": 2,
+  "published_today": 3,
   "queue": [
     {
       "id": "reel_20261203_032839",
@@ -32,9 +32,9 @@
       "title": "Holden Hsv Senator • Supercar Reel #Shorts",
       "caption": "Blue steel. City lights. The Senator owns the night. 🇦🇺  \nBuilt with HSV muscle and a V8 soundtrack that hits different after dark.  \nRate this spec 1–10 👇🔥\n\n#holden #holdenhsvsenator #supercars #carlifestyle #carreels #automotive",
       "set_name": "holden_hsv_senator",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "X1cRYJHi4vg",
+      "published_at": "2026-12-04T20:58:10.543476+00:00",
       "error": null
     }
   ]

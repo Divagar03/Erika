@@ -2658,6 +2658,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "vinfast_vf_e34",
+      "brand": "VinFast",
+      "model": "VF e34",
+      "format": "night_city",
+      "caption_hash": "5e197e36541c834d",
+      "media_id": "18136308379688127",
+      "yt_id": "X1cRYJHi4vg",
+      "media_file": "reel_20261204_205557.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-04T20:58:10.547986+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
