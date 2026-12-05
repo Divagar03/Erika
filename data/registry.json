@@ -2678,6 +2678,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "dacia_duster",
+      "brand": "Dacia",
+      "model": "Duster",
+      "format": "rolling_shots",
+      "caption_hash": "faa46d87234554e7",
+      "media_id": "18122876461973997",
+      "yt_id": "wZootkA6f7w",
+      "media_file": "reel_20261205_075526.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-05T07:57:34.849273+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

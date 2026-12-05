@@ -1,11 +1,10 @@
-# Daily Summary — 2026-12-04
+# Daily Summary — 2026-12-05
 
-- **Posts published today:** 2
+- **Posts published today:** 1
 - **Status:** Operational (12 Reels/Day schedule)
 
 ## Today's Published Reels
 | Time (UTC) | Vehicle Set | Format | IG Media ID | YouTube Short ID |
 | :--- | :--- | :--- | :--- | :--- |
-| 08:01 | tucker_tucker_1948_sedan | engine_sound_showcase | 17889030102511357 | pH_ke5ti58k |
-| 20:58 | vinfast_vf_e34 | night_city | 18136308379688127 | X1cRYJHi4vg |
+| 07:57 | dacia_duster | rolling_shots | 18122876461973997 | wZootkA6f7w |
 

@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 54,
-  "last_brand": "VinFast",
+  "brand_pointer": 56,
+  "last_brand": "Dacia",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -11090,12 +11090,14 @@
         "Dacia 500 Lastun",
         "1100"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Duster",
       "models": {
         "Duster": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Budget"
         },
@@ -16454,7 +16456,7 @@
         "Tank 300",
         "Wey Mocha"
       ],
-      "model_pointer": 0,
+      "model_pointer": 4,
       "last_model": null,
       "models": {
         "Haval H6": {
@@ -16478,7 +16480,7 @@
         "Tank 500": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Chinese"
         },
         "Tank 700": {
@@ -16490,7 +16492,7 @@
         "ORA Good Cat": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Chinese"
         },
         "Wey Mocha": {
@@ -16508,13 +16510,13 @@
         "Ora Ballet Cat": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Chinese"
         },
         "Haval Dargo": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Chinese"
         }
       }
@@ -18593,6 +18595,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18136308379688127"
+    },
+    {
+      "timestamp": "2026-12-05T07:57:34.856649Z",
+      "brand": "Dacia",
+      "model": "Duster",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18122876461973997"
     }
   ]
 }
