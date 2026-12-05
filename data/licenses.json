@@ -10531,5 +10531,117 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Dacia_Duster_204043.jpg"
       }
     ]
+  },
+  "mitsubishi_3000gt_vr_4_spyder": {
+    "display_name": "Mitsubishi 3000GT VR-4 Spyder",
+    "brand": "Mitsubishi",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1995 Mitsubishi 3000GT VR-4 Spyder, rear left (Greenwich).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/1995_Mitsubishi_3000GT_VR-4_Spyder%2C_rear_left_%28Greenwich%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/1995_Mitsubishi_3000GT_VR-4_Spyder%2C_rear_left_%28Greenwich%29.jpg/1280px-1995_Mitsubishi_3000GT_VR-4_Spyder%2C_rear_left_%28Greenwich%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "artist": "Mr.choppers",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1995_Mitsubishi_3000GT_VR-4_Spyder,_rear_left_(Greenwich).jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Mitsubishi 3000GT VR-4 Petersen Automotive Museum.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Mitsubishi_3000GT_VR-4_Petersen_Automotive_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mitsubishi_3000GT_VR-4_Petersen_Automotive_Museum.jpg/1280px-Mitsubishi_3000GT_VR-4_Petersen_Automotive_Museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "TaurusEmerald",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_3000GT_VR-4_Petersen_Automotive_Museum.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1995 Mitsubishi 3000GT VR-4 Spyder, Motul Trans Sport Show 2024, 05-25-2024.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/1995_Mitsubishi_3000GT_VR-4_Spyder%2C_Motul_Trans_Sport_Show_2024%2C_05-25-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/1995_Mitsubishi_3000GT_VR-4_Spyder%2C_Motul_Trans_Sport_Show_2024%2C_05-25-2024.jpg/1280px-1995_Mitsubishi_3000GT_VR-4_Spyder%2C_Motul_Trans_Sport_Show_2024%2C_05-25-2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Ethan Llamas",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1995_Mitsubishi_3000GT_VR-4_Spyder,_Motul_Trans_Sport_Show_2024,_05-25-2024.jpg"
+      }
+    ]
+  },
+  "mitsubishi_lancer_evolution_i": {
+    "display_name": "Mitsubishi Lancer Evolution I",
+    "brand": "Mitsubishi",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Mitsubishi evolution 008.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/20/Mitsubishi_evolution_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Mitsubishi_evolution_008.jpg/1280px-Mitsubishi_evolution_008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "artist": "Jacksonpuaminghow",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_evolution_008.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Mitsubishi evolution 010.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Mitsubishi_evolution_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Mitsubishi_evolution_010.jpg/1280px-Mitsubishi_evolution_010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "artist": "Jacksonpuaminghow",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_evolution_010.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Mitsubishi Lancer Evolution GSR III (Orange Julep).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Mitsubishi_Lancer_Evolution_GSR_III_%28Orange_Julep%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Mitsubishi_Lancer_Evolution_GSR_III_%28Orange_Julep%29.jpg/1280px-Mitsubishi_Lancer_Evolution_GSR_III_%28Orange_Julep%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "artist": "Bull-Doser",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_GSR_III_(Orange_Julep).jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Mitsubishi Lancer (2008) – rear view.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mitsubishi_Lancer_%282008%29_%E2%80%93_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mitsubishi_Lancer_%282008%29_%E2%80%93_rear_view.jpg/1280px-Mitsubishi_Lancer_%282008%29_%E2%80%93_rear_view.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "Acgskup",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_(2008)_%E2%80%93_rear_view.jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Mitsubishi Lancer EVO X.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Mitsubishi_Lancer_EVO_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Mitsubishi_Lancer_EVO_X.jpg/1280px-Mitsubishi_Lancer_EVO_X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "artist": "IFCAR",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_EVO_X.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Mitsubishi Lancer Evolution IV 1997.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Mitsubishi_Lancer_Evolution_IV_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mitsubishi_Lancer_Evolution_IV_1997.jpg/1280px-Mitsubishi_Lancer_Evolution_IV_1997.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Captainmorlypogi1959",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_IV_1997.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Mitsubishi Lancer Evolution at 2019 SF Auto Show.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mitsubishi_Lancer_Evolution_at_2019_SF_Auto_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Mitsubishi_Lancer_Evolution_at_2019_SF_Auto_Show.jpg/1280px-Mitsubishi_Lancer_Evolution_at_2019_SF_Auto_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "DestinationFearFan",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_at_2019_SF_Auto_Show.jpg"
+      }
+    ]
   }
 }

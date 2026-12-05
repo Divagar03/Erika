@@ -2698,6 +2698,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "mitsubishi_lancer_evolution_i",
+      "brand": "Mitsubishi",
+      "model": "Lancer Evolution I",
+      "format": "phonk_bass_drop",
+      "caption_hash": "bd89a0dd3e5b0a7e",
+      "media_id": "17997600525075472",
+      "yt_id": "tf-TXAailso",
+      "media_file": "reel_20261205_203533.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-05T20:37:33.693662+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

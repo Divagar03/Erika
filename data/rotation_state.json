@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 56,
-  "last_brand": "Dacia",
+  "brand_pointer": 57,
+  "last_brand": "Mitsubishi",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -6577,8 +6577,8 @@
         "Lancer Evolution II",
         "FTO"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Lancer Evolution I",
       "models": {
         "Lancer Evolution I-X": {
           "used_colours": [],
@@ -6599,8 +6599,10 @@
           "category": "JDM"
         },
         "Lancer Evolution I": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "JDM"
         },
@@ -6661,7 +6663,7 @@
         "3000GT VR-4 Spyder": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "JDM"
         },
         "GTO Twin Turbo": {
@@ -18604,6 +18606,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18122876461973997"
+    },
+    {
+      "timestamp": "2026-12-05T20:37:33.698488Z",
+      "brand": "Mitsubishi",
+      "model": "Lancer Evolution I",
+      "colour": "red",
+      "num_clips": 3,
+      "clip_hashes": [],
+      "post_id": "17997600525075472"
     }
   ]
 }
