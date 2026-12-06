@@ -2718,6 +2718,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "fisker_fisker_pear",
+      "brand": "Fisker",
+      "model": "Fisker Pear",
+      "format": "rolling_shots",
+      "caption_hash": "144050990fabebd0",
+      "media_id": "18126337630940997",
+      "yt_id": "XqKpx-18vjU",
+      "media_file": "reel_20261206_074135.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-06T07:42:59.456735+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

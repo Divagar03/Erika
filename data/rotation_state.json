@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 57,
-  "last_brand": "Mitsubishi",
+  "brand_pointer": 58,
+  "last_brand": "Fisker",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -17725,8 +17725,8 @@
         "Fisker Ronin",
         "Fisker Karma Revero"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Fisker Pear",
       "models": {
         "Karma": {
           "used_colours": [],
@@ -17753,8 +17753,10 @@
           "category": "EV"
         },
         "Fisker Pear": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "EV"
         },
@@ -18615,6 +18617,15 @@
       "num_clips": 3,
       "clip_hashes": [],
       "post_id": "17997600525075472"
+    },
+    {
+      "timestamp": "2026-12-06T07:42:59.464743Z",
+      "brand": "Fisker",
+      "model": "Fisker Pear",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18126337630940997"
     }
   ]
 }

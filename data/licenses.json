@@ -10643,5 +10643,101 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Lancer_Evolution_at_2019_SF_Auto_Show.jpg"
       }
     ]
+  },
+  "fisker_fisker_pear": {
+    "display_name": "Fisker Fisker Pear",
+    "brand": "Fisker",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Fisker Pear Motorworld Munich 1X7A0109.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/48/Fisker_Pear_Motorworld_Munich_1X7A0109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Fisker_Pear_Motorworld_Munich_1X7A0109.jpg/1280px-Fisker_Pear_Motorworld_Munich_1X7A0109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander-93",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fisker_Pear_Motorworld_Munich_1X7A0109.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Fisker Pear IAA 2023 1X7A0795.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Fisker_Pear_IAA_2023_1X7A0795.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Fisker_Pear_IAA_2023_1X7A0795.jpg/1280px-Fisker_Pear_IAA_2023_1X7A0795.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander-93",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fisker_Pear_IAA_2023_1X7A0795.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Fisker Pear Motorworld Munich 1X7A0097.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Fisker_Pear_Motorworld_Munich_1X7A0097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Fisker_Pear_Motorworld_Munich_1X7A0097.jpg/1280px-Fisker_Pear_Motorworld_Munich_1X7A0097.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander-93",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fisker_Pear_Motorworld_Munich_1X7A0097.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Fisker Pear Motorworld Munich 1X7A0123.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Fisker_Pear_Motorworld_Munich_1X7A0123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Fisker_Pear_Motorworld_Munich_1X7A0123.jpg/1280px-Fisker_Pear_Motorworld_Munich_1X7A0123.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander-93",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fisker_Pear_Motorworld_Munich_1X7A0123.jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Fisker Pear IAA 2023 1X7A0792.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Fisker_Pear_IAA_2023_1X7A0792.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Fisker_Pear_IAA_2023_1X7A0792.jpg/1280px-Fisker_Pear_IAA_2023_1X7A0792.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander-93",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fisker_Pear_IAA_2023_1X7A0792.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Fisker Pear Motorworld Munich 1X7A0094.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Fisker_Pear_Motorworld_Munich_1X7A0094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Fisker_Pear_Motorworld_Munich_1X7A0094.jpg/1280px-Fisker_Pear_Motorworld_Munich_1X7A0094.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander-93",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fisker_Pear_Motorworld_Munich_1X7A0094.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Fisker Pear, IAA Mobility 2023, Munich (P1110266-RR-Pano).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Fisker_Pear%2C_IAA_Mobility_2023%2C_Munich_%28P1110266-RR-Pano%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Fisker_Pear%2C_IAA_Mobility_2023%2C_Munich_%28P1110266-RR-Pano%29.jpg/1280px-Fisker_Pear%2C_IAA_Mobility_2023%2C_Munich_%28P1110266-RR-Pano%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Matti Blume",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fisker_Pear,_IAA_Mobility_2023,_Munich_(P1110266-RR-Pano).jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Fisker Pear Motorworld Munich 1X7A0115.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Fisker_Pear_Motorworld_Munich_1X7A0115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Fisker_Pear_Motorworld_Munich_1X7A0115.jpg/1280px-Fisker_Pear_Motorworld_Munich_1X7A0115.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander-93",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fisker_Pear_Motorworld_Munich_1X7A0115.jpg"
+      },
+      {
+        "file": "shot_9.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Fisker Pear Motorworld Munich 1X7A0098.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Fisker_Pear_Motorworld_Munich_1X7A0098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Fisker_Pear_Motorworld_Munich_1X7A0098.jpg/1280px-Fisker_Pear_Motorworld_Munich_1X7A0098.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander-93",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Fisker_Pear_Motorworld_Munich_1X7A0098.jpg"
+      }
+    ]
   }
 }

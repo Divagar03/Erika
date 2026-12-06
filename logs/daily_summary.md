@@ -1,11 +1,10 @@
-# Daily Summary — 2026-12-05
+# Daily Summary — 2026-12-06
 
-- **Posts published today:** 2
+- **Posts published today:** 1
 - **Status:** Operational (12 Reels/Day schedule)
 
 ## Today's Published Reels
 | Time (UTC) | Vehicle Set | Format | IG Media ID | YouTube Short ID |
 | :--- | :--- | :--- | :--- | :--- |
-| 07:57 | dacia_duster | rolling_shots | 18122876461973997 | wZootkA6f7w |
-| 20:37 | mitsubishi_lancer_evolution_i | phonk_bass_drop | 17997600525075472 | tf-TXAailso |
+| 07:42 | fisker_fisker_pear | rolling_shots | 18126337630940997 | XqKpx-18vjU |
 
