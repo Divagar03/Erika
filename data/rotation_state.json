@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 58,
-  "last_brand": "Fisker",
+  "brand_pointer": 59,
+  "last_brand": "Plymouth",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -4613,8 +4613,8 @@
         "Fury",
         "Prowler"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Barracuda",
       "models": {
         "Superbird": {
           "used_colours": [],
@@ -4623,8 +4623,10 @@
           "category": "Muscle"
         },
         "Barracuda": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "green"
+          ],
+          "last_colour": "green",
           "unavailable_until_next_cycle": false,
           "category": "Muscle"
         },
@@ -18626,6 +18628,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18126337630940997"
+    },
+    {
+      "timestamp": "2026-12-06T20:39:33.853237Z",
+      "brand": "Plymouth",
+      "model": "Barracuda",
+      "colour": "green",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17969150817220491"
     }
   ]
 }
