@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 60,
-  "last_brand": "Alfa Romeo",
+  "brand_pointer": 61,
+  "last_brand": "Tatra",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -11591,8 +11591,8 @@
         "T815",
         "T77"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Tatra 12 Tatra Phoenix",
       "models": {
         "T87": {
           "used_colours": [],
@@ -11615,7 +11615,7 @@
         "T700": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "T97": {
@@ -11643,8 +11643,10 @@
           "category": "Classic"
         },
         "Tatra 12 Tatra Phoenix": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         }
@@ -18648,6 +18650,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17931558807435494"
+    },
+    {
+      "timestamp": "2026-12-07T06:17:51.545528Z",
+      "brand": "Tatra",
+      "model": "Tatra 12 Tatra Phoenix",
+      "colour": "red",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "18125882446946176"
     }
   ]
 }

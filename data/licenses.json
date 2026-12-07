@@ -11031,5 +11031,117 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_8C_Spider_-_Flickr_-_exfordy.jpg"
       }
     ]
+  },
+  "tatra_t700": {
+    "display_name": "Tatra T700",
+    "brand": "Tatra",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Tatra T700 Technické muzeum Brno 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Tatra_T700_Technick%C3%A9_muzeum_Brno_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Tatra_T700_Technick%C3%A9_muzeum_Brno_2.jpg/1280px-Tatra_T700_Technick%C3%A9_muzeum_Brno_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Oleksandr Dede",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatra_T700_Technick%C3%A9_muzeum_Brno_2.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Tatra T700 II at Legendy 2018 in Prague.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Tatra_T700_II_at_Legendy_2018_in_Prague.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Tatra_T700_II_at_Legendy_2018_in_Prague.jpg/1280px-Tatra_T700_II_at_Legendy_2018_in_Prague.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Jiří Sedláček",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatra_T700_II_at_Legendy_2018_in_Prague.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Tatra T700 Technické muzeum Brno.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Tatra_T700_Technick%C3%A9_muzeum_Brno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Tatra_T700_Technick%C3%A9_muzeum_Brno.jpg/1280px-Tatra_T700_Technick%C3%A9_muzeum_Brno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Oleksandr Dede",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatra_T700_Technick%C3%A9_muzeum_Brno.jpg"
+      }
+    ]
+  },
+  "tatra_tatra_12_tatra_phoenix": {
+    "display_name": "Tatra Tatra 12 Tatra Phoenix",
+    "brand": "Tatra",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Tatra-158-Phoenix-H-INTES Líšný-CIMG2390.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2390.jpg/1280px-Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2390.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "artist": "Jiří Erben",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2390.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Tatra-158-Phoenix-H-INTES Líšný-CIMG2392.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2392.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2392.jpg/1280px-Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2392.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "artist": "Jiří Erben",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2392.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Tatra-158-Phoenix-H-INTES Líšný-CIMG2388.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2388.jpg/1280px-Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2388.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "artist": "Jiří Erben",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2388.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Tatra-158-Phoenix-H-INTES Líšný-CIMG2382.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2382.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2382.jpg/1280px-Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2382.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "artist": "Jiří Erben",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2382.jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:100RIES 03, Tatra Phoenix Euro VI 2018.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/100RIES_03%2C_Tatra_Phoenix_Euro_VI_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/100RIES_03%2C_Tatra_Phoenix_Euro_VI_2018.jpg/1280px-100RIES_03%2C_Tatra_Phoenix_Euro_VI_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MIGORMCZ",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:100RIES_03,_Tatra_Phoenix_Euro_VI_2018.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Tatra-158-Phoenix-H-INTES Líšný-CIMG2383.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2383.jpg/1280px-Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2383.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "artist": "Jiří Erben",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Tatra-158-Phoenix-H-INTES_L%C3%AD%C5%A1n%C3%BD-CIMG2383.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:100RIES 04, Tatra Phoenix Euro VI 2018.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/100RIES_04%2C_Tatra_Phoenix_Euro_VI_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/100RIES_04%2C_Tatra_Phoenix_Euro_VI_2018.jpg/1280px-100RIES_04%2C_Tatra_Phoenix_Euro_VI_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MIGORMCZ",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:100RIES_04,_Tatra_Phoenix_Euro_VI_2018.jpg"
+      }
+    ]
   }
 }
