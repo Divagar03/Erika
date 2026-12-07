@@ -1,11 +1,10 @@
-# Daily Summary — 2026-12-06
+# Daily Summary — 2026-12-07
 
-- **Posts published today:** 2
+- **Posts published today:** 1
 - **Status:** Operational (12 Reels/Day schedule)
 
 ## Today's Published Reels
 | Time (UTC) | Vehicle Set | Format | IG Media ID | YouTube Short ID |
 | :--- | :--- | :--- | :--- | :--- |
-| 07:42 | fisker_fisker_pear | rolling_shots | 18126337630940997 | XqKpx-18vjU |
-| 20:39 | plymouth_barracuda | engine_sound_showcase | 17969150817220491 | hcRRA0-6g_w |
+| 03:57 | alfa_romeo_8c | night_city | 17931558807435494 | GFqUSP1w55Q |
 

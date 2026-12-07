@@ -2758,6 +2758,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "alfa_romeo_8c",
+      "brand": "Alfa Romeo",
+      "model": "8C",
+      "format": "night_city",
+      "caption_hash": "52bc9b6e804570ec",
+      "media_id": "17931558807435494",
+      "yt_id": "GFqUSP1w55Q",
+      "media_file": "reel_20261207_035545.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-07T03:57:47.950330+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

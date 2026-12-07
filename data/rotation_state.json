@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 59,
-  "last_brand": "Plymouth",
+  "brand_pointer": 60,
+  "last_brand": "Alfa Romeo",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -4986,8 +4986,8 @@
         "Montreal",
         "33 Stradale Concept"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "8C",
       "models": {
         "33 Stradale": {
           "used_colours": [],
@@ -5008,8 +5008,10 @@
           "category": "European Performance"
         },
         "8C": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "European Performance"
         },
@@ -18637,6 +18639,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17969150817220491"
+    },
+    {
+      "timestamp": "2026-12-07T03:57:47.957275Z",
+      "brand": "Alfa Romeo",
+      "model": "8C",
+      "colour": "orange",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17931558807435494"
     }
   ]
 }
