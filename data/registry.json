@@ -2798,6 +2798,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "byd_song_plus",
+      "brand": "BYD",
+      "model": "Song Plus",
+      "format": "rolling_shots",
+      "caption_hash": "b60cd7608b823c6f",
+      "media_id": "18384113260245113",
+      "yt_id": "yW3JMv_Fzug",
+      "media_file": "reel_20261207_153156.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-07T15:33:07.250714+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 61,
-  "last_brand": "Tatra",
+  "brand_pointer": 62,
+  "last_brand": "BYD",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -16241,8 +16241,8 @@
         "Seal",
         "Yangwang U8"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Song Plus",
       "models": {
         "Han": {
           "used_colours": [],
@@ -16287,8 +16287,10 @@
           "category": "EV"
         },
         "Song Plus": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "EV"
         },
@@ -18659,6 +18661,15 @@
       "num_clips": 4,
       "clip_hashes": [],
       "post_id": "18125882446946176"
+    },
+    {
+      "timestamp": "2026-12-07T15:33:07.261769Z",
+      "brand": "BYD",
+      "model": "Song Plus",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18384113260245113"
     }
   ]
 }
