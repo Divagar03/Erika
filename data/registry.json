@@ -2878,6 +2878,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "spyker_c8_aileron",
+      "brand": "Spyker",
+      "model": "C8 Aileron",
+      "format": "rolling_shots",
+      "caption_hash": "45077af3e0060f8e",
+      "media_id": "18132965650860257",
+      "yt_id": null,
+      "media_file": "reel_20261208_183746.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-08T18:39:37.875278+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
