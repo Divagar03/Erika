@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 63,
-  "last_brand": "Honda",
+  "brand_pointer": 64,
+  "last_brand": "Lada",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -11230,8 +11230,8 @@
         "Niva",
         "Lada 4x4 Urban"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Lada Aura",
       "models": {
         "Niva": {
           "used_colours": [],
@@ -11300,8 +11300,10 @@
           "category": "Soviet/Budget"
         },
         "Lada Aura": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Soviet/Budget"
         },
@@ -18681,6 +18683,15 @@
       "num_clips": 4,
       "clip_hashes": [],
       "post_id": "18097757285186211"
+    },
+    {
+      "timestamp": "2026-12-08T06:17:24.082050Z",
+      "brand": "Lada",
+      "model": "Lada Aura",
+      "colour": "red",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18359482432266572"
     }
   ]
 }
