@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 62,
-  "last_brand": "BYD",
+  "brand_pointer": 63,
+  "last_brand": "Honda",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -6098,8 +6098,8 @@
         "CR-V",
         "Integra DC5 Type R"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Integra Type R",
       "models": {
         "NSX NA1": {
           "used_colours": [],
@@ -6126,8 +6126,10 @@
           "category": "JDM"
         },
         "Integra Type R": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "JDM"
         },
@@ -18670,6 +18672,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18384113260245113"
+    },
+    {
+      "timestamp": "2026-12-08T02:10:38.065069Z",
+      "brand": "Honda",
+      "model": "Integra Type R",
+      "colour": "blue",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "18097757285186211"
     }
   ]
 }
