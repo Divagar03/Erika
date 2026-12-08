@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 64,
-  "last_brand": "Lada",
+  "brand_pointer": 65,
+  "last_brand": "Austin-Healey",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -14510,8 +14510,8 @@
         "3000",
         "Austin-Healey 3000 Mk III"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Austin-Healey Frogeye Sprite",
       "models": {
         "100": {
           "used_colours": [],
@@ -14540,12 +14540,14 @@
         "100S": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Austin-Healey Frogeye Sprite": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "yellow"
+          ],
+          "last_colour": "yellow",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -18692,6 +18694,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18359482432266572"
+    },
+    {
+      "timestamp": "2026-12-08T15:49:18.045678Z",
+      "brand": "Austin-Healey",
+      "model": "Austin-Healey Frogeye Sprite",
+      "colour": "yellow",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "18100113872160607"
     }
   ]
 }

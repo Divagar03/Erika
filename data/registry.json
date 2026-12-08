@@ -2858,6 +2858,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "austin_healey_austin_healey_frogeye_sprite",
+      "brand": "Austin-Healey",
+      "model": "Austin-Healey Frogeye Sprite",
+      "format": "speed_ramp",
+      "caption_hash": "c6fc5e69c8414c37",
+      "media_id": "18100113872160607",
+      "yt_id": "hoYSVEvPD2E",
+      "media_file": "reel_20261208_154734.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-08T15:49:18.039706+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

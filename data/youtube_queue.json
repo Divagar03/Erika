@@ -1,8 +1,8 @@
 {
   "date": "2026-12-08",
   "source_date": "2026-12-07",
-  "target_count": 3,
-  "published_today": 3,
+  "target_count": 4,
+  "published_today": 4,
   "queue": [
     {
       "id": "reel_20261207_035545",
@@ -35,6 +35,17 @@
       "status": "published",
       "yt_id": "ZcKXaGExEmY",
       "published_at": "2026-12-08T07:18:58.175165+00:00",
+      "error": null
+    },
+    {
+      "id": "reel_20261202_181810",
+      "media_file": "reel_20261202_181810.mp4",
+      "title": "Fiat Panda 4X4 • Supercar Reel #Shorts",
+      "caption": "Small Panda. Big phonk energy. 🔊💙\n\nThe blue Fiat Panda 4x4 hits like a legend with dirt under its tires. That boxy classic shape and rugged heritage still turn heads at full volume.\n\nRate this spec 1–10 👇\n\n#fiat #fiatpanda4x4 #classiccars #vintagecars #carhistory #automotive #carreels",
+      "set_name": "set=fiat_panda_4x4, format=phonk_bass_drop, media_id=18226096156340481, yt_err=daily_quota_limit_reached",
+      "status": "published",
+      "yt_id": "hoYSVEvPD2E",
+      "published_at": "2026-12-08T15:49:18.035660+00:00",
       "error": null
     }
   ]
