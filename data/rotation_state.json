@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 69,
-  "last_brand": "Zenvo",
+  "brand_pointer": 70,
+  "last_brand": "Pontiac",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -4704,8 +4704,8 @@
         "Solstice GXP",
         "Aztek"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Firebird Formula",
       "models": {
         "GTO": {
           "used_colours": [],
@@ -4732,8 +4732,10 @@
           "category": "Muscle"
         },
         "Firebird Formula": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Muscle"
         },
@@ -18736,6 +18738,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18108722522644349"
+    },
+    {
+      "timestamp": "2026-12-09T16:46:22.804348Z",
+      "brand": "Pontiac",
+      "model": "Firebird Formula",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17879798184585345"
     }
   ]
 }

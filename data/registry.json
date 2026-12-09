@@ -2938,6 +2938,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "pontiac_firebird_formula",
+      "brand": "Pontiac",
+      "model": "Firebird Formula",
+      "format": "night_city",
+      "caption_hash": "6bd3919490847bef",
+      "media_id": "17879798184585345",
+      "yt_id": "7y9g8m8XdfY",
+      "media_file": "reel_20261209_164352.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-09T16:46:22.794635+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
