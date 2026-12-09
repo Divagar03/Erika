@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 67,
-  "last_brand": "Trabant",
+  "brand_pointer": 69,
+  "last_brand": "Zenvo",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -3679,7 +3679,7 @@
         "Mammoth 1000 TRX",
         "Maximus 1000"
       ],
-      "model_pointer": 0,
+      "model_pointer": 4,
       "last_model": null,
       "models": {
         "Venom F5": {
@@ -3703,7 +3703,7 @@
         "Exorcist Camaro": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Hellcat Redeye Hennessey Exorcist": {
@@ -3721,7 +3721,7 @@
         "Velociraptor 6x6": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Maximus 1000": {
@@ -3733,13 +3733,13 @@
         "Goliath 700": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Heritage Edition Bronco": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         }
       }
@@ -10499,12 +10499,14 @@
         "TSR-S",
         "Zenvo ST1 Coupe"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "ST1",
       "models": {
         "ST1": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "green"
+          ],
+          "last_colour": "green",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         },
@@ -18725,6 +18727,15 @@
       "num_clips": 4,
       "clip_hashes": [],
       "post_id": "18129163558963901"
+    },
+    {
+      "timestamp": "2026-12-09T06:17:33.008219Z",
+      "brand": "Zenvo",
+      "model": "ST1",
+      "colour": "green",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18108722522644349"
     }
   ]
 }
