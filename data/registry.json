@@ -2898,6 +2898,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "trabant_p50",
+      "brand": "Trabant",
+      "model": "P50",
+      "format": "night_city",
+      "caption_hash": "4c1b596b6c4e0daf",
+      "media_id": "18129163558963901",
+      "yt_id": "UwLhP-yr4vE",
+      "media_file": "reel_20261209_034115.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-09T03:43:10.388247+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

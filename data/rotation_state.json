@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 66,
-  "last_brand": "Spyker",
+  "brand_pointer": 67,
+  "last_brand": "Trabant",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -11667,8 +11667,8 @@
         "Trabant 601 Kombi",
         "Trabant 601 Universal"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "P50",
       "models": {
         "601": {
           "used_colours": [],
@@ -11677,8 +11677,10 @@
           "category": "Classic"
         },
         "P50": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -18714,6 +18716,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18132965650860257"
+    },
+    {
+      "timestamp": "2026-12-09T03:43:10.396991Z",
+      "brand": "Trabant",
+      "model": "P50",
+      "colour": "red",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "18129163558963901"
     }
   ]
 }

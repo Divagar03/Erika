@@ -11873,5 +11873,91 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:2010_Spyker_C8_Aileron_(8887665807).jpg"
       }
     ]
+  },
+  "trabant_p50": {
+    "display_name": "Trabant P50",
+    "brand": "Trabant",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Trabant P50 (5957807761).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Trabant_P50_%285957807761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Trabant_P50_%285957807761%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY 2.0",
+        "artist": "Andrew Bone from Weymouth, England",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Trabant_P50_(5957807761).jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Trabant P50 front.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Trabant_P50_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Trabant_P50_front.jpg/1280px-Trabant_P50_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 3.0",
+        "artist": "burts",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Trabant_P50_front.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:DDR, Auto, Eigenbauten, Kleintraktor auf Trabant P 50 Basis, DSC00813.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/DDR%2C_Auto%2C_Eigenbauten%2C_Kleintraktor_auf_Trabant_P_50_Basis%2C_DSC00813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/DDR%2C_Auto%2C_Eigenbauten%2C_Kleintraktor_auf_Trabant_P_50_Basis%2C_DSC00813.jpg/1280px-DDR%2C_Auto%2C_Eigenbauten%2C_Kleintraktor_auf_Trabant_P_50_Basis%2C_DSC00813.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Radler22",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:DDR,_Auto,_Eigenbauten,_Kleintraktor_auf_Trabant_P_50_Basis,_DSC00813.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Rīgas motormuzejs - Trabant P50 (09.09.2022).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/R%C4%ABgas_motormuzejs_-_Trabant_P50_%2809.09.2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/R%C4%ABgas_motormuzejs_-_Trabant_P50_%2809.09.2022%29.jpg/1280px-R%C4%ABgas_motormuzejs_-_Trabant_P50_%2809.09.2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Nenea hartia",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:R%C4%ABgas_motormuzejs_-_Trabant_P50_(09.09.2022).jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Pirna DDR Museum Trabant P50 Rot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Pirna_DDR_Museum_Trabant_P50_Rot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Pirna_DDR_Museum_Trabant_P50_Rot.jpg/1280px-Pirna_DDR_Museum_Trabant_P50_Rot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Maddl79",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Pirna_DDR_Museum_Trabant_P50_Rot.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Trabant P 50.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Trabant_P_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Trabant_P_50.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "Public domain",
+        "artist": "Wikimedia Commons",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Trabant_P_50.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Camping with Wartburg 311 and Trabant P 50 in East Germany, 1975.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Camping_with_Wartburg_311_and_Trabant_P_50_in_East_Germany%2C_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Camping_with_Wartburg_311_and_Trabant_P_50_in_East_Germany%2C_1975.jpg/1280px-Camping_with_Wartburg_311_and_Trabant_P_50_in_East_Germany%2C_1975.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Leo.lichtfangerarchiv",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Camping_with_Wartburg_311_and_Trabant_P_50_in_East_Germany,_1975.jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Trabant P50 in Berlin.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Trabant_P50_in_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Trabant_P50_in_Berlin.jpg/1280px-Trabant_P50_in_Berlin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Photograph by Mike Peel (www.mikepeel.net).",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Trabant_P50_in_Berlin.jpg"
+      }
+    ]
   }
 }
