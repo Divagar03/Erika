@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 71,
-  "last_brand": "Xiaomi",
+  "brand_pointer": 72,
+  "last_brand": "Land Rover",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -12632,8 +12632,8 @@
         "Range Rover Classic",
         "Range Rover Classic 2-door"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Series III",
       "models": {
         "Defender 90": {
           "used_colours": [],
@@ -12672,8 +12672,10 @@
           "category": "SUV/Classic"
         },
         "Series III": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "green"
+          ],
+          "last_colour": "green",
           "unavailable_until_next_cycle": false,
           "category": "SUV/Classic"
         },
@@ -18758,6 +18760,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18135897253705608"
+    },
+    {
+      "timestamp": "2026-12-10T06:17:51.555368Z",
+      "brand": "Land Rover",
+      "model": "Series III",
+      "colour": "green",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18094186010250330"
     }
   ]
 }

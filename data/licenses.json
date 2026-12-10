@@ -12397,5 +12397,151 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Xiaomi_YU7max_green,_Apr_2026_05.jpg"
       }
     ]
+  },
+  "land_rover_series_iii": {
+    "display_name": "Land Rover Series III",
+    "brand": "Land Rover",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Land Rover Series IIA 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Land_Rover_Series_IIA_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Land_Rover_Series_IIA_2.jpg/1280px-Land_Rover_Series_IIA_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_IIA_2.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Land Rover Santana Serie III.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Land_Rover_Santana_Serie_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Land_Rover_Santana_Serie_III.jpg/1280px-Land_Rover_Santana_Serie_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "artist": "BlauBlau1",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Santana_Serie_III.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Land Rover Series III green in Vienna.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Land_Rover_Series_III_green_in_Vienna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Land_Rover_Series_III_green_in_Vienna.jpg/1280px-Land_Rover_Series_III_green_in_Vienna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "RomanM82",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_III_green_in_Vienna.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1954 Land Rover Series I 86\" Utility Chassis - 47100402.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1f/1954_Land_Rover_Series_I_86%22_Utility_Chassis_-_47100402.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/1954_Land_Rover_Series_I_86%22_Utility_Chassis_-_47100402.jpg/1280px-1954_Land_Rover_Series_I_86%22_Utility_Chassis_-_47100402.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1954_Land_Rover_Series_I_86%22_Utility_Chassis_-_47100402.jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1948 Land Rover Series I 80\" Utility Chassis - 860002.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/1948_Land_Rover_Series_I_80%22_Utility_Chassis_-_860002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/1948_Land_Rover_Series_I_80%22_Utility_Chassis_-_860002.jpg/1280px-1948_Land_Rover_Series_I_80%22_Utility_Chassis_-_860002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1948_Land_Rover_Series_I_80%22_Utility_Chassis_-_860002.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1971 Land Rover Series 110.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/1971_Land_Rover_Series_110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1971_Land_Rover_Series_110.jpg/1280px-1971_Land_Rover_Series_110.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1971_Land_Rover_Series_110.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Land Rover Series I (88506).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Land_Rover_Series_I_%2888506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Land_Rover_Series_I_%2888506%29.jpg/1280px-Land_Rover_Series_I_%2888506%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_I_(88506).jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Land Rover Series 3 1971.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Land_Rover_Series_3_1971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Land_Rover_Series_3_1971.jpg/1280px-Land_Rover_Series_3_1971.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_3_1971.jpg"
+      },
+      {
+        "file": "shot_9.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Land Rover Series III Retro Classics 2020 IMG 0132.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Land_Rover_Series_III_Retro_Classics_2020_IMG_0132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Land_Rover_Series_III_Retro_Classics_2020_IMG_0132.jpg/1280px-Land_Rover_Series_III_Retro_Classics_2020_IMG_0132.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander Migl",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_III_Retro_Classics_2020_IMG_0132.jpg"
+      },
+      {
+        "file": "shot_10.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Land Rover Series III in green.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Land_Rover_Series_III_in_green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Land_Rover_Series_III_in_green.jpg/1280px-Land_Rover_Series_III_in_green.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Accord14",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_III_in_green.jpg"
+      },
+      {
+        "file": "shot_11.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1981 Land Rover Series III 88 2.3D Hardtop.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/1981_Land_Rover_Series_III_88_2.3D_Hardtop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/1981_Land_Rover_Series_III_88_2.3D_Hardtop.jpg/1280px-1981_Land_Rover_Series_III_88_2.3D_Hardtop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1981_Land_Rover_Series_III_88_2.3D_Hardtop.jpg"
+      },
+      {
+        "file": "shot_12.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Land-Rover 88 Series 3 (1981).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Land-Rover_88_Series_3_%281981%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Land-Rover_88_Series_3_%281981%29.jpg/1280px-Land-Rover_88_Series_3_%281981%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "SG2012",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Land-Rover_88_Series_3_(1981).jpg"
+      },
+      {
+        "file": "shot_13.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1961 Land Rover Series II Station Wagon.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/1961_Land_Rover_Series_II_Station_Wagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/1961_Land_Rover_Series_II_Station_Wagon.jpg/1280px-1961_Land_Rover_Series_II_Station_Wagon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1961_Land_Rover_Series_II_Station_Wagon.jpg"
+      },
+      {
+        "file": "shot_14.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1953 Land Rover Series I 80\" Royal Review Vehicle.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/1953_Land_Rover_Series_I_80%22_Royal_Review_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/1953_Land_Rover_Series_I_80%22_Royal_Review_Vehicle.jpg/1280px-1953_Land_Rover_Series_I_80%22_Royal_Review_Vehicle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1953_Land_Rover_Series_I_80%22_Royal_Review_Vehicle.jpg"
+      }
+    ]
   }
 }
