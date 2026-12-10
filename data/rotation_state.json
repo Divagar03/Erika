@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 72,
-  "last_brand": "Land Rover",
+  "brand_pointer": 73,
+  "last_brand": "Jaguar",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -3808,8 +3808,8 @@
         "C-Type",
         "XJ-S"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Jaguar F-Type Project 7",
       "models": {
         "E-Type": {
           "used_colours": [],
@@ -3938,8 +3938,10 @@
           "category": "Concept"
         },
         "Jaguar F-Type Project 7": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Concept"
         },
@@ -18769,6 +18771,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18094186010250330"
+    },
+    {
+      "timestamp": "2026-12-10T15:57:20.768077Z",
+      "brand": "Jaguar",
+      "model": "Jaguar F-Type Project 7",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18113820997944530"
     }
   ]
 }

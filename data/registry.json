@@ -2998,6 +2998,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "jaguar_jaguar_f_type_project_7",
+      "brand": "Jaguar",
+      "model": "Jaguar F-Type Project 7",
+      "format": "rolling_shots",
+      "caption_hash": "066c0d4ac902222c",
+      "media_id": "18113820997944530",
+      "yt_id": "e4CCiVJszG0",
+      "media_file": "reel_20261210_155601.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-10T15:57:20.762793+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

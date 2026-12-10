@@ -1,8 +1,8 @@
 {
   "date": "2026-12-10",
   "source_date": "2026-12-09",
-  "target_count": 3,
-  "published_today": 3,
+  "target_count": 4,
+  "published_today": 4,
   "queue": [
     {
       "id": "reel_20261209_034115",
@@ -35,6 +35,17 @@
       "status": "published",
       "yt_id": "BfB3NTvErMA",
       "published_at": "2026-12-10T09:59:12.193646+00:00",
+      "error": null
+    },
+    {
+      "id": "reel_20261208_183746",
+      "media_file": "reel_20261208_183746.mp4",
+      "title": "Spyker C8 Aileron • Supercar Reel #Shorts",
+      "caption": "That orange doesn’t arrive—it attacks. 🟠\n\nThe Spyker C8 Aileron tears through rolling shots with a raw, thunderous exhaust note. Handcrafted Dutch heritage meets aviation-inspired aero, built to own every frame.\n\nRate this spec 1–10 👇\n\n#spyker #spykerc8aileron #hypercars #supercars #exoticcars #carl",
+      "set_name": "set=spyker_c8_aileron, format=rolling_shots, media_id=18132965650860257, yt_err=daily_quota_limit_reached",
+      "status": "published",
+      "yt_id": "e4CCiVJszG0",
+      "published_at": "2026-12-10T15:57:20.759166+00:00",
       "error": null
     }
   ]
