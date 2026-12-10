@@ -2958,6 +2958,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "xiaomi_yu7",
+      "brand": "Xiaomi",
+      "model": "YU7",
+      "format": "speed_ramp",
+      "caption_hash": "55f519d3db9ba528",
+      "media_id": "18135897253705608",
+      "yt_id": "Y0GYabtoE_U",
+      "media_file": "reel_20261210_031301.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-10T03:14:14.889142+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 70,
-  "last_brand": "Pontiac",
+  "brand_pointer": 71,
+  "last_brand": "Xiaomi",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -8523,8 +8523,8 @@
         "Xiaomi SU7 Pro",
         "SU7 Ultra"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "YU7",
       "models": {
         "SU7 Ultra": {
           "used_colours": [],
@@ -8539,8 +8539,10 @@
           "category": "EV"
         },
         "YU7": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "EV"
         },
@@ -18747,6 +18749,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17879798184585345"
+    },
+    {
+      "timestamp": "2026-12-10T03:14:14.897994Z",
+      "brand": "Xiaomi",
+      "model": "YU7",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18135897253705608"
     }
   ]
 }
