@@ -2,7 +2,7 @@
   "date": "2026-12-10",
   "source_date": "2026-12-09",
   "target_count": 3,
-  "published_today": 2,
+  "published_today": 3,
   "queue": [
     {
       "id": "reel_20261209_034115",
@@ -32,9 +32,9 @@
       "title": "Pontiac Firebird Formula • Supercar Reel #Shorts",
       "caption": "The night didn’t stand a chance against this blue flame. 🌃🔥  \nPontiac Firebird Formula—pure muscle with an exhaust note that owns every street. Born from American performance, built to make every pass unforgettable.  \nRate this spec 1–10 👇\n\n#pontiac #pontiacfirebirdformula #musclecar #americanmuscle",
       "set_name": "pontiac_firebird_formula",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "BfB3NTvErMA",
+      "published_at": "2026-12-10T09:59:12.193646+00:00",
       "error": null
     }
   ]
