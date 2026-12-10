@@ -3018,6 +3018,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "volkswagen_golf_r_mk8",
+      "brand": "Volkswagen",
+      "model": "Golf R Mk8",
+      "format": "night_city",
+      "caption_hash": "be114b24646693e9",
+      "media_id": "17977265940192406",
+      "yt_id": null,
+      "media_file": "reel_20261210_225523.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-10T22:57:38.573998+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

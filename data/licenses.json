@@ -12689,5 +12689,151 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Jaguar_-_Project_7_(9283874156).jpg"
       }
     ]
+  },
+  "volkswagen_golf_r_mk8": {
+    "display_name": "Volkswagen Golf R Mk8",
+    "brand": "Volkswagen",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Volkswagen Golf R (Mk VI) Washington DC Metro Area, USA.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Volkswagen_Golf_R_%28Mk_VI%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Volkswagen_Golf_R_%28Mk_VI%29_Washington_DC_Metro_Area%2C_USA.jpg/1280px-Volkswagen_Golf_R_%28Mk_VI%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "OWS Photography",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_R_(Mk_VI)_Washington_DC_Metro_Area,_USA.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Volkswagen Golf R (Mk VIII) Greater Toronto Area, Canada.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Volkswagen_Golf_R_%28Mk_VIII%29_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Volkswagen_Golf_R_%28Mk_VIII%29_Greater_Toronto_Area%2C_Canada.jpg/1280px-Volkswagen_Golf_R_%28Mk_VIII%29_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "OWS Photography",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_R_(Mk_VIII)_Greater_Toronto_Area,_Canada.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Volkswagen Golf R (Mk VII) Washington DC Metro Area, USA (1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Volkswagen_Golf_R_%28Mk_VII%29_Washington_DC_Metro_Area%2C_USA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Volkswagen_Golf_R_%28Mk_VII%29_Washington_DC_Metro_Area%2C_USA_%281%29.jpg/1280px-Volkswagen_Golf_R_%28Mk_VII%29_Washington_DC_Metro_Area%2C_USA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "OWS Photography",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_R_(Mk_VII)_Washington_DC_Metro_Area,_USA_(1).jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:VOLKSWAGEN GOLF R-LINE (Mk8 CD1) China (17).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2817%29.jpg/1280px-VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2817%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Dinkun Chen",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_R-LINE_(Mk8_CD1)_China_(17).jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:VOLKSWAGEN GOLF R-LINE (Mk8 CD1) China (13).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2813%29.jpg/1280px-VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Dinkun Chen",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_R-LINE_(Mk8_CD1)_China_(13).jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Volkswagen Golf R (Mk VII) Greater Toronto Area, Canada (1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/99/Volkswagen_Golf_R_%28Mk_VII%29_Greater_Toronto_Area%2C_Canada_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Volkswagen_Golf_R_%28Mk_VII%29_Greater_Toronto_Area%2C_Canada_%281%29.jpg/1280px-Volkswagen_Golf_R_%28Mk_VII%29_Greater_Toronto_Area%2C_Canada_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "OWS Photography",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_R_(Mk_VII)_Greater_Toronto_Area,_Canada_(1).jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:VOLKSWAGEN GOLF R-LINE (Mk8 CD1) China (15).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2815%29.jpg/1280px-VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2815%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Dinkun Chen",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_R-LINE_(Mk8_CD1)_China_(15).jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:VOLKSWAGEN GOLF R-LINE (Mk8 CD1) China.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China.jpg/1280px-VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Dinkun Chen",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_R-LINE_(Mk8_CD1)_China.jpg"
+      },
+      {
+        "file": "shot_9.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Volkswagen Golf R (Mk VIII) Washington DC Metro Area, USA.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Volkswagen_Golf_R_%28Mk_VIII%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Volkswagen_Golf_R_%28Mk_VIII%29_Washington_DC_Metro_Area%2C_USA.jpg/1280px-Volkswagen_Golf_R_%28Mk_VIII%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "OWS Photography",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_R_(Mk_VIII)_Washington_DC_Metro_Area,_USA.jpg"
+      },
+      {
+        "file": "shot_10.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Volkswagen Golf R (Mk VII) Greater Toronto Area, Canada.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Volkswagen_Golf_R_%28Mk_VII%29_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Volkswagen_Golf_R_%28Mk_VII%29_Greater_Toronto_Area%2C_Canada.jpg/1280px-Volkswagen_Golf_R_%28Mk_VII%29_Greater_Toronto_Area%2C_Canada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "OWS Photography",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_R_(Mk_VII)_Greater_Toronto_Area,_Canada.jpg"
+      },
+      {
+        "file": "shot_11.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:VOLKSWAGEN GOLF R-LINE (Mk8 CD1) China (11).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2811%29.jpg/1280px-VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2811%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Dinkun Chen",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_R-LINE_(Mk8_CD1)_China_(11).jpg"
+      },
+      {
+        "file": "shot_12.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:VOLKSWAGEN GOLF R-LINE (Mk8 CD1) China (3).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%283%29.jpg/1280px-VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Dinkun Chen",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_R-LINE_(Mk8_CD1)_China_(3).jpg"
+      },
+      {
+        "file": "shot_13.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:VOLKSWAGEN GOLF R-LINE (Mk8 CD1) China (14).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2814%29.jpg/1280px-VOLKSWAGEN_GOLF_R-LINE_%28Mk8_CD1%29_China_%2814%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Dinkun Chen",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_R-LINE_(Mk8_CD1)_China_(14).jpg"
+      },
+      {
+        "file": "shot_14.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Volkswagen Golf VIII R 20 Years Auto Zuerich 2023 1X7A1359.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Volkswagen_Golf_VIII_R_20_Years_Auto_Zuerich_2023_1X7A1359.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Volkswagen_Golf_VIII_R_20_Years_Auto_Zuerich_2023_1X7A1359.jpg/1280px-Volkswagen_Golf_VIII_R_20_Years_Auto_Zuerich_2023_1X7A1359.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander-93",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_VIII_R_20_Years_Auto_Zuerich_2023_1X7A1359.jpg"
+      }
+    ]
   }
 }

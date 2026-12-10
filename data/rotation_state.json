@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 73,
-  "last_brand": "Jaguar",
+  "brand_pointer": 74,
+  "last_brand": "Volkswagen",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -8592,8 +8592,8 @@
         "Arteon R",
         "Corrado VR6"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Golf R Mk8",
       "models": {
         "Golf GTI Mk1": {
           "used_colours": [],
@@ -8634,7 +8634,7 @@
         "Bugatti Veyron (VW group)": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hatch/Performance"
         },
         "Corrado VR6": {
@@ -8662,8 +8662,10 @@
           "category": "Hatch/Performance"
         },
         "Golf R Mk8": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Hatch/Performance"
         },
@@ -18780,6 +18782,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18113820997944530"
+    },
+    {
+      "timestamp": "2026-12-10T22:57:38.584407Z",
+      "brand": "Volkswagen",
+      "model": "Golf R Mk8",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17977265940192406"
     }
   ]
 }
