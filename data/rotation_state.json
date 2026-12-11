@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 77,
-  "last_brand": "Westfield",
+  "brand_pointer": 78,
+  "last_brand": "Rambler",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -13734,8 +13734,8 @@
         "AMC Rebel Machine",
         "AMC Pacer"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "AMC Concord",
       "models": {
         "American": {
           "used_colours": [],
@@ -13770,7 +13770,7 @@
         "AMC AMX": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "AMC Javelin": {
@@ -13794,7 +13794,7 @@
         "Matador": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Eagle": {
@@ -13822,8 +13822,10 @@
           "category": "Classic"
         },
         "AMC Concord": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -18813,6 +18815,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18029121266945447"
+    },
+    {
+      "timestamp": "2026-12-11T15:18:33.763338Z",
+      "brand": "Rambler",
+      "model": "AMC Concord",
+      "colour": "orange",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18363076699302026"
     }
   ]
 }

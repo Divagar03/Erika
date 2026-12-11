@@ -3078,6 +3078,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "rambler_amc_concord",
+      "brand": "Rambler",
+      "model": "AMC Concord",
+      "format": "speed_ramp",
+      "caption_hash": "25f9b22e39f8290c",
+      "media_id": "18363076699302026",
+      "yt_id": "j72KCk0wZrI",
+      "media_file": "reel_20261211_151606.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-11T15:18:33.754018+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
