@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 74,
-  "last_brand": "Volkswagen",
+  "brand_pointer": 76,
+  "last_brand": "Renault",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -8799,8 +8799,8 @@
         "Twingo RS",
         "Alpine A110"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Espace F1",
       "models": {
         "Alpine A110": {
           "used_colours": [],
@@ -8857,8 +8857,10 @@
           "category": "European Hatch/Rally"
         },
         "Espace F1": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "yellow"
+          ],
+          "last_colour": "yellow",
           "unavailable_until_next_cycle": false,
           "category": "European Hatch/Rally"
         },
@@ -13031,13 +13033,13 @@
         "Hummer EV Pickup",
         "GMC Vandura"
       ],
-      "model_pointer": 0,
+      "model_pointer": 4,
       "last_model": null,
       "models": {
         "Sierra": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "SUV/Truck"
         },
         "Sierra Denali": {
@@ -13049,7 +13051,7 @@
         "Yukon": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "SUV/Truck"
         },
         "Yukon Denali": {
@@ -13091,7 +13093,7 @@
         "Terrain": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "SUV/Truck"
         },
         "Savana": {
@@ -13103,7 +13105,7 @@
         "Jimmy": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "SUV/Truck"
         },
         "S-15": {
@@ -18791,6 +18793,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17977265940192406"
+    },
+    {
+      "timestamp": "2026-12-11T03:53:33.974112Z",
+      "brand": "Renault",
+      "model": "Espace F1",
+      "colour": "yellow",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "17901088965682371"
     }
   ]
 }
