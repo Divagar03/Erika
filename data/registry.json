@@ -3058,6 +3058,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "westfield_westfield_sport_2000",
+      "brand": "Westfield",
+      "model": "Westfield Sport 2000",
+      "format": "speed_ramp",
+      "caption_hash": "a8a125306bd8ee73",
+      "media_id": "18029121266945447",
+      "yt_id": "OZsZan-JDlw",
+      "media_file": "reel_20261211_061619.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-11T06:18:26.708930+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
