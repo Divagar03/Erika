@@ -29,7 +29,7 @@ from .rotation import load_config, select_topic_and_format
 from .scriptwriter import generate_episode_script
 from .shorts_extractor import extract_promotional_shorts
 from .thumbnail import generate_thumbnail
-from .uploader import upload_longform_video
+from .uploader import build_episode_title, upload_longform_video
 from .voice import synthesize_episode_voice
 
 ROOT = Path(__file__).resolve().parent.parent.parent
@@ -130,7 +130,7 @@ def run_longform_pipeline(
             )
             update_episode(
                 episode_id,
-                title=f"{topic['brand']} {topic['model']}: The Engineering Masterclass",
+                title=build_episode_title(topic["brand"], topic["model"], topic["format"]["name"]),
                 script_hash=script_data.get("script_hash"),
                 script_word_count=script_data.get("total_words"),
                 status="scripted"
@@ -243,23 +243,33 @@ def run_longform_pipeline(
             print(f"  [Preview] Contact sheet generation notice: {e}")
 
     # -------------------------------------------------------------
-    # STAGE 8: THUMBNAIL GENERATION (Pillow High-Contrast A/B)
+    # STAGE 8: THUMBNAIL GENERATION (Multi-Archetype High-Contrast A/B)
     # -------------------------------------------------------------
-    print("\n--- STAGE 8: THUMBNAIL GENERATOR (PILLOW A/B) ---")
-    # Grab first available car still
-    sample_car_img = None
+    print("\n--- STAGE 8: THUMBNAIL GENERATOR (MULTI-ARCHETYPE A/B) ---")
+    # Collect all unique verified non-graphic vehicle photos for best framing & dual-split support
+    candidate_car_imgs: list[Path] = []
+    seen_thumb_paths: set[str] = set()
     for shot in visual_plan.get("shots", []):
         p_str = shot.get("asset_path")
-        if p_str and Path(p_str).exists() and not shot.get("is_graphic"):
-            sample_car_img = Path(p_str)
-            break
+        if p_str and not shot.get("is_graphic"):
+            p_obj = Path(p_str)
+            if p_obj.exists() and str(p_obj) not in seen_thumb_paths:
+                seen_thumb_paths.add(str(p_obj))
+                candidate_car_imgs.append(p_obj)
+
+    sample_car_img = candidate_car_imgs[0] if candidate_car_imgs else None
 
     thumbnail_path = generate_thumbnail(
         brand=topic["brand"],
         model=topic["model"],
         format_name=topic["format"]["name"],
         car_image_path=sample_car_img,
-        episode_id=episode_id
+        episode_id=episode_id,
+        car_image_paths=candidate_car_imgs,
+        facts=facts,
+        format_id=topic["format"]["id"],
+        hook_style_id=topic["hook_style"]["id"],
+        env=env,
     )
     update_episode(episode_id, thumbnail_path=str(thumbnail_path))
 

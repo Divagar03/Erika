@@ -121,6 +121,71 @@ def get_youtube_access_token(env: dict) -> tuple[str | None, str]:
         return None, f"token_refresh_exception_{exc}"
 
 
+def _format_subject(brand: str, model: str) -> str:
+    b = re.sub(r"\s+", " ", (brand or "").strip())
+    m = re.sub(r"\((?:all generations|1964 to present|all variants)\)", "", model or "", flags=re.IGNORECASE)
+    m = re.sub(r"\s+", " ", m).strip()
+    if not b:
+        return m or "Automotive Icon"
+    if not m:
+        return b
+    if m.lower() == b.lower() or m.lower().startswith(b.lower() + " ") or m.lower().startswith(b.lower() + "-"):
+        return m
+    return f"{b} {m}".strip()
+
+
+def build_episode_title(brand: str, model: str, format_name: str = "") -> str:
+    """Build a varied, non-duplicated YouTube title under 70 chars matched to the episode format."""
+    subject = _format_subject(brand, model)
+    fmt = (format_name or "").lower()
+    if "myth" in fmt:
+        options = [
+            f"{subject}: Separating Fact From Automotive Lore",
+            f"{subject}: The Engineering Myths & Reality",
+        ]
+    elif "what happened" in fmt:
+        options = [
+            f"What Really Happened to the {subject}?",
+            f"The Untold Story Behind the {subject}",
+        ]
+    elif "buyer" in fmt or "ownership" in fmt:
+        options = [
+            f"Owning the {subject}: Real Costs & Engineering Risks",
+            f"{subject} Ownership: Worth It or Warning Sign?",
+        ]
+    elif "brand history" in fmt or "evolution" in fmt:
+        options = [
+            f"How the {subject} Changed Automotive History",
+            f"The Evolution and Legacy of the {subject}",
+        ]
+    elif "engineering" in fmt:
+        options = [
+            f"Inside the {subject}: Radical Engineering Explained",
+            f"How {subject} Pushed Mechanical Limits",
+        ]
+    elif "top 10" in fmt or "countdown" in fmt:
+        options = [
+            f"{subject}: Why It Stands Above the Rest",
+            f"{subject}: Benchmark Moments & Engineering Breakdown",
+        ]
+    elif "comparison" in fmt:
+        options = [
+            f"{subject} vs Its Fiercest Rivals: Telemetry Duel",
+            f"{subject}: How It Compares On Track & Road",
+        ]
+    else:
+        options = [
+            f"{subject}: Full Engineering & Telemetry Breakdown",
+            f"{subject}: The Design Story Beneath the Bodywork",
+        ]
+
+    for cand in options:
+        cleaned = _clean_single_line(cand, max_len=100)
+        if len(cleaned) <= 70:
+            return cleaned
+    return _clean_single_line(f"{subject}: Engineering Breakdown", max_len=70)
+
+
 def build_description_with_chapters(
     brand: str,
     model: str,
@@ -129,8 +194,9 @@ def build_description_with_chapters(
     attributions: list[dict[str, str]]
 ) -> str:
     """Build full YouTube description with timestamp chapters and CC attributions, strictly <= 4,900 chars."""
+    subject = _format_subject(brand, model)
     header_lines = [
-        f"An in-depth documentary exploring the engineering, telemetry, and hidden history of the {brand} {model}.",
+        f"An in-depth documentary exploring the engineering, telemetry, and hidden history of the {subject}.",
         "",
         "CHAPTER TIMESTAMPS:",
     ]
@@ -213,14 +279,11 @@ def upload_longform_video(
     is_dry_run: bool = False
 ) -> tuple[str | None, str]:
     """Publish long-form documentary episode to YouTube with chapters, thumbnail, and captions."""
-    # Title under 70 chars, curiosity-driven
-    raw_title = f"{brand} {model}: The Engineering Masterclass That Defied Physics"
-    if len(raw_title) > 70:
-        raw_title = f"{brand} {model}: The Untold Engineering Story"
-    title = _clean_single_line(raw_title, max_len=70)
+    title = build_episode_title(brand, model, format_name)
 
     description = build_description_with_chapters(brand, model, "", chapter_timings, attributions)
-    tags = _clean_tags([brand, model, "Supercar", "Hypercar", "Engineering", "Documentary", "TopGear", "Review"])
+    subject = _format_subject(brand, model)
+    tags = _clean_tags([brand, model, subject, "Supercar", "Hypercar", "Engineering", "Documentary", "Automotive", "Review"])
 
     if is_dry_run:
         print(f"  [Uploader] [DRY RUN] Would upload {video_path.name} ('{title}', desc={len(description)} chars, tags={len(tags)}).")
@@ -284,12 +347,14 @@ def upload_longform_video(
         try:
             print("  [Uploader] Uploading custom high-contrast thumbnail...")
             with open(thumbnail_path, "rb") as tf:
-                requests.post(
+                thumb_res = requests.post(
                     f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={video_id}",
                     headers={"Authorization": f"Bearer {token}", "Content-Type": "image/jpeg"},
                     data=tf,
                     timeout=30,
                 )
+            if not thumb_res.ok:
+                print(f"  [Uploader] Warning thumbnail upload HTTP {thumb_res.status_code}: {thumb_res.text[:200]}")
         except Exception as e:
             print(f"  [Uploader] Notice thumbnail upload: {e}")
 
@@ -320,7 +385,7 @@ def upload_longform_video(
 
     # Step 5: Pin initial comment
     try:
-        pinned_comment_text = f"Which aspect of the {brand} {model} surprised you most? Drop your perspective below! Full documentary playlist linked in bio."
+        pinned_comment_text = f"Which aspect of the {subject} surprised you most? Drop your perspective below! Full documentary playlist linked in bio."
         requests.post(
             "https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
             headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},

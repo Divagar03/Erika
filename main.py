@@ -4144,6 +4144,9 @@ def mode_youtube_longform(persona: dict, env: dict, dry_run: bool, custom_prompt
                 ROOT / "data" / "longform_episodes.json",
                 ROOT / "data" / "youtube_queue.json",
             ]
+            thumb_hist = ROOT / "data" / "thumbnail_history.json"
+            if thumb_hist.exists():
+                files.append(thumb_hist)
             if LOG_FILE.exists():
                 files.append(LOG_FILE)
             git_commit_and_push(files, f"chore: publish long-form YouTube episode {yt_id}")
