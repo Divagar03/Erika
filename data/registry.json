@@ -3118,6 +3118,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "hindustan_ambassador_mark_2",
+      "brand": "Hindustan Ambassador",
+      "model": "Mark 2",
+      "format": "rolling_shots",
+      "caption_hash": "ebb30fb83ae95969",
+      "media_id": "18351489040285229",
+      "yt_id": "HvEcTZfgrUY",
+      "media_file": "reel_20261212_061618.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-12T06:18:13.778774+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

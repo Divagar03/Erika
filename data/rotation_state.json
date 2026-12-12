@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 79,
-  "last_brand": "Isetta",
+  "brand_pointer": 80,
+  "last_brand": "Hindustan Ambassador",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -11904,8 +11904,8 @@
         "Mark 4",
         "Mark 1"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "Mark 2",
       "models": {
         "Mark 1": {
           "used_colours": [],
@@ -11914,8 +11914,10 @@
           "category": "Indian Classic"
         },
         "Mark 2": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "pink"
+          ],
+          "last_colour": "pink",
           "unavailable_until_next_cycle": false,
           "category": "Indian Classic"
         },
@@ -11940,7 +11942,7 @@
         "Nova": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Indian Classic"
         },
         "Avigo": {
@@ -11952,7 +11954,7 @@
         "Ambassador Encore": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Indian Classic"
         }
       }
@@ -18835,6 +18837,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17998425906115042"
+    },
+    {
+      "timestamp": "2026-12-12T06:18:13.784294Z",
+      "brand": "Hindustan Ambassador",
+      "model": "Mark 2",
+      "colour": "pink",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18351489040285229"
     }
   ]
 }
