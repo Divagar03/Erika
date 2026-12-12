@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "source_date": "2026-12-11",
   "target_count": 3,
-  "published_today": 2,
+  "published_today": 3,
   "queue": [
     {
       "id": "reel_20261211_035047",
@@ -32,9 +32,9 @@
       "title": "Rambler Amc Concord • Supercar Reel #Shorts",
       "caption": "Blink and you will miss forty years of American thunder waking up.\n\nThat unfiltered exhaust symphony tears through the asphalt with raw, unapologetic power. Drenched in high-voltage orange, every razor-sharp line commands absolute respect. \n\nRate this spec 1-10 below 👇🔥\n\n#rambler #rambleramcconcord ",
       "set_name": "rambler_amc_concord",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "Q0GJdbRdXdI",
+      "published_at": "2026-12-12T11:31:58.428494+00:00",
       "error": null
     }
   ]
