@@ -3098,6 +3098,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "isetta_isetta_iso_isetta",
+      "brand": "Isetta",
+      "model": "Isetta Iso Isetta",
+      "format": "phonk_bass_drop",
+      "caption_hash": "1fb25d10b7da94fe",
+      "media_id": "17998425906115042",
+      "yt_id": "sl42mc-4IKU",
+      "media_file": "reel_20261212_034955.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-12T03:51:50.779798+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

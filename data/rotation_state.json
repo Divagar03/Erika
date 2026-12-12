@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 78,
-  "last_brand": "Rambler",
+  "brand_pointer": 79,
+  "last_brand": "Isetta",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -17542,8 +17542,8 @@
         "BMW Isetta 300",
         "Isetta 250"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Isetta Iso Isetta",
       "models": {
         "BMW Isetta 300": {
           "used_colours": [],
@@ -17560,12 +17560,14 @@
         "Isetta Moto Coupe": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Microcar"
         },
         "Isetta Iso Isetta": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Microcar"
         }
@@ -18824,6 +18826,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18363076699302026"
+    },
+    {
+      "timestamp": "2026-12-12T03:51:50.785303Z",
+      "brand": "Isetta",
+      "model": "Isetta Iso Isetta",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17998425906115042"
     }
   ]
 }
