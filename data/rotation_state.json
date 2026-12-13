@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 80,
-  "last_brand": "Hindustan Ambassador",
+  "brand_pointer": 82,
+  "last_brand": "TVR",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -10430,19 +10430,19 @@
         "Hercules 6x6",
         "Rezvani Ares"
       ],
-      "model_pointer": 0,
+      "model_pointer": 4,
       "last_model": null,
       "models": {
         "Beast": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Tank": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Hercules 6x6": {
@@ -10454,13 +10454,13 @@
         "Vengeance": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Beast Alpha": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Rezvani Ares": {
@@ -15034,8 +15034,8 @@
         "Griffith",
         "Chimaera"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "TVR Cerbera Speed 12",
       "models": {
         "Griffith": {
           "used_colours": [],
@@ -15086,8 +15086,10 @@
           "category": "Sports"
         },
         "TVR Cerbera Speed 12": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Sports"
         },
@@ -18846,6 +18848,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18351489040285229"
+    },
+    {
+      "timestamp": "2026-12-13T04:35:54.355538Z",
+      "brand": "TVR",
+      "model": "TVR Cerbera Speed 12",
+      "colour": "red",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18293829037292569"
     }
   ]
 }

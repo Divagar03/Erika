@@ -3138,6 +3138,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "tvr_tvr_cerbera_speed_12",
+      "brand": "TVR",
+      "model": "TVR Cerbera Speed 12",
+      "format": "phonk_bass_drop",
+      "caption_hash": "2fa23b4a5640428f",
+      "media_id": "18293829037292569",
+      "yt_id": "oFuSJkFpM2s",
+      "media_file": "reel_20261213_043416.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-13T04:35:54.345843+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
