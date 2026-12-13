@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "source_date": "2026-12-12",
-  "target_count": 2,
-  "published_today": 2,
+  "target_count": 4,
+  "published_today": 3,
   "queue": [
     {
       "id": "reel_20261212_034955",
@@ -24,6 +24,28 @@
       "status": "published",
       "yt_id": "OZxwehinXfs",
       "published_at": "2026-12-13T09:19:45.773684+00:00",
+      "error": null
+    },
+    {
+      "id": "reel_20261208_183746",
+      "media_file": "reel_20261208_183746.mp4",
+      "title": "Spyker C8 Aileron • Supercar Reel #Shorts",
+      "caption": "That orange doesn’t arrive—it attacks. 🟠\n\nThe Spyker C8 Aileron tears through rolling shots with a raw, thunderous exhaust note. Handcrafted Dutch heritage meets aviation-inspired aero, built to own every frame.\n\nRate this spec 1–10 👇\n\n#spyker #spykerc8aileron #hypercars #supercars #exoticcars #carl",
+      "set_name": "set=spyker_c8_aileron, format=rolling_shots, media_id=18132965650860257, yt_err=daily_quota_limit_reached",
+      "status": "published",
+      "yt_id": "T1gJJRbKthw",
+      "published_at": "2026-12-13T21:48:47.263786+00:00",
+      "error": null
+    },
+    {
+      "id": "reel_20261210_225523",
+      "media_file": "reel_20261210_225523.mp4",
+      "title": "Volkswagen Golf R Mk8 • Supercar Reel #Shorts",
+      "caption": "Blue after dark. Bad decisions for everything else. 🌌\n\nThe Golf R Mk8 launches hard, slicing through the city with a turbocharged roar. Generations of hot-hatch heritage, wrapped in sharp, wind-cutting lines.\n\nRate this spec 1–10 👇\n\n#volkswagen #volkswagengolfrmk8 #supercars #carlifestyle #carreels",
+      "set_name": "set=volkswagen_golf_r_mk8, format=night_city, media_id=17977265940192406, yt_err=daily_quota_limit_reached",
+      "status": "pending",
+      "yt_id": null,
+      "published_at": null,
       "error": null
     }
   ]

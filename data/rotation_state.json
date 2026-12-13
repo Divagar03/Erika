@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 82,
-  "last_brand": "TVR",
+  "brand_pointer": 83,
+  "last_brand": "Saleen",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -10380,8 +10380,8 @@
         "S281",
         "S331 Mustang"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "S7 Twin Turbo",
       "models": {
         "S7": {
           "used_colours": [],
@@ -10390,8 +10390,10 @@
           "category": "Muscle"
         },
         "S7 Twin Turbo": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Muscle"
         },
@@ -10416,7 +10418,7 @@
         "S1": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Muscle"
         }
       }
@@ -18857,6 +18859,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18293829037292569"
+    },
+    {
+      "timestamp": "2026-12-13T21:48:47.278232Z",
+      "brand": "Saleen",
+      "model": "S7 Twin Turbo",
+      "colour": "red",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18137238397797698"
     }
   ]
 }

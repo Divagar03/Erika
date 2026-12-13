@@ -3158,6 +3158,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "saleen_s7_twin_turbo",
+      "brand": "Saleen",
+      "model": "S7 Twin Turbo",
+      "format": "phonk_bass_drop",
+      "caption_hash": "fa491a467c14494c",
+      "media_id": "18137238397797698",
+      "yt_id": "T1gJJRbKthw",
+      "media_file": "reel_20261213_214644.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-13T21:48:47.269021+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
