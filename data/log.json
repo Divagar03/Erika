@@ -2614,5 +2614,13 @@
     "caption": "",
     "media": "",
     "detail": "yt_id=k42JptvzwEs, duration_min=20.0"
+  },
+  {
+    "time": "2026-12-14T04:42:12.663084+00:00",
+    "kind": "reel",
+    "status": "failed",
+    "caption": "",
+    "media": "",
+    "detail": "Instagram API POST /17841450672087574/media failed after 3 attempts"
   }
 ]
