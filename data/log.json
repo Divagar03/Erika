@@ -2630,5 +2630,13 @@
     "caption": "",
     "media": "",
     "detail": "Instagram API POST /17841450672087574/media failed after 3 attempts"
+  },
+  {
+    "time": "2026-12-14T09:43:56.332506+00:00",
+    "kind": "youtube_short",
+    "status": "ok",
+    "caption": "",
+    "media": "",
+    "detail": "yt_id=n2QHjoGSL1k"
   }
 ]
