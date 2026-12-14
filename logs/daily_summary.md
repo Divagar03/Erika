@@ -1,11 +1,10 @@
-# Daily Summary — 2026-12-13
+# Daily Summary — 2026-12-14
 
-- **Posts published today:** 2
+- **Posts published today:** 1
 - **Status:** Operational (12 Reels/Day schedule)
 
 ## Today's Published Reels
 | Time (UTC) | Vehicle Set | Format | IG Media ID | YouTube Short ID |
 | :--- | :--- | :--- | :--- | :--- |
-| 04:35 | tvr_tvr_cerbera_speed_12 | phonk_bass_drop | 18293829037292569 | oFuSJkFpM2s |
-| 21:48 | saleen_s7_twin_turbo | phonk_bass_drop | 18137238397797698 | T1gJJRbKthw |
+| 14:20 | ruf_scr | phonk_bass_drop | 18158127901548043 | 0HGHchYGX14 |
 

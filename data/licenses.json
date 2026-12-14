@@ -13859,5 +13859,151 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Silver_Saleen_S7_(16741149633).jpg"
       }
     ]
+  },
+  "ruf_scr": {
+    "display_name": "Ruf SCR",
+    "brand": "Ruf",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Ruf SCR 4.2 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Ruf_SCR_4.2_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ruf_SCR_4.2_1.jpg/1280px-Ruf_SCR_4.2_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "The Car Spy",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ruf_SCR_4.2_1.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Ruf SCR 4.2 2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ruf_SCR_4.2_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Ruf_SCR_4.2_2.jpg/1280px-Ruf_SCR_4.2_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "The Car Spy",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ruf_SCR_4.2_2.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:RUF SCR 3.2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/RUF_SCR_3.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/RUF_SCR_3.2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY-SA 4.0",
+        "artist": "Mr Badezimmer",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:RUF_SCR_3.2.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2020 RUF SCR (49663196531).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/2020_RUF_SCR_%2849663196531%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/2020_RUF_SCR_%2849663196531%29.jpg/1280px-2020_RUF_SCR_%2849663196531%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "The Car Spy",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2020_RUF_SCR_(49663196531).jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2020 RUF SCR (49641090771).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/2020_RUF_SCR_%2849641090771%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/2020_RUF_SCR_%2849641090771%29.jpg/1280px-2020_RUF_SCR_%2849641090771%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "The Car Spy",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2020_RUF_SCR_(49641090771).jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2020 RUF SCR (49662662133).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/2020_RUF_SCR_%2849662662133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/2020_RUF_SCR_%2849662662133%29.jpg/1280px-2020_RUF_SCR_%2849662662133%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "The Car Spy",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2020_RUF_SCR_(49662662133).jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2020 RUF SCR (49663196141).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/2020_RUF_SCR_%2849663196141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/2020_RUF_SCR_%2849663196141%29.jpg/1280px-2020_RUF_SCR_%2849663196141%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "The Car Spy",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2020_RUF_SCR_(49663196141).jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2020 RUF SCR (49663196726).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/2020_RUF_SCR_%2849663196726%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/2020_RUF_SCR_%2849663196726%29.jpg/1280px-2020_RUF_SCR_%2849663196726%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "The Car Spy",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2020_RUF_SCR_(49663196726).jpg"
+      },
+      {
+        "file": "shot_9.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2020 RUF SCR (49663196531) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/2020_RUF_SCR_%2849663196531%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/2020_RUF_SCR_%2849663196531%29_%28cropped%29.jpg/1280px-2020_RUF_SCR_%2849663196531%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "The Car Spy",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2020_RUF_SCR_(49663196531)_(cropped).jpg"
+      },
+      {
+        "file": "shot_10.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2020 RUF SCR (49662661908).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/2020_RUF_SCR_%2849662661908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/2020_RUF_SCR_%2849662661908%29.jpg/1280px-2020_RUF_SCR_%2849662661908%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "The Car Spy",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2020_RUF_SCR_(49662661908).jpg"
+      },
+      {
+        "file": "shot_11.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2022 RUF SCR 4.0L Low Rear HCC24.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/2022_RUF_SCR_4.0L_Low_Rear_HCC24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/2022_RUF_SCR_4.0L_Low_Rear_HCC24.jpg/1280px-2022_RUF_SCR_4.0L_Low_Rear_HCC24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MrWalkr",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2022_RUF_SCR_4.0L_Low_Rear_HCC24.jpg"
+      },
+      {
+        "file": "shot_12.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2022 RUF SCR 4.0L rear detail HCC24.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/2022_RUF_SCR_4.0L_rear_detail_HCC24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/2022_RUF_SCR_4.0L_rear_detail_HCC24.jpg/1280px-2022_RUF_SCR_4.0L_rear_detail_HCC24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MrWalkr",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2022_RUF_SCR_4.0L_rear_detail_HCC24.jpg"
+      },
+      {
+        "file": "shot_13.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2022 RUF SCR 4.0L HCC24 Low.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/2022_RUF_SCR_4.0L_HCC24_Low.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/2022_RUF_SCR_4.0L_HCC24_Low.jpg/1280px-2022_RUF_SCR_4.0L_HCC24_Low.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MrWalkr",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2022_RUF_SCR_4.0L_HCC24_Low.jpg"
+      },
+      {
+        "file": "shot_14.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2022 RUF SCR 4.0L Low HCC24.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/2022_RUF_SCR_4.0L_Low_HCC24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/2022_RUF_SCR_4.0L_Low_HCC24.jpg/1280px-2022_RUF_SCR_4.0L_Low_HCC24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MrWalkr",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2022_RUF_SCR_4.0L_Low_HCC24.jpg"
+      }
+    ]
   }
 }

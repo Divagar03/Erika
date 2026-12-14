@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 83,
-  "last_brand": "Saleen",
+  "brand_pointer": 84,
+  "last_brand": "Ruf",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -15920,8 +15920,8 @@
         "Ruf Rt 18",
         "Ruf Rt 12 R"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "SCR",
       "models": {
         "CTR Yellowbird": {
           "used_colours": [],
@@ -15966,8 +15966,10 @@
           "category": "Tuner"
         },
         "SCR": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "yellow"
+          ],
+          "last_colour": "yellow",
           "unavailable_until_next_cycle": false,
           "category": "Tuner"
         },
@@ -18868,6 +18870,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18137238397797698"
+    },
+    {
+      "timestamp": "2026-12-14T14:20:39.510466Z",
+      "brand": "Ruf",
+      "model": "SCR",
+      "colour": "yellow",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18158127901548043"
     }
   ]
 }

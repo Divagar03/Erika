@@ -3178,6 +3178,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "ruf_scr",
+      "brand": "Ruf",
+      "model": "SCR",
+      "format": "phonk_bass_drop",
+      "caption_hash": "925da27a56da2359",
+      "media_id": "18158127901548043",
+      "yt_id": "0HGHchYGX14",
+      "media_file": "reel_20261214_141837.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-14T14:20:39.504080+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
