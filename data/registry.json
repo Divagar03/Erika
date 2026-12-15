@@ -3198,6 +3198,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "wartburg_311",
+      "brand": "Wartburg",
+      "model": "311",
+      "format": "engine_sound_showcase",
+      "caption_hash": "dfbd31b174c43250",
+      "media_id": "17952375225369072",
+      "yt_id": "VOe3LXGyiHM",
+      "media_file": "reel_20261215_140109.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-15T14:03:07.660190+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
