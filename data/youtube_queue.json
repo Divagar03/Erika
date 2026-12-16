@@ -1,51 +1,18 @@
 {
-  "date": "2026-12-15",
-  "source_date": "2026-12-14",
-  "target_count": 4,
-  "published_today": 2,
+  "date": "2026-12-16",
+  "source_date": "2026-12-15",
+  "target_count": 1,
+  "published_today": 1,
   "queue": [
     {
-      "id": "reel_20261214_141837",
-      "media_file": "reel_20261214_141837.mp4",
-      "title": "Ruf Scr • Supercar Reel #Shorts",
-      "caption": "The drop hits. The yellow Ruf SCR answers. 🔊\nRaw power meets a flat-six scream that cuts straight through the bass.\nHeritage-built, aero-sharp, and impossible to ignore.\nRate this spec 1–10 👇\n\n#ruf #rufscr #supercars #carlifestyle #carreels #automotive",
-      "set_name": "ruf_scr",
+      "id": "reel_20261215_140109",
+      "media_file": "reel_20261215_140109.mp4",
+      "title": "Wartburg 311 • Supercar Reel #Shorts",
+      "caption": "The Wartburg 311 in its purest element. Rate this 1-10 👇\n\n#wartburg #wartburg311 #classiccars #vintagecars #carhistory #automotive #carreels",
+      "set_name": "wartburg_311",
       "status": "published",
-      "yt_id": "VOe3LXGyiHM",
-      "published_at": "2026-12-15T14:03:07.654434+00:00",
-      "error": null
-    },
-    {
-      "id": "reel_20261202_181810",
-      "media_file": "reel_20261202_181810.mp4",
-      "title": "Fiat Panda 4X4 • Supercar Reel #Shorts",
-      "caption": "Small Panda. Big phonk energy. 🔊💙\n\nThe blue Fiat Panda 4x4 hits like a legend with dirt under its tires. That boxy classic shape and rugged heritage still turn heads at full volume.\n\nRate this spec 1–10 👇\n\n#fiat #fiatpanda4x4 #classiccars #vintagecars #carhistory #automotive #carreels",
-      "set_name": "set=fiat_panda_4x4, format=phonk_bass_drop, media_id=18226096156340481, yt_err=daily_quota_limit_reached",
-      "status": "published",
-      "yt_id": "lZp6CMlJ8SI",
-      "published_at": "2026-12-15T15:46:07.482347+00:00",
-      "error": null
-    },
-    {
-      "id": "reel_20261208_183746",
-      "media_file": "reel_20261208_183746.mp4",
-      "title": "Spyker C8 Aileron • Supercar Reel #Shorts",
-      "caption": "That orange doesn’t arrive—it attacks. 🟠\n\nThe Spyker C8 Aileron tears through rolling shots with a raw, thunderous exhaust note. Handcrafted Dutch heritage meets aviation-inspired aero, built to own every frame.\n\nRate this spec 1–10 👇\n\n#spyker #spykerc8aileron #hypercars #supercars #exoticcars #carl",
-      "set_name": "set=spyker_c8_aileron, format=rolling_shots, media_id=18132965650860257, yt_err=daily_quota_limit_reached",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
-      "error": null
-    },
-    {
-      "id": "reel_20261210_225523",
-      "media_file": "reel_20261210_225523.mp4",
-      "title": "Volkswagen Golf R Mk8 • Supercar Reel #Shorts",
-      "caption": "Blue after dark. Bad decisions for everything else. 🌌\n\nThe Golf R Mk8 launches hard, slicing through the city with a turbocharged roar. Generations of hot-hatch heritage, wrapped in sharp, wind-cutting lines.\n\nRate this spec 1–10 👇\n\n#volkswagen #volkswagengolfrmk8 #supercars #carlifestyle #carreels",
-      "set_name": "set=volkswagen_golf_r_mk8, format=night_city, media_id=17977265940192406, yt_err=daily_quota_limit_reached",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "yt_id": "9hA8E-O0_s4",
+      "published_at": "2026-12-16T08:42:32.540314+00:00",
       "error": null
     }
   ]

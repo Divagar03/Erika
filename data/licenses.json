@@ -14151,5 +14151,151 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Wartburg_311_Coupe_Rallye_Rudolf_Caracciola-20190914-RM-164205.jpg"
       }
     ]
+  },
+  "chrysler_300c": {
+    "display_name": "Chrysler 300C",
+    "brand": "Chrysler",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C (LD) Washington DC Metro Area, USA.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chrysler_300C_%28LD%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Chrysler_300C_%28LD%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY 4.0",
+        "artist": "OWS Photography",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_(LD)_Washington_DC_Metro_Area,_USA.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C (LX) Washington DC Metro Area, USA.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Chrysler_300C_%28LX%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chrysler_300C_%28LX%29_Washington_DC_Metro_Area%2C_USA.jpg/1280px-Chrysler_300C_%28LX%29_Washington_DC_Metro_Area%2C_USA.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "OWS Photography",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_(LX)_Washington_DC_Metro_Area,_USA.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2008 Chrysler 300C SRT-8 Auto.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/2008_Chrysler_300C_SRT-8_Auto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/2008_Chrysler_300C_SRT-8_Auto.jpg/1280px-2008_Chrysler_300C_SRT-8_Auto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2008_Chrysler_300C_SRT-8_Auto.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C (LD) Washington DC Metro Area, USA (1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Chrysler_300C_%28LD%29_Washington_DC_Metro_Area%2C_USA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Chrysler_300C_%28LD%29_Washington_DC_Metro_Area%2C_USA_%281%29.jpg/1280px-Chrysler_300C_%28LD%29_Washington_DC_Metro_Area%2C_USA_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "OWS Photography",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_(LD)_Washington_DC_Metro_Area,_USA_(1).jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C SRT8 noir.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Chrysler_300C_SRT8_noir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Chrysler_300C_SRT8_noir.jpg/1280px-Chrysler_300C_SRT8_noir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Handelsgeselschaft",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_SRT8_noir.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C 2008.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Chrysler_300C_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Chrysler_300C_2008.jpg/1280px-Chrysler_300C_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Ethan Llamas",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_2008.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C - Flickr - mick - Lumix(1).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Chrysler_300C_-_Flickr_-_mick_-_Lumix%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Chrysler_300C_-_Flickr_-_mick_-_Lumix%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY 2.0",
+        "artist": "Mick from Northamptonshire, England",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_-_Flickr_-_mick_-_Lumix(1).jpg"
+      },
+      {
+        "file": "shot_8.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C stretch limousine in Ukraine.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Chrysler_300C_stretch_limousine_in_Ukraine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Chrysler_300C_stretch_limousine_in_Ukraine.jpg/1280px-Chrysler_300C_stretch_limousine_in_Ukraine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "artist": "Novoklimov",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_stretch_limousine_in_Ukraine.jpg"
+      },
+      {
+        "file": "shot_9.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C Sanming 01 2023-02-08.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/Chrysler_300C_Sanming_01_2023-02-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Chrysler_300C_Sanming_01_2023-02-08.jpg/1280px-Chrysler_300C_Sanming_01_2023-02-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JamesYoung8167",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_Sanming_01_2023-02-08.jpg"
+      },
+      {
+        "file": "shot_10.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:CHRYSLER 300C (LD) China (2).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/CHRYSLER_300C_%28LD%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/CHRYSLER_300C_%28LD%29_China_%282%29.jpg/1280px-CHRYSLER_300C_%28LD%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Dinkun Chen",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:CHRYSLER_300C_(LD)_China_(2).jpg"
+      },
+      {
+        "file": "shot_11.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler-300C.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Chrysler-300C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Chrysler-300C.jpg/1280px-Chrysler-300C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "Public domain",
+        "artist": "IFCAR",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler-300C.jpg"
+      },
+      {
+        "file": "shot_12.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C LX Bright White 02.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Chrysler_300C_LX_Bright_White_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Chrysler_300C_LX_Bright_White_02.jpg/1280px-Chrysler_300C_LX_Bright_White_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Ethan Llamas",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_LX_Bright_White_02.jpg"
+      },
+      {
+        "file": "shot_13.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:CHRYSLER 300C (LX) China (2).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/CHRYSLER_300C_%28LX%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/CHRYSLER_300C_%28LX%29_China_%282%29.jpg/1280px-CHRYSLER_300C_%28LX%29_China_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Dinkun Chen",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:CHRYSLER_300C_(LX)_China_(2).jpg"
+      },
+      {
+        "file": "shot_14.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Chrysler 300C Sanming 02 2023-02-08.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Chrysler_300C_Sanming_02_2023-02-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Chrysler_300C_Sanming_02_2023-02-08.jpg/1280px-Chrysler_300C_Sanming_02_2023-02-08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "JamesYoung8167",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_Sanming_02_2023-02-08.jpg"
+      }
+    ]
   }
 }

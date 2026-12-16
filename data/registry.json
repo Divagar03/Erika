@@ -3218,6 +3218,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "chrysler_300c",
+      "brand": "Chrysler",
+      "model": "300C",
+      "format": "night_city",
+      "caption_hash": "5b5c925c6a3d0926",
+      "media_id": "18151942531606401",
+      "yt_id": "9hA8E-O0_s4",
+      "media_file": "reel_20261216_084030.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-16T08:42:32.544683+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 85,
-  "last_brand": "Wartburg",
+  "brand_pointer": 86,
+  "last_brand": "Chrysler",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -17274,12 +17274,14 @@
         "LeBaron",
         "Voyager"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "300C",
       "models": {
         "300C": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "American"
         },
@@ -18890,6 +18892,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17952375225369072"
+    },
+    {
+      "timestamp": "2026-12-16T08:42:32.551414Z",
+      "brand": "Chrysler",
+      "model": "300C",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18151942531606401"
     }
   ]
 }
