@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 86,
-  "last_brand": "Chrysler",
+  "brand_pointer": 87,
+  "last_brand": "Mosler",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -10923,12 +10923,14 @@
         "Raptor",
         "Mosler MT900"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "MT900S",
       "models": {
         "MT900S": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         },
@@ -18901,6 +18903,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18151942531606401"
+    },
+    {
+      "timestamp": "2026-12-16T21:12:00.052577Z",
+      "brand": "Mosler",
+      "model": "MT900S",
+      "colour": "blue",
+      "num_clips": 3,
+      "clip_hashes": [],
+      "post_id": "18135231799698081"
     }
   ]
 }

@@ -3238,6 +3238,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "mosler_mt900s",
+      "brand": "Mosler",
+      "model": "MT900S",
+      "format": "night_city",
+      "caption_hash": "66c83eb7b689d809",
+      "media_id": "18135231799698081",
+      "yt_id": "XVok6aFwEm8",
+      "media_file": "reel_20261216_211013.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-16T21:12:00.042406+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

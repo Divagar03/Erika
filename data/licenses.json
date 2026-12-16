@@ -14297,5 +14297,71 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Chrysler_300C_Sanming_02_2023-02-08.jpg"
       }
     ]
+  },
+  "mosler_mt900s": {
+    "display_name": "Mosler MT900S",
+    "brand": "Mosler",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2006FOS - Mosler MT900s (white) - 001.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2006FOS_-_Mosler_MT900s_%28white%29_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/2006FOS_-_Mosler_MT900s_%28white%29_-_001.jpg/1280px-2006FOS_-_Mosler_MT900s_%28white%29_-_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "Mark Woodbury from Southampton, England",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2006FOS_-_Mosler_MT900s_(white)_-_001.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:MT900S Mosler Rear.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/MT900S_Mosler_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/MT900S_Mosler_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY-SA 3.0",
+        "artist": "Nsmiller13",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:MT900S_Mosler_Rear.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2006FOS - Mosler MT900s (white) - 003.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f4/2006FOS_-_Mosler_MT900s_%28white%29_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/2006FOS_-_Mosler_MT900s_%28white%29_-_003.jpg/1280px-2006FOS_-_Mosler_MT900s_%28white%29_-_003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "Mark Woodbury from Southampton, England",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2006FOS_-_Mosler_MT900s_(white)_-_003.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:2006FOS - Mosler MT900s (white) - 002.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/2006FOS_-_Mosler_MT900s_%28white%29_-_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/2006FOS_-_Mosler_MT900s_%28white%29_-_002.jpg/1280px-2006FOS_-_Mosler_MT900s_%28white%29_-_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "Mark Woodbury from Southampton, England",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:2006FOS_-_Mosler_MT900s_(white)_-_002.jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Purple Mosler MT900S.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Purple_Mosler_MT900S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Purple_Mosler_MT900S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "license": "CC BY-SA 3.0",
+        "artist": "Nsmiller13",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Purple_Mosler_MT900S.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Mosler MT900s.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Mosler_MT900s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mosler_MT900s.jpg/1280px-Mosler_MT900s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "J Q from LA/OC, US",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Mosler_MT900s.jpg"
+      }
+    ]
   }
 }
