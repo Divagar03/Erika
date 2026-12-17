@@ -22,5 +22,13 @@
     "palette": "gulf_cyan_orange",
     "eyebrow": "SIDE BY SIDE",
     "hook": "DIFFERENT PHILOSOPHY"
+  },
+  {
+    "episode_id": "ep_20261217_172934",
+    "subject": "Volvo XC90 T8",
+    "archetype": "telemetry_blueprint",
+    "palette": "heritage_gold",
+    "eyebrow": "2002 EDITION",
+    "hook": "STILL HOLDS UP?"
   }
 ]
