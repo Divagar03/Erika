@@ -3278,6 +3278,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "smart_1",
+      "brand": "Smart",
+      "model": "#1",
+      "format": "night_city",
+      "caption_hash": "467de13cd890cf57",
+      "media_id": "18123168470468731",
+      "yt_id": "y79YlzezK0o",
+      "media_file": "reel_20261217_131614.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-17T13:17:34.153697+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 88,
-  "last_brand": "Buick",
+  "brand_pointer": 89,
+  "last_brand": "Smart",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -17492,8 +17492,8 @@
         "#3",
         "Smart Crossblade"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "#1",
       "models": {
         "Fortwo": {
           "used_colours": [],
@@ -17514,8 +17514,10 @@
           "category": "Microcar"
         },
         "#1": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "Microcar"
         },
@@ -18923,6 +18925,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18142475323633076"
+    },
+    {
+      "timestamp": "2026-12-17T13:17:34.164067Z",
+      "brand": "Smart",
+      "model": "#1",
+      "colour": "orange",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18123168470468731"
     }
   ]
 }
