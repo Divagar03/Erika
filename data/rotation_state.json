@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 89,
-  "last_brand": "Smart",
+  "brand_pointer": 90,
+  "last_brand": "Volvo",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -9293,8 +9293,8 @@
         "C30 T5",
         "242 Group A"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "XC90 T8",
       "models": {
         "240 Turbo": {
           "used_colours": [],
@@ -9339,8 +9339,10 @@
           "category": "Sports/Cult"
         },
         "XC90 T8": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Sports/Cult"
         },
@@ -18934,6 +18936,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18123168470468731"
+    },
+    {
+      "timestamp": "2026-12-17T22:12:12.285166Z",
+      "brand": "Volvo",
+      "model": "XC90 T8",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18506932783106201"
     }
   ]
 }

@@ -3298,6 +3298,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "volvo_xc90_t8",
+      "brand": "Volvo",
+      "model": "XC90 T8",
+      "format": "phonk_bass_drop",
+      "caption_hash": "93abcfbf7f422dc6",
+      "media_id": "18506932783106201",
+      "yt_id": "6oRa3G47Pe4",
+      "media_file": "reel_20261217_221104.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-17T22:12:12.278599+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
