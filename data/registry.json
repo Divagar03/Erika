@@ -3258,6 +3258,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "buick_riviera",
+      "brand": "Buick",
+      "model": "Riviera",
+      "format": "phonk_bass_drop",
+      "caption_hash": "d3d49774d01d83cf",
+      "media_id": "18142475323633076",
+      "yt_id": "uTjumWw-HMY",
+      "media_file": "reel_20261217_055927.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-17T06:01:26.374039+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

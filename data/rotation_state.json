@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 87,
-  "last_brand": "Mosler",
+  "brand_pointer": 88,
+  "last_brand": "Buick",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -10099,8 +10099,8 @@
         "Regal T-Type",
         "Wildcat"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Riviera",
       "models": {
         "Grand National": {
           "used_colours": [],
@@ -10127,8 +10127,10 @@
           "category": "Muscle"
         },
         "Riviera": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Muscle"
         },
@@ -18912,6 +18914,15 @@
       "num_clips": 3,
       "clip_hashes": [],
       "post_id": "18135231799698081"
+    },
+    {
+      "timestamp": "2026-12-17T06:01:26.383915Z",
+      "brand": "Buick",
+      "model": "Riviera",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18142475323633076"
     }
   ]
 }
