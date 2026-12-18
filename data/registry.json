@@ -3338,6 +3338,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "ultima_gtr",
+      "brand": "Ultima",
+      "model": "GTR",
+      "format": "speed_ramp",
+      "caption_hash": "10daa920940d4447",
+      "media_id": "18127209661939833",
+      "yt_id": "sXWw9KUVz_w",
+      "media_file": "reel_20261218_125441.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-18T12:56:39.930052+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

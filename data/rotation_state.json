@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 91,
-  "last_brand": "Singer",
+  "brand_pointer": 92,
+  "last_brand": "Ultima",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -10712,12 +10712,14 @@
         "GTR720",
         "Evolution Coupe"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "GTR",
       "models": {
         "GTR": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         },
@@ -18956,6 +18958,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17904971556613055"
+    },
+    {
+      "timestamp": "2026-12-18T12:56:39.940550Z",
+      "brand": "Ultima",
+      "model": "GTR",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18127209661939833"
     }
   ]
 }
