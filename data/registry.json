@@ -3358,6 +3358,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "isotta_fraschini_isotta_fraschini_tipo_8",
+      "brand": "Isotta Fraschini",
+      "model": "Isotta Fraschini Tipo 8",
+      "format": "speed_ramp",
+      "caption_hash": "d596b2cc9c658834",
+      "media_id": "18401970472163685",
+      "yt_id": "NMl3YIMHJm8",
+      "media_file": "reel_20261218_220525.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-18T22:06:23.614853+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

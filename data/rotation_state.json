@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 92,
-  "last_brand": "Ultima",
+  "brand_pointer": 93,
+  "last_brand": "Isotta Fraschini",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -14427,8 +14427,8 @@
         "Isotta Fraschini Monterosa",
         "Tipo 8B"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Isotta Fraschini Tipo 8",
       "models": {
         "Tipo 8A": {
           "used_colours": [],
@@ -14443,15 +14443,17 @@
           "category": "Classic"
         },
         "Isotta Fraschini Tipo 8": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
         "Tipo 8 SS": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Isotta Fraschini Monterosa": {
@@ -18967,6 +18969,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18127209661939833"
+    },
+    {
+      "timestamp": "2026-12-18T22:06:23.621728Z",
+      "brand": "Isotta Fraschini",
+      "model": "Isotta Fraschini Tipo 8",
+      "colour": "orange",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18401970472163685"
     }
   ]
 }
