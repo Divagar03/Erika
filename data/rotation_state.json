@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 90,
-  "last_brand": "Volvo",
+  "brand_pointer": 91,
+  "last_brand": "Singer",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -16029,8 +16029,8 @@
         "Singer 964 Reimagined",
         "Singer DLS Turbo"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "911 Classic Reimagined",
       "models": {
         "911 DLS": {
           "used_colours": [],
@@ -16039,8 +16039,10 @@
           "category": "Restomod"
         },
         "911 Classic Reimagined": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Restomod"
         },
@@ -16065,7 +16067,7 @@
         "Singer ACS": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Restomod"
         },
         "Singer Safari": {
@@ -18945,6 +18947,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18506932783106201"
+    },
+    {
+      "timestamp": "2026-12-18T05:33:15.946126Z",
+      "brand": "Singer",
+      "model": "911 Classic Reimagined",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17904971556613055"
     }
   ]
 }

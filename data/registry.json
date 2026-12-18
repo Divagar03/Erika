@@ -3318,6 +3318,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "singer_911_classic_reimagined",
+      "brand": "Singer",
+      "model": "911 Classic Reimagined",
+      "format": "rolling_shots",
+      "caption_hash": "d9ba211272ab496e",
+      "media_id": "17904971556613055",
+      "yt_id": "AsN_fByVBX0",
+      "media_file": "reel_20261218_053104.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-18T05:33:15.937282+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

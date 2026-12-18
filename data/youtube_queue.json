@@ -2,7 +2,7 @@
   "date": "2026-12-18",
   "source_date": "2026-12-17",
   "target_count": 3,
-  "published_today": 1,
+  "published_today": 2,
   "queue": [
     {
       "id": "reel_20261217_055927",
@@ -21,9 +21,9 @@
       "title": "Smart 1 • Supercar Reel #Shorts",
       "caption": "Neon orange tearing through the midnight grid like a glitch in the simulation. \n\nInstant electric launch pins you to the seat while razor-sharp aero cuts clean through the shadows. Compact aggression engineered to outrun the city lights and own the downtown asphalt.\n\nRate this high-voltage spec 1-10",
       "set_name": "smart_1",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "AsN_fByVBX0",
+      "published_at": "2026-12-18T05:33:15.932494+00:00",
       "error": null
     },
     {

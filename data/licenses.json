@@ -14791,5 +14791,117 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Volvo_XC90_(Mk_I)_Washington_DC_Metro_Area,_USA.jpg"
       }
     ]
+  },
+  "singer_singer_acs": {
+    "display_name": "Singer Singer ACS",
+    "brand": "Singer",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:SINGER ACS (55020588042).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/SINGER_ACS_%2855020588042%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/SINGER_ACS_%2855020588042%29.jpg/1280px-SINGER_ACS_%2855020588042%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexandre Prevot from Nancy, France",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:SINGER_ACS_(55020588042).jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:SINGER ACS (55040394077).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9b/SINGER_ACS_%2855040394077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/SINGER_ACS_%2855040394077%29.jpg/1280px-SINGER_ACS_%2855040394077%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexandre Prevot from Nancy, France",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:SINGER_ACS_(55040394077).jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Singer ACS.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Singer_ACS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Singer_ACS.jpg/1280px-Singer_ACS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Singer_ACS.jpg"
+      }
+    ]
+  },
+  "singer_911_classic_reimagined": {
+    "display_name": "Singer 911 Classic Reimagined",
+    "brand": "Singer",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Singer Vehicle Design 911 Reimagined FOS22.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Singer_Vehicle_Design_911_Reimagined_FOS22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Singer_Vehicle_Design_911_Reimagined_FOS22.jpg/1280px-Singer_Vehicle_Design_911_Reimagined_FOS22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MrWalkr",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Singer_Vehicle_Design_911_Reimagined_FOS22.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1990 Singer 911 Reimagined 1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/1990_Singer_911_Reimagined_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/1990_Singer_911_Reimagined_1.jpg/1280px-1990_Singer_911_Reimagined_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1990_Singer_911_Reimagined_1.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1992 Singer Vehicle Design 911 Reimagined HCC23 Rear.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/1992_Singer_Vehicle_Design_911_Reimagined_HCC23_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/1992_Singer_Vehicle_Design_911_Reimagined_HCC23_Rear.jpg/1280px-1992_Singer_Vehicle_Design_911_Reimagined_HCC23_Rear.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MrWalkr",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1992_Singer_Vehicle_Design_911_Reimagined_HCC23_Rear.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1990 Singer 911 Reimagined.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/1990_Singer_911_Reimagined.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/1990_Singer_911_Reimagined.jpg/1280px-1990_Singer_911_Reimagined.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1990_Singer_911_Reimagined.jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1992 Singer 911 Reimagined 911 964.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/1992_Singer_911_Reimagined_911_964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/1992_Singer_911_Reimagined_911_964.jpg/1280px-1992_Singer_911_Reimagined_911_964.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1992_Singer_911_Reimagined_911_964.jpg"
+      },
+      {
+        "file": "shot_6.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1992 Singer 911 Reimagined HCC23.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/1992_Singer_911_Reimagined_HCC23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/1992_Singer_911_Reimagined_HCC23.jpg/1280px-1992_Singer_911_Reimagined_HCC23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MrWalkr",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1992_Singer_911_Reimagined_HCC23.jpg"
+      },
+      {
+        "file": "shot_7.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Singer reimagined 964 stone gray.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Singer_reimagined_964_stone_gray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Singer_reimagined_964_stone_gray.jpg/1280px-Singer_reimagined_964_stone_gray.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "MrWalkr",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Singer_reimagined_964_stone_gray.jpg"
+      }
+    ]
   }
 }
