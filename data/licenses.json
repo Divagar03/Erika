@@ -15397,5 +15397,51 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:1926_Pierce-Arrow_Series_80_Derham_Town_Car_(9427383907).jpg"
       }
     ]
+  },
+  "marcos_marcos_1800_gt": {
+    "display_name": "Marcos Marcos 1800 GT",
+    "brand": "Marcos",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Marcos GT pic2.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Marcos_GT_pic2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Marcos_GT_pic2.JPG/1280px-Marcos_GT_pic2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "artist": "Alf van Beem",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Marcos_GT_pic2.JPG"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Ian Pearson 43 Marcos 1800GT Silverstone 2021.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ian_Pearson_43_Marcos_1800GT_Silverstone_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Ian_Pearson_43_Marcos_1800GT_Silverstone_2021.jpg/1280px-Ian_Pearson_43_Marcos_1800GT_Silverstone_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "BWard 1997",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Ian_Pearson_43_Marcos_1800GT_Silverstone_2021.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1965 Marcos 1800 GT.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/1965_Marcos_1800_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/1965_Marcos_1800_GT.jpg/1280px-1965_Marcos_1800_GT.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "Calreyn88",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1965_Marcos_1800_GT.jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Marcos GT pic1.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Marcos_GT_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Marcos_GT_pic1.JPG/1280px-Marcos_GT_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC0",
+        "artist": "Alf van Beem",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Marcos_GT_pic1.JPG"
+      }
+    ]
   }
 }

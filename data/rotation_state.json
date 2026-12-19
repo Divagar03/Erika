@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 95,
-  "last_brand": "Pierce-Arrow",
+  "brand_pointer": 96,
+  "last_brand": "Marcos",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -15514,8 +15514,8 @@
         "LM 500",
         "Mantis"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Marcos 1800 GT",
       "models": {
         "Mantis": {
           "used_colours": [],
@@ -15560,8 +15560,10 @@
           "category": "Sports"
         },
         "Marcos 1800 GT": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Sports"
         }
@@ -19000,6 +19002,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17960318901318284"
+    },
+    {
+      "timestamp": "2026-12-19T21:27:15.796592Z",
+      "brand": "Marcos",
+      "model": "Marcos 1800 GT",
+      "colour": "red",
+      "num_clips": 3,
+      "clip_hashes": [],
+      "post_id": "17891188719625096"
     }
   ]
 }

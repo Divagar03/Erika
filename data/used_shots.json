@@ -774,5 +774,10 @@
     "shot_3.jpg",
     "shot_4.jpg",
     "shot_5.jpg"
+  ],
+  "marcos_marcos_1800_gt": [
+    "shot_1.jpg",
+    "shot_3.jpg",
+    "shot_4.jpg"
   ]
 }
