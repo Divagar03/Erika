@@ -3398,6 +3398,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "pierce_arrow_series_80",
+      "brand": "Pierce-Arrow",
+      "model": "Series 80",
+      "format": "speed_ramp",
+      "caption_hash": "3713e70b0b2ac9b1",
+      "media_id": "17960318901318284",
+      "yt_id": "IVk9_KIe4rg",
+      "media_file": "reel_20261219_122036.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-19T12:22:04.111344+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

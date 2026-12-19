@@ -15341,5 +15341,61 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:MIAS_2025_-_Isuzu_MU-X_RJ_FL_3.0_LS-A_4x2_02.jpg"
       }
     ]
+  },
+  "pierce_arrow_series_80": {
+    "display_name": "Pierce-Arrow Series 80",
+    "brand": "Pierce-Arrow",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1931 Pierce-Arrow Model 41 LeBaron sport sedan (9430155380).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/1931_Pierce-Arrow_Model_41_LeBaron_sport_sedan_%289430155380%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/1931_Pierce-Arrow_Model_41_LeBaron_sport_sedan_%289430155380%29.jpg/1280px-1931_Pierce-Arrow_Model_41_LeBaron_sport_sedan_%289430155380%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0",
+        "artist": "F. D. Richards from Clinton, MI",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1931_Pierce-Arrow_Model_41_LeBaron_sport_sedan_(9430155380).jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1926 Pierce-Arrow Series 80 Derham Town Car (9427383907) (cropped).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/1926_Pierce-Arrow_Series_80_Derham_Town_Car_%289427383907%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/1926_Pierce-Arrow_Series_80_Derham_Town_Car_%289427383907%29_%28cropped%29.jpg/1280px-1926_Pierce-Arrow_Series_80_Derham_Town_Car_%289427383907%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0",
+        "artist": "F. D. Richards from Clinton, MI",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1926_Pierce-Arrow_Series_80_Derham_Town_Car_(9427383907)_(cropped).jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1925 Pierce-Arrow Series 80 Roadster (9427330727).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/1925_Pierce-Arrow_Series_80_Roadster_%289427330727%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/1925_Pierce-Arrow_Series_80_Roadster_%289427330727%29.jpg/1280px-1925_Pierce-Arrow_Series_80_Roadster_%289427330727%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0",
+        "artist": "F. D. Richards from Clinton, MI",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1925_Pierce-Arrow_Series_80_Roadster_(9427330727).jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1925 Pierce-Arrow Series 80 Roadster (9430078172).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/81/1925_Pierce-Arrow_Series_80_Roadster_%289430078172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/1925_Pierce-Arrow_Series_80_Roadster_%289430078172%29.jpg/1280px-1925_Pierce-Arrow_Series_80_Roadster_%289430078172%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0",
+        "artist": "F. D. Richards from Clinton, MI",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1925_Pierce-Arrow_Series_80_Roadster_(9430078172).jpg"
+      },
+      {
+        "file": "shot_5.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:1926 Pierce-Arrow Series 80 Derham Town Car (9427383907).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/1926_Pierce-Arrow_Series_80_Derham_Town_Car_%289427383907%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/1926_Pierce-Arrow_Series_80_Derham_Town_Car_%289427383907%29.jpg/1280px-1926_Pierce-Arrow_Series_80_Derham_Town_Car_%289427383907%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0",
+        "artist": "F. D. Richards from Clinton, MI",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:1926_Pierce-Arrow_Series_80_Derham_Town_Car_(9427383907).jpg"
+      }
+    ]
   }
 }
