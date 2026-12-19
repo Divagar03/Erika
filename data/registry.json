@@ -3378,6 +3378,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "isuzu_mu_x",
+      "brand": "Isuzu",
+      "model": "MU-X",
+      "format": "phonk_bass_drop",
+      "caption_hash": "36b9ca96e843247e",
+      "media_id": "18029442287946443",
+      "yt_id": "DCQxVK97mjg",
+      "media_file": "reel_20261219_052157.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-19T05:24:23.118808+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

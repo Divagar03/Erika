@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 93,
-  "last_brand": "Isotta Fraschini",
+  "brand_pointer": 94,
+  "last_brand": "Isuzu",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -12558,8 +12558,8 @@
         "Vehicross",
         "Trooper"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "MU-X",
       "models": {
         "D-Max": {
           "used_colours": [],
@@ -12568,8 +12568,10 @@
           "category": "Pickup/SUV"
         },
         "MU-X": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Pickup/SUV"
         },
@@ -18978,6 +18980,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18401970472163685"
+    },
+    {
+      "timestamp": "2026-12-19T05:24:23.125791Z",
+      "brand": "Isuzu",
+      "model": "MU-X",
+      "colour": "red",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "18029442287946443"
     }
   ]
 }
