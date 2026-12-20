@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 97,
-  "last_brand": "Lucid",
+  "brand_pointer": 98,
+  "last_brand": "Kia",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -9630,8 +9630,8 @@
         "Stinger GT",
         "K900"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Ceed GT",
       "models": {
         "Stinger GT": {
           "used_colours": [],
@@ -9664,8 +9664,10 @@
           "category": "Performance/EV"
         },
         "Ceed GT": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Performance/EV"
         },
@@ -19022,6 +19024,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18196246426413031"
+    },
+    {
+      "timestamp": "2026-12-20T12:29:46.107638Z",
+      "brand": "Kia",
+      "model": "Ceed GT",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18081182939584799"
     }
   ]
 }

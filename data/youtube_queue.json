@@ -2,7 +2,7 @@
   "date": "2026-12-20",
   "source_date": "2026-12-19",
   "target_count": 3,
-  "published_today": 2,
+  "published_today": 3,
   "queue": [
     {
       "id": "reel_20261219_052157",
@@ -32,9 +32,9 @@
       "title": "Marcos Marcos 1800 Gt • Supercar Reel #Shorts",
       "caption": "The Marcos 1800 GT in its purest element. Rate this 1-10 👇\n\n#marcos #marcos1800gt #supercars #carlifestyle #carreels #automotive",
       "set_name": "marcos_marcos_1800_gt",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "7-wSccH6jG8",
+      "published_at": "2026-12-20T12:29:46.092714+00:00",
       "error": null
     }
   ]

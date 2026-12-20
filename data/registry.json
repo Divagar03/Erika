@@ -3458,6 +3458,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "kia_ceed_gt",
+      "brand": "Kia",
+      "model": "Ceed GT",
+      "format": "rolling_shots",
+      "caption_hash": "1d79787e159aace6",
+      "media_id": "18081182939584799",
+      "yt_id": "7-wSccH6jG8",
+      "media_file": "reel_20261220_122751.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-20T12:29:46.098987+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
