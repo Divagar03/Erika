@@ -1,12 +1,10 @@
-# Daily Summary — 2026-12-19
+# Daily Summary — 2026-12-20
 
-- **Posts published today:** 3
+- **Posts published today:** 1
 - **Status:** Operational (12 Reels/Day schedule)
 
 ## Today's Published Reels
 | Time (UTC) | Vehicle Set | Format | IG Media ID | YouTube Short ID |
 | :--- | :--- | :--- | :--- | :--- |
-| 05:24 | isuzu_mu_x | phonk_bass_drop | 18029442287946443 | DCQxVK97mjg |
-| 12:22 | pierce_arrow_series_80 | speed_ramp | 17960318901318284 | IVk9_KIe4rg |
-| 21:27 | marcos_marcos_1800_gt | speed_ramp | 17891188719625096 | uw_p2XEiBlw |
+| 05:14 | lucid_air_grand_touring | speed_ramp | 18196246426413031 | c9jfjd8bqJg |
 

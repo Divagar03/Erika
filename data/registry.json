@@ -3438,6 +3438,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "lucid_air_grand_touring",
+      "brand": "Lucid",
+      "model": "Air Grand Touring",
+      "format": "speed_ramp",
+      "caption_hash": "6bbc229f244af1bf",
+      "media_id": "18196246426413031",
+      "yt_id": "c9jfjd8bqJg",
+      "media_file": "reel_20261220_051155.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-20T05:14:22.524058+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
