@@ -3478,6 +3478,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "delorean_dmc_12_back_to_the_future",
+      "brand": "DeLorean",
+      "model": "DMC-12 Back to the Future",
+      "format": "rolling_shots",
+      "caption_hash": "5ec0acad4dfdb816",
+      "media_id": "18126006403985170",
+      "yt_id": "CnATVrfjnKU",
+      "media_file": "reel_20261220_214140.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-20T21:43:28.047419+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

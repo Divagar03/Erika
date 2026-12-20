@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 98,
-  "last_brand": "Kia",
+  "brand_pointer": 99,
+  "last_brand": "DeLorean",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -5152,8 +5152,8 @@
         "DMC-12",
         "DMC-12 Stainless Steel"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "DMC-12 Back to the Future",
       "models": {
         "DMC-12": {
           "used_colours": [],
@@ -5164,12 +5164,14 @@
         "DeLorean Alpha5": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Cult"
         },
         "DMC-12 Back to the Future": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Cult"
         },
@@ -19033,6 +19035,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18081182939584799"
+    },
+    {
+      "timestamp": "2026-12-20T21:43:28.059789Z",
+      "brand": "DeLorean",
+      "model": "DMC-12 Back to the Future",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18126006403985170"
     }
   ]
 }
