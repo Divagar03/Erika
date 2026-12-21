@@ -3498,6 +3498,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "peugeot_308_r_hybrid",
+      "brand": "Peugeot",
+      "model": "308 R HYbrid",
+      "format": "speed_ramp",
+      "caption_hash": "44e170f51d7820b3",
+      "media_id": "18123352181086730",
+      "yt_id": "QERUG9cloYY",
+      "media_file": "reel_20261221_054831.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-21T05:50:03.229640+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

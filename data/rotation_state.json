@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 99,
-  "last_brand": "DeLorean",
+  "brand_pointer": 100,
+  "last_brand": "Peugeot",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -8101,8 +8101,8 @@
         "406 Coupe",
         "908 HDi FAP"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "308 R HYbrid",
       "models": {
         "205 T16": {
           "used_colours": [],
@@ -8129,8 +8129,10 @@
           "category": "Rally/Hatch"
         },
         "308 R HYbrid": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Rally/Hatch"
         },
@@ -19044,6 +19046,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18126006403985170"
+    },
+    {
+      "timestamp": "2026-12-21T05:50:03.238024Z",
+      "brand": "Peugeot",
+      "model": "308 R HYbrid",
+      "colour": "blue",
+      "num_clips": 3,
+      "clip_hashes": [],
+      "post_id": "18123352181086730"
     }
   ]
 }

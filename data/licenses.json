@@ -15811,5 +15811,41 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:DeLorean_DMC-12_-_Back_to_the_Future_%E2%80%93_CeBIT_2016_17.jpg"
       }
     ]
+  },
+  "peugeot_308_r_hybrid": {
+    "display_name": "Peugeot 308 R HYbrid",
+    "brand": "Peugeot",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Peugeot 308 R Hybrid Concept.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Peugeot_308_R_Hybrid_Concept.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Peugeot_308_R_Hybrid_Concept.jpg/1280px-Peugeot_308_R_Hybrid_Concept.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "Rutger van der Maar",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Peugeot_308_R_Hybrid_Concept.jpg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Peugeot 308 R HYbrid at IAA 2015.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Peugeot_308_R_HYbrid_at_IAA_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Peugeot_308_R_HYbrid_at_IAA_2015.jpg/1280px-Peugeot_308_R_HYbrid_at_IAA_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Alexander Migl",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Peugeot_308_R_HYbrid_at_IAA_2015.jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Peugeot 308 R HYbrid IAA 2015.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Peugeot_308_R_HYbrid_IAA_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Peugeot_308_R_HYbrid_IAA_2015.jpg/1280px-Peugeot_308_R_HYbrid_IAA_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 2.0",
+        "artist": "youkeys",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Peugeot_308_R_HYbrid_IAA_2015.jpg"
+      }
+    ]
   }
 }
