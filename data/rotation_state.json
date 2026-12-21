@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 100,
-  "last_brand": "Peugeot",
+  "brand_pointer": 101,
+  "last_brand": "Rimac",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -2637,12 +2637,14 @@
         "Rimac Concept S",
         "Rimac C_Two"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Nevera",
       "models": {
         "Nevera": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         },
@@ -2661,7 +2663,7 @@
         "Concept_One": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "EV"
         },
         "Rimac Concept S": {
@@ -19055,6 +19057,15 @@
       "num_clips": 3,
       "clip_hashes": [],
       "post_id": "18123352181086730"
+    },
+    {
+      "timestamp": "2026-12-21T15:36:34.231652Z",
+      "brand": "Rimac",
+      "model": "Nevera",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18040261844665593"
     }
   ]
 }

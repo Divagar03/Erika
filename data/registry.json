@@ -3518,6 +3518,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "rimac_nevera",
+      "brand": "Rimac",
+      "model": "Nevera",
+      "format": "speed_ramp",
+      "caption_hash": "6dbce6c5f9baddcb",
+      "media_id": "18040261844665593",
+      "yt_id": "UU3SjpMxiB4",
+      "media_file": "reel_20261221_153526.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-21T15:36:34.224484+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

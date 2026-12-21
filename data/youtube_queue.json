@@ -2,7 +2,7 @@
   "date": "2026-12-21",
   "source_date": "2026-12-20",
   "target_count": 3,
-  "published_today": 2,
+  "published_today": 3,
   "queue": [
     {
       "id": "reel_20261220_051155",
@@ -32,9 +32,9 @@
       "title": "Delorean Dmc 12 Back To The Future • Supercar Reel #Shorts",
       "caption": "The DeLorean DMC-12 Back to the Future in its purest element. Rate this 1-10 👇\n\n#delorean #deloreandmc12backtothefuture #supercars #carlifestyle #carreels #automotive",
       "set_name": "delorean_dmc_12_back_to_the_future",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "UU3SjpMxiB4",
+      "published_at": "2026-12-21T15:36:34.219720+00:00",
       "error": null
     }
   ]
