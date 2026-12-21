@@ -2862,5 +2862,13 @@
     "caption": "The Rimac Nevera in its purest element. Rate this 1-10 👇\n\n#rimac #rimacnevera #hypercars #supercars #exoticcars #carlifestyle #carreels",
     "media": "reel_20261221_153526.mp4",
     "detail": "set=rimac_nevera, format=speed_ramp, media_id=18040261844665593, yt_id=UU3SjpMxiB4"
+  },
+  {
+    "time": "2026-12-21T20:50:11.117513+00:00",
+    "kind": "youtube_longform",
+    "status": "failed",
+    "caption": "",
+    "media": "",
+    "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7f6078001b80] black_start:1.521354 black_end:5.821354 black_duration:4.3"
   }
 ]
