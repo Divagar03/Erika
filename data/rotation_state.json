@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 102,
-  "last_brand": "Vector",
+  "brand_pointer": 103,
+  "last_brand": "Auburn",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -14082,8 +14082,8 @@
         "Auburn 12-160",
         "851 Speedster"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "Auburn 8-98",
       "models": {
         "851 Speedster": {
           "used_colours": [],
@@ -14104,8 +14104,10 @@
           "category": "Classic"
         },
         "Auburn 8-98": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -14118,13 +14120,13 @@
         "Auburn 8-100": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Auburn Cabin Speedster": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         }
       }
@@ -19077,6 +19079,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17958047385348013"
+    },
+    {
+      "timestamp": "2026-12-22T14:12:57.003676Z",
+      "brand": "Auburn",
+      "model": "Auburn 8-98",
+      "colour": "red",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "17923704855551217"
     }
   ]
 }
