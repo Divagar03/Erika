@@ -2,7 +2,7 @@
   "date": "2026-12-22",
   "source_date": "2026-12-21",
   "target_count": 2,
-  "published_today": 1,
+  "published_today": 2,
   "queue": [
     {
       "id": "reel_20261221_054831",
@@ -21,9 +21,9 @@
       "title": "Rimac Nevera • Supercar Reel #Shorts",
       "caption": "The Rimac Nevera in its purest element. Rate this 1-10 👇\n\n#rimac #rimacnevera #hypercars #supercars #exoticcars #carlifestyle #carreels",
       "set_name": "rimac_nevera",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "UaIs6KmkzNA",
+      "published_at": "2026-12-22T02:54:00.812377+00:00",
       "error": null
     }
   ]
