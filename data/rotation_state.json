@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 103,
-  "last_brand": "Auburn",
+  "brand_pointer": 104,
+  "last_brand": "Infiniti",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -9919,8 +9919,8 @@
         "J30",
         "G35 Coupe"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Q60 Red Sport",
       "models": {
         "G35 Coupe": {
           "used_colours": [],
@@ -9935,8 +9935,10 @@
           "category": "Luxury/JDM"
         },
         "Q60 Red Sport": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Luxury/JDM"
         },
@@ -19088,6 +19090,15 @@
       "num_clips": 4,
       "clip_hashes": [],
       "post_id": "17923704855551217"
+    },
+    {
+      "timestamp": "2026-12-22T23:16:48.002878Z",
+      "brand": "Infiniti",
+      "model": "Q60 Red Sport",
+      "colour": "blue",
+      "num_clips": 3,
+      "clip_hashes": [],
+      "post_id": "17985645555157380"
     }
   ]
 }
