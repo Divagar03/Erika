@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 101,
-  "last_brand": "Rimac",
+  "brand_pointer": 102,
+  "last_brand": "Vector",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -10985,12 +10985,14 @@
         "Vector Aeromotive",
         "M12"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "W8",
       "models": {
         "W8": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         },
@@ -11009,13 +11011,13 @@
         "Vector Avtech": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "W2": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Vector Aeromotive": {
@@ -19066,6 +19068,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18040261844665593"
+    },
+    {
+      "timestamp": "2026-12-22T00:46:12.686855Z",
+      "brand": "Vector",
+      "model": "W8",
+      "colour": "orange",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17958047385348013"
     }
   ]
 }

@@ -2870,5 +2870,13 @@
     "caption": "",
     "media": "",
     "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7f6078001b80] black_start:1.521354 black_end:5.821354 black_duration:4.3"
+  },
+  {
+    "time": "2026-12-22T00:46:12.672595+00:00",
+    "kind": "weekly_reel",
+    "status": "ok",
+    "caption": "The Vector W8 in its purest element. Rate this 1-10 👇\n\n#vector #vectorw8 #hypercars #supercars #exoticcars #carlifestyle #carreels",
+    "media": "reel_20261222_004426.mp4",
+    "detail": "set=vector_w8, format=engine_sound_showcase, media_id=17958047385348013, yt_id=MW4QnYm-2HE"
   }
 ]

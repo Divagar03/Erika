@@ -3538,6 +3538,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "vector_w8",
+      "brand": "Vector",
+      "model": "W8",
+      "format": "engine_sound_showcase",
+      "caption_hash": "da05ae3d600efeee",
+      "media_id": "17958047385348013",
+      "yt_id": "MW4QnYm-2HE",
+      "media_file": "reel_20261222_004426.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-22T00:46:12.677282+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
