@@ -2934,5 +2934,13 @@
     "caption": "",
     "media": "",
     "detail": "yt_id=EY2LTXbz1qE, duration_min=20.0"
+  },
+  {
+    "time": "2026-12-23T23:06:27.621968+00:00",
+    "kind": "weekly_reel",
+    "status": "ok",
+    "caption": "Time doesn't wait. Neither does this.\n\nThe T.50 fires to life, a mechanical orchestra in deep blue—a 6,768rpm scream mixed with a flat-plane V12 bark that sounds less like an engine and more like pure intent. Gordon Murray stripped away the noise to engineer focus: 1,000kg dry weight, 12,000rpm redl",
+    "media": "reel_20261223_230441.mp4",
+    "detail": "set=gordon_murray_t_50, format=night_city, media_id=18174584728475918, yt_id=ONNknTPm2fk"
   }
 ]

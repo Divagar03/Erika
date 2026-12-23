@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 106,
-  "last_brand": "Dodge",
+  "brand_pointer": 107,
+  "last_brand": "Gordon Murray",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -3611,12 +3611,14 @@
       "model_queue": [
         "T.50"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "T.50",
       "models": {
         "T.50": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         }
@@ -19121,6 +19123,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17928314445452312"
+    },
+    {
+      "timestamp": "2026-12-23T23:06:27.641916Z",
+      "brand": "Gordon Murray",
+      "model": "T.50",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18174584728475918"
     }
   ]
 }

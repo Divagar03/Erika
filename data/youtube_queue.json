@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
   "source_date": "2026-12-22",
-  "target_count": 3,
-  "published_today": 3,
+  "target_count": 4,
+  "published_today": 4,
   "queue": [
     {
       "id": "reel_20261222_004426",
@@ -35,6 +35,17 @@
       "status": "published",
       "yt_id": "EwxU4V-lku0",
       "published_at": "2026-12-23T13:58:52.403779+00:00",
+      "error": null
+    },
+    {
+      "id": "reel_20261210_225523",
+      "media_file": "reel_20261210_225523.mp4",
+      "title": "Volkswagen Golf R Mk8 • Supercar Reel #Shorts",
+      "caption": "Blue after dark. Bad decisions for everything else. 🌌\n\nThe Golf R Mk8 launches hard, slicing through the city with a turbocharged roar. Generations of hot-hatch heritage, wrapped in sharp, wind-cutting lines.\n\nRate this spec 1–10 👇\n\n#volkswagen #volkswagengolfrmk8 #supercars #carlifestyle #carreels",
+      "set_name": "set=volkswagen_golf_r_mk8, format=night_city, media_id=17977265940192406, yt_err=daily_quota_limit_reached",
+      "status": "published",
+      "yt_id": "ONNknTPm2fk",
+      "published_at": "2026-12-23T23:06:27.621317+00:00",
       "error": null
     }
   ]
