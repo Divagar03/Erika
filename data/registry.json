@@ -3598,6 +3598,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "chery_tiggo_7_pro",
+      "brand": "Chery",
+      "model": "Tiggo 7 Pro",
+      "format": "night_city",
+      "caption_hash": "448872054432bdff",
+      "media_id": "17962880634321062",
+      "yt_id": "7cN0STELI-U",
+      "media_file": "reel_20261223_060825.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-23T06:10:28.205877+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
