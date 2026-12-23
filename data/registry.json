@@ -3618,6 +3618,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "dodge_coronet_r_t",
+      "brand": "Dodge",
+      "model": "Coronet R/T",
+      "format": "rolling_shots",
+      "caption_hash": "13938981b57be66a",
+      "media_id": "17928314445452312",
+      "yt_id": "EwxU4V-lku0",
+      "media_file": "reel_20261223_135655.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-23T13:58:52.410570+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

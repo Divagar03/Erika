@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 105,
-  "last_brand": "Chery",
+  "brand_pointer": 106,
+  "last_brand": "Dodge",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -4412,8 +4412,8 @@
         "Viper ACR",
         "Charger Daytona SRT EV"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Coronet R/T",
       "models": {
         "Charger": {
           "used_colours": [],
@@ -4542,8 +4542,10 @@
           "category": "Muscle"
         },
         "Coronet R/T": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Muscle"
         },
@@ -19110,6 +19112,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17962880634321062"
+    },
+    {
+      "timestamp": "2026-12-23T13:58:52.421803Z",
+      "brand": "Dodge",
+      "model": "Coronet R/T",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17928314445452312"
     }
   ]
 }
