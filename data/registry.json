@@ -3658,6 +3658,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "gumpert_apollo_sport",
+      "brand": "Gumpert",
+      "model": "Apollo Sport",
+      "format": "rolling_shots",
+      "caption_hash": "91fbd29291cf1d20",
+      "media_id": "18065063342804014",
+      "yt_id": "dfHQeEcMtII",
+      "media_file": "reel_20261224_061503.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-24T06:16:19.413705+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

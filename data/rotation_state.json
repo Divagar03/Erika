@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 107,
-  "last_brand": "Gordon Murray",
+  "brand_pointer": 108,
+  "last_brand": "Gumpert",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -10902,8 +10902,8 @@
         "Apollo S",
         "Apollo Enraged"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Apollo Sport",
       "models": {
         "Apollo": {
           "used_colours": [],
@@ -10912,8 +10912,10 @@
           "category": "Hypercar"
         },
         "Apollo Sport": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "silver"
+          ],
+          "last_colour": "silver",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         },
@@ -19132,6 +19134,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18174584728475918"
+    },
+    {
+      "timestamp": "2026-12-24T06:16:19.420682Z",
+      "brand": "Gumpert",
+      "model": "Apollo Sport",
+      "colour": "silver",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18065063342804014"
     }
   ]
 }
