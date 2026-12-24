@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "source_date": "2026-12-23",
   "target_count": 3,
-  "published_today": 2,
+  "published_today": 3,
   "queue": [
     {
       "id": "reel_20261223_060825",
@@ -32,9 +32,9 @@
       "title": "Gordon Murray T 50 • Supercar Reel #Shorts",
       "caption": "Time doesn't wait. Neither does this.\n\nThe T.50 fires to life, a mechanical orchestra in deep blue—a 6,768rpm scream mixed with a flat-plane V12 bark that sounds less like an engine and more like pure intent. Gordon Murray stripped away the noise to engineer focus: 1,000kg dry weight, 12,000rpm redl",
       "set_name": "gordon_murray_t_50",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "nYjzvT9Ha8s",
+      "published_at": "2026-12-24T23:03:07.941378+00:00",
       "error": null
     }
   ]

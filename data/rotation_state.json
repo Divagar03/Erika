@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 108,
-  "last_brand": "Gumpert",
+  "brand_pointer": 109,
+  "last_brand": "Alvis",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -14507,8 +14507,8 @@
         "TA 21",
         "Alvis Graber Super Coupe"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "12/50",
       "models": {
         "Speed 20": {
           "used_colours": [],
@@ -14529,8 +14529,10 @@
           "category": "Classic"
         },
         "12/50": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -19143,6 +19145,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18065063342804014"
+    },
+    {
+      "timestamp": "2026-12-24T23:03:07.952482Z",
+      "brand": "Alvis",
+      "model": "12/50",
+      "colour": "red",
+      "num_clips": 3,
+      "clip_hashes": [],
+      "post_id": "18137623399865604"
     }
   ]
 }

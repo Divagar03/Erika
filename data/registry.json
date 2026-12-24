@@ -3678,6 +3678,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "alvis_12_50",
+      "brand": "Alvis",
+      "model": "12/50",
+      "format": "rolling_shots",
+      "caption_hash": "dfb1eca77ec9f7a6",
+      "media_id": "18137623399865604",
+      "yt_id": "nYjzvT9Ha8s",
+      "media_file": "reel_20261224_230102.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-24T23:03:07.945427+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
