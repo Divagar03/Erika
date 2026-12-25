@@ -2982,5 +2982,13 @@
     "caption": "Lightning doesn't ask permission to strike.\n\nThe Geely Galaxy E5 in blue cuts through the city like a razor—raw torque meets futuristic silence, then the spoiler snaps up, aerodynamic poetry in motion.\n\nRate this spec 1-10 👇\n\n#geely #geelygalaxye5 #supercars #carlifestyle #carreels #automotive",
     "media": "reel_20261225_061256.mp4",
     "detail": "set=geely_geely_galaxy_e5, format=speed_ramp, media_id=18119296651844753, yt_id=DuvYpzeEzdU"
+  },
+  {
+    "time": "2026-12-25T18:18:14.281347+00:00",
+    "kind": "youtube_longform",
+    "status": "failed",
+    "caption": "",
+    "media": "",
+    "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7f7dbc001b80] black_start:18.454687 black_end:22.688021 black_duration:4.233333"
   }
 ]
