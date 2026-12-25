@@ -3698,6 +3698,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "geely_geely_galaxy_e5",
+      "brand": "Geely",
+      "model": "Geely Galaxy E5",
+      "format": "speed_ramp",
+      "caption_hash": "328ced2712ab95d2",
+      "media_id": "18119296651844753",
+      "yt_id": "DuvYpzeEzdU",
+      "media_file": "reel_20261225_061256.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-25T06:14:43.663600+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

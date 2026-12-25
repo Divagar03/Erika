@@ -2,7 +2,7 @@
   "date": "2026-12-25",
   "source_date": "2026-12-24",
   "target_count": 2,
-  "published_today": 1,
+  "published_today": 2,
   "queue": [
     {
       "id": "reel_20261224_061503",
@@ -21,9 +21,9 @@
       "title": "Alvis 12 50 • Supercar Reel #Shorts",
       "caption": "Red meets metal. Raw. Unfiltered.\nAlvis 12/50, rolling shots. Feel that rev? Let’s talk style.\nRate this spec 1-10 👇\n\n#alvis #alvis1250 #classiccars #vintagecars #carhistory #automotive #carreels",
       "set_name": "alvis_12_50",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "DuvYpzeEzdU",
+      "published_at": "2026-12-25T06:14:43.657650+00:00",
       "error": null
     }
   ]

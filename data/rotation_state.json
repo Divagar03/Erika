@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 109,
-  "last_brand": "Alvis",
+  "brand_pointer": 110,
+  "last_brand": "Geely",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -16624,8 +16624,8 @@
         "Zeekr Concept",
         "Geely Geome"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Geely Galaxy E5",
       "models": {
         "Coolray": {
           "used_colours": [],
@@ -16654,7 +16654,7 @@
         "Atlas Pro": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Chinese"
         },
         "Geely Starray": {
@@ -16664,8 +16664,10 @@
           "category": "Chinese"
         },
         "Geely Galaxy E5": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Chinese"
         },
@@ -19154,6 +19156,15 @@
       "num_clips": 3,
       "clip_hashes": [],
       "post_id": "18137623399865604"
+    },
+    {
+      "timestamp": "2026-12-25T06:14:43.675249Z",
+      "brand": "Geely",
+      "model": "Geely Galaxy E5",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18119296651844753"
     }
   ]
 }
