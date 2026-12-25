@@ -2990,5 +2990,13 @@
     "caption": "",
     "media": "",
     "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7f7dbc001b80] black_start:18.454687 black_end:22.688021 black_duration:4.233333"
+  },
+  {
+    "time": "2026-12-25T23:01:55.607590+00:00",
+    "kind": "weekly_reel",
+    "status": "ok",
+    "caption": "The engines roar, the crowd hushes.  \n\nBlue steel meets raw torque. The Genesis X Speedium Coupe Concept doesn’t just turn heads—it commands the road.  \n\nReady to feel the pulse? Rate this spec 1-10 👇\n\n#genesis #genesisxspeediumcoupeconcept #luxurycars #bespoke #automotive #exoticcars #carreels",
+    "media": "reel_20261225_230009.mp4",
+    "detail": "set=genesis_x_speedium_coupe_concept, format=engine_sound_showcase, media_id=18324870079304025, yt_id=5VkU2K9Ce38"
   }
 ]

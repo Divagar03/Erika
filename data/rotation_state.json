@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 110,
-  "last_brand": "Geely",
+  "brand_pointer": 111,
+  "last_brand": "Genesis",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -9773,8 +9773,8 @@
         "G80",
         "X Convertible Concept"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "X Speedium Coupe Concept",
       "models": {
         "G70": {
           "used_colours": [],
@@ -9825,8 +9825,10 @@
           "category": "Luxury"
         },
         "X Speedium Coupe Concept": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Luxury"
         }
@@ -19165,6 +19167,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18119296651844753"
+    },
+    {
+      "timestamp": "2026-12-25T23:01:55.622906Z",
+      "brand": "Genesis",
+      "model": "X Speedium Coupe Concept",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18324870079304025"
     }
   ]
 }
