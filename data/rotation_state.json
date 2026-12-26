@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 113,
-  "last_brand": "Nash",
+  "brand_pointer": 114,
+  "last_brand": "Czinger",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -3572,12 +3572,14 @@
         "Czinger 21C Track Spec",
         "21C V Max"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "21C",
       "models": {
         "21C": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         },
@@ -3590,7 +3592,7 @@
         "21C Blackbird": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Czinger Hyper GT": {
@@ -19187,6 +19189,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18021031859966420"
+    },
+    {
+      "timestamp": "2026-12-26T13:16:59.407055Z",
+      "brand": "Czinger",
+      "model": "21C",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18136110049865661"
     }
   ]
 }
