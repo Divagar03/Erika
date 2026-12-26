@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 114,
-  "last_brand": "Czinger",
+  "brand_pointer": 115,
+  "last_brand": "Stutz",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -14039,8 +14039,8 @@
         "DV-32",
         "Stutz Bearcat Series A"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Stutz Bearcat 1914",
       "models": {
         "Bearcat": {
           "used_colours": [],
@@ -14063,12 +14063,14 @@
         "SV-16": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Stutz Bearcat 1914": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "yellow"
+          ],
+          "last_colour": "yellow",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -19198,6 +19200,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18136110049865661"
+    },
+    {
+      "timestamp": "2026-12-26T21:58:27.289020Z",
+      "brand": "Stutz",
+      "model": "Stutz Bearcat 1914",
+      "colour": "yellow",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18171987538492251"
     }
   ]
 }

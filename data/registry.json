@@ -3778,6 +3778,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "stutz_stutz_bearcat_1914",
+      "brand": "Stutz",
+      "model": "Stutz Bearcat 1914",
+      "format": "night_city",
+      "caption_hash": "d5ef4899d914163f",
+      "media_id": "18171987538492251",
+      "yt_id": "xz6S5xMdUrI",
+      "media_file": "reel_20261226_215632.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-26T21:58:27.279012+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
