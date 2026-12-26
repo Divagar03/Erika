@@ -3738,6 +3738,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "nash_airflyte",
+      "brand": "Nash",
+      "model": "Airflyte",
+      "format": "night_city",
+      "caption_hash": "c601ef401bf3ce89",
+      "media_id": "18021031859966420",
+      "yt_id": "PQZdJve7YKY",
+      "media_file": "reel_20261226_060137.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-26T06:03:04.638539+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

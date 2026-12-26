@@ -1,11 +1,10 @@
-# Daily Summary — 2026-12-25
+# Daily Summary — 2026-12-26
 
-- **Posts published today:** 2
+- **Posts published today:** 1
 - **Status:** Operational (12 Reels/Day schedule)
 
 ## Today's Published Reels
 | Time (UTC) | Vehicle Set | Format | IG Media ID | YouTube Short ID |
 | :--- | :--- | :--- | :--- | :--- |
-| 06:14 | geely_geely_galaxy_e5 | speed_ramp | 18119296651844753 | DuvYpzeEzdU |
-| 23:01 | genesis_x_speedium_coupe_concept | engine_sound_showcase | 18324870079304025 | 5VkU2K9Ce38 |
+| 06:03 | nash_airflyte | night_city | 18021031859966420 | PQZdJve7YKY |
 
