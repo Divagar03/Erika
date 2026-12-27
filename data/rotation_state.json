@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 115,
-  "last_brand": "Stutz",
+  "brand_pointer": 116,
+  "last_brand": "Rolls-Royce",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -7828,8 +7828,8 @@
         "103EX",
         "Phantom"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Cullinan",
       "models": {
         "Phantom": {
           "used_colours": [],
@@ -7862,8 +7862,10 @@
           "category": "Luxury"
         },
         "Cullinan": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Luxury"
         },
@@ -19209,6 +19211,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18171987538492251"
+    },
+    {
+      "timestamp": "2026-12-27T13:29:11.328729Z",
+      "brand": "Rolls-Royce",
+      "model": "Cullinan",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18120186986126768"
     }
   ]
 }

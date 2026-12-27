@@ -3798,6 +3798,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "rolls_royce_cullinan",
+      "brand": "Rolls-Royce",
+      "model": "Cullinan",
+      "format": "night_city",
+      "caption_hash": "cdba7d697b470315",
+      "media_id": "18120186986126768",
+      "yt_id": "0d4FDOqeYOM",
+      "media_file": "reel_20261227_132724.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-27T13:29:11.320196+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
