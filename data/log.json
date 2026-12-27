@@ -3046,5 +3046,13 @@
     "caption": "Midnight drops the velvet rope. The Rolls-Royce Cullinan slices through the neon in electric blue. Where does luxury end and performance begin? Rate this spec 1-10 👇\n\n#rollsroyce #rollsroycecullinan #luxurycars #bespoke #automotive #exoticcars #carreels",
     "media": "reel_20261227_132724.mp4",
     "detail": "set=rolls_royce_cullinan, format=night_city, media_id=18120186986126768, yt_id=0d4FDOqeYOM"
+  },
+  {
+    "time": "2026-12-27T17:53:02.304648+00:00",
+    "kind": "youtube_longform",
+    "status": "failed",
+    "caption": "",
+    "media": "",
+    "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7f9198001b80] black_start:14.021354 black_end:26.521354 black_duration:12.5"
   }
 ]
