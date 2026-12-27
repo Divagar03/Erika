@@ -2,7 +2,7 @@
   "date": "2026-12-27",
   "source_date": "2026-12-26",
   "target_count": 3,
-  "published_today": 2,
+  "published_today": 3,
   "queue": [
     {
       "id": "reel_20261226_060137",
@@ -32,9 +32,9 @@
       "title": "Stutz Stutz Bearcat 1914 • Supercar Reel #Shorts",
       "caption": "A century before supercars existed, this yellow beast was already terrorizing the midnight streets. \n\nThat stripped-down 1914 engine cuts through the neon haze with pure, unsilenced mechanical thunder. No windshield, no safety nets, just raw vintage racing blood lighting up the city grid.\n\nRate this",
       "set_name": "stutz_stutz_bearcat_1914",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "q24t8CBjftA",
+      "published_at": "2026-12-27T22:24:02.044231+00:00",
       "error": null
     }
   ]

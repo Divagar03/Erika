@@ -3054,5 +3054,13 @@
     "caption": "",
     "media": "",
     "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7f9198001b80] black_start:14.021354 black_end:26.521354 black_duration:12.5"
+  },
+  {
+    "time": "2026-12-27T22:24:02.048577+00:00",
+    "kind": "weekly_reel",
+    "status": "ok",
+    "caption": "Red isn't just a color. It's a warning light.\nThat exhaust isn't just a sound. It's a battle cry from the 90s.\nThe legend lives on.\nRate this spec 1-10 👇\n\n#toyota #toyotacelicagtfour #jdm #jdmcars #jdmnation #japanese #carreels #carlifestyle",
+    "media": "reel_20261227_222204.mp4",
+    "detail": "set=toyota_celica_gt_four, format=phonk_bass_drop, media_id=17948985582381489, yt_id=q24t8CBjftA"
   }
 ]

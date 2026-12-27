@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 116,
-  "last_brand": "Rolls-Royce",
+  "brand_pointer": 117,
+  "last_brand": "Toyota",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -5634,8 +5634,8 @@
         "Sprinter Trueno AE86",
         "FT-Se"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Celica GT-Four",
       "models": {
         "Supra A80": {
           "used_colours": [],
@@ -5668,8 +5668,10 @@
           "category": "JDM"
         },
         "Celica GT-Four": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "JDM"
         },
@@ -19220,6 +19222,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18120186986126768"
+    },
+    {
+      "timestamp": "2026-12-27T22:24:02.059608Z",
+      "brand": "Toyota",
+      "model": "Celica GT-Four",
+      "colour": "red",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17948985582381489"
     }
   ]
 }
