@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 118,
-  "last_brand": "MG",
+  "brand_pointer": 119,
+  "last_brand": "Hyundai",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -8218,8 +8218,8 @@
         "Nexo",
         "Ioniq 6"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "i30 N",
       "models": {
         "i20 N WRC": {
           "used_colours": [],
@@ -8228,8 +8228,10 @@
           "category": "Rally"
         },
         "i30 N": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "silver"
+          ],
+          "last_colour": "silver",
           "unavailable_until_next_cycle": false,
           "category": "Performance/EV"
         },
@@ -8344,7 +8346,7 @@
         "Verna": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Performance/EV"
         },
         "Santro": {
@@ -19242,6 +19244,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17877606768659286"
+    },
+    {
+      "timestamp": "2026-12-28T22:37:13.567512Z",
+      "brand": "Hyundai",
+      "model": "i30 N",
+      "colour": "silver",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18120530255055801"
     }
   ]
 }
