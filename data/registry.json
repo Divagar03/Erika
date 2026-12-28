@@ -3838,6 +3838,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "mg_mg_tf",
+      "brand": "MG",
+      "model": "MG TF",
+      "format": "rolling_shots",
+      "caption_hash": "d8fb4d1146ba6fed",
+      "media_id": "17877606768659286",
+      "yt_id": "paJ4OsYjEc0",
+      "media_file": "reel_20261228_064644.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-28T06:48:52.940377+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 117,
-  "last_brand": "Toyota",
+  "brand_pointer": 118,
+  "last_brand": "MG",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -14783,8 +14783,8 @@
         "MG ZR",
         "MGB GT"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "MG TF",
       "models": {
         "MGB": {
           "used_colours": [],
@@ -14807,12 +14807,14 @@
         "MG TD": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic/EV"
         },
         "MG TF": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "red"
+          ],
+          "last_colour": "red",
           "unavailable_until_next_cycle": false,
           "category": "Classic/EV"
         },
@@ -19231,6 +19233,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17948985582381489"
+    },
+    {
+      "timestamp": "2026-12-28T06:48:52.952740Z",
+      "brand": "MG",
+      "model": "MG TF",
+      "colour": "red",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17877606768659286"
     }
   ]
 }
