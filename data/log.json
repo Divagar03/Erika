@@ -3102,5 +3102,13 @@
     "caption": "The night shifts into focus.\nThis Inspira isn’t just a legend reborn in blue—it’s a rolling sculpture of raw power.\nRate this spec 1-10 👇\n\n#proton #protoninspira #supercars #carlifestyle #carreels #automotive",
     "media": "reel_20261229_071732.mp4",
     "detail": "set=proton_proton_inspira, format=night_city, media_id=18125866669984420, yt_id=2Ac0uH5SXQY"
+  },
+  {
+    "time": "2026-12-29T19:42:03.797664+00:00",
+    "kind": "youtube_longform",
+    "status": "failed",
+    "caption": "",
+    "media": "",
+    "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7fa638001b80] black_start:5.733008 black_end:9.966016 black_duration:4.233008"
   }
 ]
