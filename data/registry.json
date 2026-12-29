@@ -3878,6 +3878,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "proton_proton_inspira",
+      "brand": "Proton",
+      "model": "Proton Inspira",
+      "format": "night_city",
+      "caption_hash": "b58818c253d2d8c6",
+      "media_id": "18125866669984420",
+      "yt_id": "2Ac0uH5SXQY",
+      "media_file": "reel_20261229_071732.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-29T07:19:20.591366+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

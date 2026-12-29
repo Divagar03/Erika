@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 119,
-  "last_brand": "Hyundai",
+  "brand_pointer": 120,
+  "last_brand": "Proton",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -17025,8 +17025,8 @@
         "Wira",
         "Proton Perdana"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Proton Inspira",
       "models": {
         "Saga": {
           "used_colours": [],
@@ -17095,8 +17095,10 @@
           "category": "Malaysian"
         },
         "Proton Inspira": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Malaysian"
         },
@@ -19253,6 +19255,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18120530255055801"
+    },
+    {
+      "timestamp": "2026-12-29T07:19:20.611722Z",
+      "brand": "Proton",
+      "model": "Proton Inspira",
+      "colour": "blue",
+      "num_clips": 4,
+      "clip_hashes": [],
+      "post_id": "18125866669984420"
     }
   ]
 }
