@@ -3898,6 +3898,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "pininfarina_battista_anniversario",
+      "brand": "Pininfarina",
+      "model": "Battista Anniversario",
+      "format": "night_city",
+      "caption_hash": "0a2fe00238546f81",
+      "media_id": "18215902822370131",
+      "yt_id": "s3IdgtuXotc",
+      "media_file": "reel_20261229_200328.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-29T20:04:40.621562+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

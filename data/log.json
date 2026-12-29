@@ -3110,5 +3110,13 @@
     "caption": "",
     "media": "",
     "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7fa638001b80] black_start:5.733008 black_end:9.966016 black_duration:4.233008"
+  },
+  {
+    "time": "2026-12-29T20:04:40.616277+00:00",
+    "kind": "weekly_reel",
+    "status": "ok",
+    "caption": "A flash of liquid orange ripping the midnight grid in half.\n\nSculpted carbon aero slices the neon mist as relentless electric torque hits the pavement without a microsecond of lag. It bends the city to its will with surgical, silent precision. \n\nRate this spec 1-10 👇\n\n#pininfarina #pininfarinabattis",
+    "media": "reel_20261229_200328.mp4",
+    "detail": "set=pininfarina_battista_anniversario, format=night_city, media_id=18215902822370131, yt_id=s3IdgtuXotc"
   }
 ]

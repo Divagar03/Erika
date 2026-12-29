@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 120,
-  "last_brand": "Proton",
+  "brand_pointer": 123,
+  "last_brand": "Pininfarina",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -3649,18 +3649,20 @@
         "Battista Anniversario",
         "Teorema Concept"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 2,
+      "last_model": "Battista Anniversario",
       "models": {
         "Battista": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "Battista Anniversario": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "EV Hypercar"
         },
@@ -16136,19 +16138,19 @@
         "Gunther Werks Singer",
         "Gunther Werks 911 Remastered"
       ],
-      "model_pointer": 0,
+      "model_pointer": 4,
       "last_model": null,
       "models": {
         "400R": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Restomod"
         },
         "993 Speedster": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Restomod"
         },
         "Gunther Werks 911 Remastered": {
@@ -16160,13 +16162,13 @@
         "Gunther Werks Targa 400R": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Restomod"
         },
         "Gunther Werks Singer": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Restomod"
         }
       }
@@ -16182,13 +16184,13 @@
         "Eagle Speedster 4.7",
         "Low Drag GT"
       ],
-      "model_pointer": 0,
+      "model_pointer": 4,
       "last_model": null,
       "models": {
         "Speedster": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Restomod"
         },
         "Low Drag GT": {
@@ -16200,7 +16202,7 @@
         "Eagle E-Type Spyder": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Restomod"
         },
         "Eagle Lightweight GT": {
@@ -16212,7 +16214,7 @@
         "Eagle E-Type Speedster": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Restomod"
         },
         "Eagle Low Drag GT 4.7": {
@@ -16224,7 +16226,7 @@
         "Eagle Spyder GT": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Restomod"
         },
         "Eagle Speedster 4.7": {
@@ -19264,6 +19266,15 @@
       "num_clips": 4,
       "clip_hashes": [],
       "post_id": "18125866669984420"
+    },
+    {
+      "timestamp": "2026-12-29T20:04:40.631910Z",
+      "brand": "Pininfarina",
+      "model": "Battista Anniversario",
+      "colour": "orange",
+      "num_clips": 3,
+      "clip_hashes": [],
+      "post_id": "18215902822370131"
     }
   ]
 }
