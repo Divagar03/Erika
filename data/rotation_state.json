@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 124,
-  "last_brand": "Studebaker",
+  "brand_pointer": 125,
+  "last_brand": "BAC",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -15377,8 +15377,8 @@
         "Mono",
         "BAC Mono Concept"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "Mono R",
       "models": {
         "Mono": {
           "used_colours": [],
@@ -15387,15 +15387,17 @@
           "category": "Sports"
         },
         "Mono R": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "yellow"
+          ],
+          "last_colour": "yellow",
           "unavailable_until_next_cycle": false,
           "category": "Sports"
         },
         "BAC Mono 2.0": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         },
         "BAC Mono Concept": {
@@ -15407,7 +15409,7 @@
         "BAC Mono Rocket": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         }
       }
@@ -19286,6 +19288,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18114906278214667"
+    },
+    {
+      "timestamp": "2026-12-30T19:40:19.094766Z",
+      "brand": "BAC",
+      "model": "Mono R",
+      "colour": "yellow",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18125973875095300"
     }
   ]
 }

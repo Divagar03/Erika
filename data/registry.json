@@ -3938,6 +3938,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "bac_mono_r",
+      "brand": "BAC",
+      "model": "Mono R",
+      "format": "phonk_bass_drop",
+      "caption_hash": "919ad47aa50a0188",
+      "media_id": "18125973875095300",
+      "yt_id": "gewfzPAPttg",
+      "media_file": "reel_20261230_193833.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-30T19:40:19.084172+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
