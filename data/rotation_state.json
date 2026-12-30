@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 123,
-  "last_brand": "Pininfarina",
+  "brand_pointer": 124,
+  "last_brand": "Studebaker",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -13541,8 +13541,8 @@
         "Studebaker Speedster",
         "Silver Hawk"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "Starlight Coupe",
       "models": {
         "Avanti": {
           "used_colours": [],
@@ -13593,8 +13593,10 @@
           "category": "Classic"
         },
         "Starlight Coupe": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -19275,6 +19277,15 @@
       "num_clips": 3,
       "clip_hashes": [],
       "post_id": "18215902822370131"
+    },
+    {
+      "timestamp": "2026-12-30T06:40:27.324595Z",
+      "brand": "Studebaker",
+      "model": "Starlight Coupe",
+      "colour": "orange",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18114906278214667"
     }
   ]
 }

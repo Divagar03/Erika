@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "source_date": "2026-12-29",
   "target_count": 2,
-  "published_today": 1,
+  "published_today": 2,
   "queue": [
     {
       "id": "reel_20261229_071732",
@@ -21,9 +21,9 @@
       "title": "Pininfarina Battista Anniversario • Supercar Reel #Shorts",
       "caption": "A flash of liquid orange ripping the midnight grid in half.\n\nSculpted carbon aero slices the neon mist as relentless electric torque hits the pavement without a microsecond of lag. It bends the city to its will with surgical, silent precision. \n\nRate this spec 1-10 👇\n\n#pininfarina #pininfarinabattis",
       "set_name": "pininfarina_battista_anniversario",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "Yxx-LzqwE2o",
+      "published_at": "2026-12-30T06:40:27.313228+00:00",
       "error": null
     }
   ]

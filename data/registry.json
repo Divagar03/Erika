@@ -3918,6 +3918,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "studebaker_starlight_coupe",
+      "brand": "Studebaker",
+      "model": "Starlight Coupe",
+      "format": "engine_sound_showcase",
+      "caption_hash": "caf82c460154e8e3",
+      "media_id": "18114906278214667",
+      "yt_id": "Yxx-LzqwE2o",
+      "media_file": "reel_20261230_063829.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-30T06:40:27.317359+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
