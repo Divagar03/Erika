@@ -3978,6 +3978,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "w_motors_lykan_hypersport",
+      "brand": "W Motors",
+      "model": "Lykan HyperSport",
+      "format": "rolling_shots",
+      "caption_hash": "b9e682feff2d2fce",
+      "media_id": "17959848648038036",
+      "yt_id": "mAcB-3L7cSQ",
+      "media_file": "reel_20261231_195532.mp4",
+      "music_track": "",
+      "publish_timestamp": "2026-12-31T19:56:51.763688+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

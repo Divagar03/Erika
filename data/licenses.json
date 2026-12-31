@@ -18913,5 +18913,51 @@
         "attribution_url": "https://commons.wikimedia.org/wiki/File:Nellie_Blue_Flint_(Upper_Mercer_Flint,_Middle_Pennsylvanian;_Nellie_area,_Coshocton_County,_Ohio,_USA)_35.jpg"
       }
     ]
+  },
+  "w_motors_lykan_hypersport": {
+    "display_name": "W Motors Lykan HyperSport",
+    "brand": "W Motors",
+    "shots": [
+      {
+        "file": "shot_1.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Lykan Hypersport - Abu-Dhabi Police Edition (2).jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Lykan_Hypersport_-_Abu-Dhabi_Police_Edition_%282%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Lykan_Hypersport_-_Abu-Dhabi_Police_Edition_%282%29.jpeg/1280px-Lykan_Hypersport_-_Abu-Dhabi_Police_Edition_%282%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Schitzique",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Lykan_Hypersport_-_Abu-Dhabi_Police_Edition_(2).jpeg"
+      },
+      {
+        "file": "shot_2.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Miniauto 1 32 W Motors Lykan Hypersport (2024-11-30).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Miniauto_1_32_W_Motors_Lykan_Hypersport_%282024-11-30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Miniauto_1_32_W_Motors_Lykan_Hypersport_%282024-11-30%29.jpg/1280px-Miniauto_1_32_W_Motors_Lykan_Hypersport_%282024-11-30%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY 4.0",
+        "artist": "茅野ふたば",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Miniauto_1_32_W_Motors_Lykan_Hypersport_(2024-11-30).jpg"
+      },
+      {
+        "file": "shot_3.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Lykan HyperSport (17674415112).jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Lykan_HyperSport_%2817674415112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Lykan_HyperSport_%2817674415112%29.jpg/1280px-Lykan_HyperSport_%2817674415112%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 2.0",
+        "artist": "emperornie",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Lykan_HyperSport_(17674415112).jpg"
+      },
+      {
+        "file": "shot_4.jpg",
+        "source": "Wikimedia Commons",
+        "title": "File:Lykan Hypersport - Abu-Dhabi Police Edition.jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Lykan_Hypersport_-_Abu-Dhabi_Police_Edition.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "thumb_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Lykan_Hypersport_-_Abu-Dhabi_Police_Edition.jpeg/1280px-Lykan_Hypersport_-_Abu-Dhabi_Police_Edition.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "license": "CC BY-SA 4.0",
+        "artist": "Schitzique",
+        "attribution_url": "https://commons.wikimedia.org/wiki/File:Lykan_Hypersport_-_Abu-Dhabi_Police_Edition.jpeg"
+      }
+    ]
   }
 }

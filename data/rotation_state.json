@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 126,
-  "last_brand": "Mercer",
+  "brand_pointer": 127,
+  "last_brand": "W Motors",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -10666,19 +10666,21 @@
         "Lykan HyperSport",
         "W Motors Ghiath"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "Lykan HyperSport",
       "models": {
         "Lykan HyperSport": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "Hypercar"
         },
         "Fenyr SuperSport": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         },
         "W Motors Ghiath": {
@@ -10690,7 +10692,7 @@
         "W Motors Lykan Concept": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Hypercar"
         }
       }
@@ -19308,6 +19310,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18113644499208002"
+    },
+    {
+      "timestamp": "2026-12-31T19:56:51.777801Z",
+      "brand": "W Motors",
+      "model": "Lykan HyperSport",
+      "colour": "orange",
+      "num_clips": 3,
+      "clip_hashes": [],
+      "post_id": "17959848648038036"
     }
   ]
 }
