@@ -2,7 +2,7 @@
   "date": "2026-12-31",
   "source_date": "2026-12-30",
   "target_count": 2,
-  "published_today": 1,
+  "published_today": 2,
   "queue": [
     {
       "id": "reel_20261230_063829",
@@ -21,9 +21,9 @@
       "title": "Bac Mono R • Supercar Reel #Shorts",
       "caption": "Revving to life in that eye-searing yellow, the Mono R spits fire like a caged beast let loose.\n\nThe exhaust notes a mechanical hymn while those aggressive aero lines slice the air with purpose-built precision.\n\nRate this spec 1-10 👇\n\n#bac #bacmonor #supercars #carlifestyle #carreels #automotive",
       "set_name": "bac_mono_r",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "dcieyYGZu6w",
+      "published_at": "2026-12-31T06:35:10.073085+00:00",
       "error": null
     }
   ]

@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 125,
-  "last_brand": "BAC",
+  "brand_pointer": 126,
+  "last_brand": "Mercer",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -14004,8 +14004,8 @@
         "Mercer Type 35",
         "22-72 Raceabout"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 1,
+      "last_model": "35 R",
       "models": {
         "Raceabout": {
           "used_colours": [],
@@ -14014,8 +14014,10 @@
           "category": "Classic"
         },
         "35 R": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -19297,6 +19299,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "18125973875095300"
+    },
+    {
+      "timestamp": "2026-12-31T06:35:10.094867Z",
+      "brand": "Mercer",
+      "model": "35 R",
+      "colour": "orange",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18113644499208002"
     }
   ]
 }
