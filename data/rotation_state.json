@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 127,
-  "last_brand": "W Motors",
+  "brand_pointer": 130,
+  "last_brand": "Zastava",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -11390,7 +11390,7 @@
         "GAZ-21",
         "Volga Siber"
       ],
-      "model_pointer": 0,
+      "model_pointer": 4,
       "last_model": null,
       "models": {
         "GAZ-21": {
@@ -11402,19 +11402,19 @@
         "GAZ-24": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Soviet"
         },
         "GAZ-3102": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Soviet"
         },
         "GAZ-M20 Pobeda": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Soviet"
         },
         "GAZ-69": {
@@ -11426,7 +11426,7 @@
         "GAZ-14 Chaika": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Soviet"
         },
         "GAZ-13 Chaika": {
@@ -11880,12 +11880,14 @@
         "128",
         "Zastava Florida"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "750",
       "models": {
         "750": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "blue"
+          ],
+          "last_colour": "blue",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -11922,7 +11924,7 @@
         "Zastava Koral": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Zastava 10": {
@@ -11934,7 +11936,7 @@
         "Zastava Kamionet": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         }
       }
@@ -13362,13 +13364,13 @@
         "Eight",
         "120"
       ],
-      "model_pointer": 0,
+      "model_pointer": 4,
       "last_model": null,
       "models": {
         "Twelve": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Eight": {
@@ -13386,13 +13388,13 @@
         "Clipper": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Patrician": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Hawk": {
@@ -13416,7 +13418,7 @@
         "Packard Panther": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Packard Predictor": {
@@ -19319,6 +19321,15 @@
       "num_clips": 3,
       "clip_hashes": [],
       "post_id": "17959848648038036"
+    },
+    {
+      "timestamp": "2027-01-01T07:04:12.370168Z",
+      "brand": "Zastava",
+      "model": "750",
+      "colour": "blue",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18123124219989736"
     }
   ]
 }

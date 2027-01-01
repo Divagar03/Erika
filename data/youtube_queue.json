@@ -2,7 +2,7 @@
   "date": "2027-01-01",
   "source_date": "2026-12-31",
   "target_count": 2,
-  "published_today": 1,
+  "published_today": 2,
   "queue": [
     {
       "id": "reel_20261231_063344",
@@ -21,9 +21,9 @@
       "title": "W Motors Lykan Hypersport • Supercar Reel #Shorts",
       "caption": "Let the streets be your runway.\n\nOrange isn’t just a color on this Lykan—it’s a warning shot. That flat-six behind the cockpit doesn’t just roar; it sings a heritage of Lebanese engineering that refuses to be ignored. Every curve in that rolling shot is a promise of velocity, a blur of carbon and am",
       "set_name": "w_motors_lykan_hypersport",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "6anN7D-z9PM",
+      "published_at": "2027-01-01T07:04:12.351789+00:00",
       "error": null
     }
   ]

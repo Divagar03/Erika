@@ -3998,6 +3998,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "zastava_750",
+      "brand": "Zastava",
+      "model": "750",
+      "format": "phonk_bass_drop",
+      "caption_hash": "26502416ed9a090a",
+      "media_id": "18123124219989736",
+      "yt_id": "6anN7D-z9PM",
+      "media_file": "reel_20270101_070207.mp4",
+      "music_track": "",
+      "publish_timestamp": "2027-01-01T07:04:12.357893+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
