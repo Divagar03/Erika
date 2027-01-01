@@ -3198,5 +3198,13 @@
     "caption": "",
     "media": "",
     "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7fbfbc001b80] black_start:5.7 black_end:9.9 black_duration:4.2"
+  },
+  {
+    "time": "2027-01-01T20:00:22.920519+00:00",
+    "kind": "weekly_reel",
+    "status": "ok",
+    "caption": "Engine roar. Red flash. \nThe '68 Oldsmobile 442 cuts through the curves like a knife. Pure muscle heritage in every line. Rate this spec 1-10 👇\n\n#oldsmobile #oldsmobile442 #musclecar #americanmuscle #v8 #classicmuscle #carreels",
+    "media": "reel_20270101_195804.mp4",
+    "detail": "set=oldsmobile_442, format=rolling_shots, media_id=18120241469632872, yt_id=MXuLoRB_oWo"
   }
 ]

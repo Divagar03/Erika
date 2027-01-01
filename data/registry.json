@@ -4018,6 +4018,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "oldsmobile_442",
+      "brand": "Oldsmobile",
+      "model": "442",
+      "format": "rolling_shots",
+      "caption_hash": "befab84f5512f269",
+      "media_id": "18120241469632872",
+      "yt_id": "MXuLoRB_oWo",
+      "media_file": "reel_20270101_195804.mp4",
+      "music_track": "",
+      "publish_timestamp": "2027-01-01T20:00:22.926719+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
