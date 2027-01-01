@@ -3190,5 +3190,13 @@
     "caption": "Engine's cold. Heart's racing.\nThat Zastava blue turning heads is a statement, not a question.\nRate this spec 1-10 👇\n\n#zastava #zastava750 #classiccars #vintagecars #carhistory #automotive #carreels",
     "media": "reel_20270101_070207.mp4",
     "detail": "set=zastava_750, format=phonk_bass_drop, media_id=18123124219989736, yt_id=6anN7D-z9PM"
+  },
+  {
+    "time": "2027-01-01T19:27:14.760879+00:00",
+    "kind": "youtube_longform",
+    "status": "failed",
+    "caption": "",
+    "media": "",
+    "detail": "Long-form pipeline failed: Black frames detected in video stream: [Parsed_blackdetect_0 @ 0x7fbfbc001b80] black_start:5.7 black_end:9.9 black_duration:4.2"
   }
 ]
