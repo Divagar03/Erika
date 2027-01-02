@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 131,
-  "last_brand": "Oldsmobile",
+  "brand_pointer": 133,
+  "last_brand": "Delage",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -14301,12 +14301,14 @@
         "Delage V12",
         "D8-120"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 4,
+      "last_model": "D8",
       "models": {
         "D8": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "orange"
+          ],
+          "last_colour": "orange",
           "unavailable_until_next_cycle": false,
           "category": "Classic"
         },
@@ -14325,13 +14327,13 @@
         "D6-70": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "D8-100": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Delage D8S Roadster": {
@@ -14343,7 +14345,7 @@
         "Delage D8 120 Aerosport": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Classic"
         },
         "Delage V12": {
@@ -15194,19 +15196,19 @@
         "Caterham Seven Roadsport",
         "Caterham Seven CSR"
       ],
-      "model_pointer": 0,
+      "model_pointer": 4,
       "last_model": null,
       "models": {
         "Seven 620R": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         },
         "Seven 360": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         },
         "Seven 485": {
@@ -15218,13 +15220,13 @@
         "Seven 275": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         },
         "Seven Super Seven": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "Sports"
         },
         "Caterham 21": {
@@ -19341,6 +19343,15 @@
       "num_clips": 4,
       "clip_hashes": [],
       "post_id": "18120241469632872"
+    },
+    {
+      "timestamp": "2027-01-02T06:35:42.194902Z",
+      "brand": "Delage",
+      "model": "D8",
+      "colour": "orange",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "17883095724650216"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "date": "2027-01-02",
   "source_date": "2027-01-01",
   "target_count": 2,
-  "published_today": 1,
+  "published_today": 2,
   "queue": [
     {
       "id": "reel_20270101_070207",
@@ -21,9 +21,9 @@
       "title": "Oldsmobile 442 • Supercar Reel #Shorts",
       "caption": "Engine roar. Red flash. \nThe '68 Oldsmobile 442 cuts through the curves like a knife. Pure muscle heritage in every line. Rate this spec 1-10 👇\n\n#oldsmobile #oldsmobile442 #musclecar #americanmuscle #v8 #classicmuscle #carreels",
       "set_name": "oldsmobile_442",
-      "status": "pending",
-      "yt_id": null,
-      "published_at": null,
+      "status": "published",
+      "yt_id": "fCQSDYulv5I",
+      "published_at": "2027-01-02T06:35:42.180880+00:00",
       "error": null
     }
   ]

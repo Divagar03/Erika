@@ -4038,6 +4038,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "delage_d8",
+      "brand": "Delage",
+      "model": "D8",
+      "format": "night_city",
+      "caption_hash": "e32f5a5b62a3af93",
+      "media_id": "17883095724650216",
+      "yt_id": "fCQSDYulv5I",
+      "media_file": "reel_20270102_063348.mp4",
+      "music_track": "",
+      "publish_timestamp": "2027-01-02T06:35:42.185763+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []
