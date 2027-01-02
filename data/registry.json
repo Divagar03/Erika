@@ -4058,6 +4058,26 @@
         "saves": 0,
         "collected_at": null
       }
+    },
+    {
+      "set_name": "nio_nio_ec7",
+      "brand": "NIO",
+      "model": "NIO Ec7",
+      "format": "rolling_shots",
+      "caption_hash": "8a3bbea2d845586e",
+      "media_id": "18060770294812399",
+      "yt_id": "H1D0YKjq66A",
+      "media_file": "reel_20270102_183044.mp4",
+      "music_track": "",
+      "publish_timestamp": "2027-01-02T18:32:40.474920+00:00",
+      "status": "published",
+      "metrics": {
+        "views": 0,
+        "likes": 0,
+        "shares": 0,
+        "saves": 0,
+        "collected_at": null
+      }
     }
   ],
   "reserved": []

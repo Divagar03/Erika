@@ -175,8 +175,8 @@
     "Lancia",
     "Mahindra"
   ],
-  "brand_pointer": 133,
-  "last_brand": "Delage",
+  "brand_pointer": 134,
+  "last_brand": "NIO",
   "brands": {
     "Bugatti": {
       "model_queue": [
@@ -16265,8 +16265,8 @@
         "NIO Eve",
         "ES6"
       ],
-      "model_pointer": 0,
-      "last_model": null,
+      "model_pointer": 3,
+      "last_model": "NIO Ec7",
       "models": {
         "EP9": {
           "used_colours": [],
@@ -16277,7 +16277,7 @@
         "ET7": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "EV"
         },
         "ET5": {
@@ -16295,7 +16295,7 @@
         "EC6": {
           "used_colours": [],
           "last_colour": null,
-          "unavailable_until_next_cycle": false,
+          "unavailable_until_next_cycle": true,
           "category": "EV"
         },
         "ET9": {
@@ -16323,8 +16323,10 @@
           "category": "EV"
         },
         "NIO Ec7": {
-          "used_colours": [],
-          "last_colour": null,
+          "used_colours": [
+            "silver"
+          ],
+          "last_colour": "silver",
           "unavailable_until_next_cycle": false,
           "category": "EV"
         },
@@ -19352,6 +19354,15 @@
       "num_clips": 5,
       "clip_hashes": [],
       "post_id": "17883095724650216"
+    },
+    {
+      "timestamp": "2027-01-02T18:32:40.487490Z",
+      "brand": "NIO",
+      "model": "NIO Ec7",
+      "colour": "silver",
+      "num_clips": 5,
+      "clip_hashes": [],
+      "post_id": "18060770294812399"
     }
   ]
 }
